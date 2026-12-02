@@ -1,14 +1,26 @@
 <style>
     .site-footer {
       margin-top: calc(64px * var(--space-scale, 1));
-      background: hsl(var(--card) / 0.62);
+      position: relative;
+      background: linear-gradient(180deg, hsl(var(--main-50) / 0.55), hsl(var(--card) / 0.68) 45%);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-top: 1px solid hsl(var(--foreground) / 0.08);
+      border-top: 1px solid hsl(0 0% 100% / 0.4);
+      overflow: hidden;
     }
     .dark .site-footer {
-      background: hsl(var(--card) / 0.55);
+      background: linear-gradient(180deg, hsl(var(--main-900) / 0.35), hsl(var(--card) / 0.6) 45%);
       border-top-color: hsl(var(--foreground) / 0.14);
+    }
+    .site-footer .foot-glow {
+      position: absolute;
+      right: -80px;
+      top: -120px;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, hsl(var(--primary) / 0.18), hsl(var(--primary) / 0) 70%);
+      pointer-events: none;
     }
     .site-footer .foot-bar {
       display: grid;
@@ -17,6 +29,7 @@
       padding-top: calc(48px * var(--space-scale, 1));
       padding-bottom: calc(32px * var(--space-scale, 1));
       align-items: start;
+      position: relative;
     }
     .site-footer .foot-brand .ds-brand-dark { display: none; }
     .dark .site-footer .foot-brand .ds-brand-dark { display: block; }
@@ -32,7 +45,7 @@
       font-size: 13px;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: hsl(var(--muted-foreground));
+      color: hsl(var(--primary-text));
       margin-bottom: calc(12px * var(--space-scale, 1));
     }
     .site-footer .foot-links {
@@ -55,25 +68,29 @@
       color: hsl(var(--foreground));
     }
     .site-footer .foot-contact span { display: inline-flex; gap: 8px; align-items: flex-start; }
-    .site-footer .foot-contact svg { flex: none; margin-top: 3px; color: hsl(var(--muted-foreground)); }
+    .site-footer .foot-contact svg { flex: none; margin-top: 3px; color: hsl(var(--primary-text)); }
     .site-footer .foot-base {
       display: flex;
       align-items: center;
       gap: calc(16px * var(--space-scale, 1));
       padding-top: calc(16px * var(--space-scale, 1));
       padding-bottom: calc(24px * var(--space-scale, 1));
-      border-top: 1px solid hsl(var(--border));
+      border-top: 1px solid hsl(0 0% 100% / 0.35);
       color: hsl(var(--muted-foreground));
       font-size: 13px;
+      position: relative;
     }
+    .dark .site-footer .foot-base { border-top-color: hsl(var(--foreground) / 0.12); }
     @media (max-width: 720px) {
       .site-footer .foot-bar { grid-template-columns: 1fr 1fr; }
       .site-footer .foot-brand { grid-column: 1 / -1; }
       .site-footer .foot-base { flex-wrap: wrap; }
+      .site-footer .foot-glow { width: 240px; height: 240px; right: -100px; top: -80px; }
     }
   </style>
 
   <footer class="site-footer" data-part="footer" data-eid="e1">
+    <div class="ds-deco foot-glow" aria-hidden="true" data-eid="d1"></div>
     <div class="ds-bar foot-bar" data-eid="e2">
       <div class="foot-brand" data-eid="e3">
         <a class="ds-brand-link" data-goto="home" data-eid="e4"><img class="ds-brand ds-brand-light" src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png" alt="Ecommerce App" data-eid="e5"><img class="ds-brand ds-brand-dark" src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png" alt="Ecommerce App" data-eid="e6"></a>

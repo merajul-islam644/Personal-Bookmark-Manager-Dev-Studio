@@ -40,7 +40,8 @@
     font-size: 13px; color: hsl(var(--muted-foreground)); margin-bottom: calc(12px * var(--space-scale, 1)); }
   .pf-crumbs a { color: inherit; text-decoration: none; min-height: 24px; display: inline-flex; align-items: center; }
   .pf-crumbs a:hover { color: hsl(var(--foreground)); }
-  .pf-crumbs .pf-sep { opacity: 0.6; }
+  .pf-crumbs .pf-sep { color: hsl(var(--foreground)); font-weight: 600; opacity: 0.7; }
+  .dark .pf-crumbs .pf-sep { color: hsl(var(--foreground)); opacity: 0.75; }
   .pf-crumbs .pf-here { color: hsl(var(--foreground)); font-weight: 600; }
 
   .pf-head { display: flex; align-items: flex-end; justify-content: space-between;

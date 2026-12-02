@@ -24,145 +24,57 @@
       ],
       "situations": [],
       "parts": []
-    },
+    }
+  ],
+  "notPorted": [
     {
       "kind": "screen",
       "key": "home",
       "name": "Home",
-      "component": "HomeScreen",
-      "files": [
-        "src/features/home/HomeScreen.tsx",
-        "src/features/home/HomeScreen.css"
-      ],
-      "situations": [
-        "empty"
-      ],
-      "parts": [
-        "header",
-        "footer"
-      ]
+      "reason": "the app has a file of its own at src/features/home/HomeScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "products",
       "name": "Products",
-      "component": "ProductsScreen",
-      "files": [
-        "src/features/products/ProductsScreen.tsx",
-        "src/features/products/ProductsScreen.css"
-      ],
-      "situations": [
-        "empty",
-        "loading",
-        "error"
-      ],
-      "parts": [
-        "header",
-        "footer"
-      ]
+      "reason": "the app has a file of its own at src/features/products/ProductsScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "product",
       "name": "Product page",
-      "component": "ProductScreen",
-      "files": [
-        "src/features/product/ProductScreen.tsx",
-        "src/features/product/ProductScreen.css"
-      ],
-      "situations": [
-        "done",
-        "error",
-        "not-allowed"
-      ],
-      "parts": [
-        "header",
-        "footer"
-      ]
+      "reason": "the app has a file of its own at src/features/product/ProductScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "editor",
       "name": "Editors' area",
-      "component": "EditorScreen",
-      "files": [
-        "src/features/editor/EditorScreen.tsx",
-        "src/features/editor/EditorScreen.css"
-      ],
-      "situations": [
-        "empty",
-        "loading",
-        "error",
-        "not-allowed",
-        "done"
-      ],
-      "parts": [
-        "header"
-      ]
+      "reason": "the app has a file of its own at src/features/editor/EditorScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "product-form",
       "name": "Product form",
-      "component": "ProductFormScreen",
-      "files": [
-        "src/features/product-form/ProductFormScreen.tsx",
-        "src/features/product-form/ProductFormScreen.css"
-      ],
-      "situations": [
-        "error",
-        "done"
-      ],
-      "parts": [
-        "header"
-      ]
+      "reason": "the app has a file of its own at src/features/product-form/ProductFormScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "home-text",
       "name": "Home page text",
-      "component": "HomeTextScreen",
-      "files": [
-        "src/features/home-text/HomeTextScreen.tsx",
-        "src/features/home-text/HomeTextScreen.css"
-      ],
-      "situations": [
-        "done",
-        "error"
-      ],
-      "parts": []
+      "reason": "the app has a file of its own at src/features/home-text/HomeTextScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "requests",
       "name": "Request list",
-      "component": "RequestsScreen",
-      "files": [
-        "src/features/requests/RequestsScreen.tsx",
-        "src/features/requests/RequestsScreen.css"
-      ],
-      "situations": [
-        "empty",
-        "not-allowed",
-        "done"
-      ],
-      "parts": [
-        "header"
-      ]
+      "reason": "the app has a file of its own at src/features/requests/RequestsScreen.tsx"
     },
     {
       "kind": "screen",
       "key": "sign-in",
       "name": "Sign in",
-      "component": "SignInScreen",
-      "files": [
-        "src/features/sign-in/SignInScreen.tsx",
-        "src/features/sign-in/SignInScreen.css"
-      ],
-      "situations": [],
-      "parts": []
+      "reason": "the app has a file of its own at src/features/sign-in/SignInScreen.tsx"
     }
   ],
-  "notPorted": [],
-  "checkedWith": "starter"
+  "checkedWith": "app"
 }

@@ -7,8 +7,9 @@
   .pp-crumbs .pp-here { color: hsl(var(--foreground)); font-weight: 600; }
 
   .pp-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: calc(40px * var(--space-scale, 1)); align-items: start; }
+  .pp-grid > * { min-width: 0; }
 
-  .pp-stage { position: relative; }
+  .pp-stage { position: relative; min-width: 0; }
   .pp-frame { position: relative; border-radius: calc(var(--radius) * 1.6); overflow: hidden; background: hsl(var(--muted)); box-shadow: var(--shadow), inset 0 0 0 1px hsl(var(--border)); aspect-ratio: 4 / 3.4; }
   .pp-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .pp-noimage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: calc(24px * var(--space-scale, 1)); text-align: center; font-family: var(--font-heading); font-weight: 700; font-size: clamp(22px, 4vw, 34px); letter-spacing: -0.02em; line-height: 1.15; color: hsl(var(--foreground)); background: linear-gradient(150deg, hsl(var(--main-50)), hsl(var(--accent-50))); }
@@ -20,8 +21,8 @@
   .pp-thumb img { width: 100%; height: 100%; object-fit: cover; }
   .pp-thumb.is-on { box-shadow: 0 0 0 2px hsl(var(--primary)); }
 
-  .pp-info { padding-top: calc(4px * var(--space-scale, 1)); }
-  .pp-price { display: flex; align-items: baseline; gap: calc(10px * var(--space-scale, 1)); margin: calc(14px * var(--space-scale, 1)) 0 calc(4px * var(--space-scale, 1)); }
+  .pp-info { padding-top: calc(4px * var(--space-scale, 1)); min-width: 0; }
+  .pp-price { display: flex; align-items: baseline; gap: calc(10px * var(--space-scale, 1)); margin: calc(14px * var(--space-scale, 1)) 0 calc(4px * var(--space-scale, 1)); flex-wrap: wrap; }
   .pp-price .ds-display { font-size: clamp(38px, 6vw, 56px); line-height: 1; letter-spacing: -0.03em; }
   .pp-price small { font-size: 14px; color: hsl(var(--muted-foreground)); }
   .pp-desc { font-size: 16px; line-height: 1.65; color: hsl(var(--muted-foreground)); margin: calc(12px * var(--space-scale, 1)) 0 0; max-width: 34em; }
@@ -33,7 +34,7 @@
   .pp-note svg { width: 16px; height: 16px; flex: none; margin-top: 1px; color: hsl(var(--primary-text)); }
 
   .pp-facts { margin-top: calc(24px * var(--space-scale, 1)); padding-top: calc(20px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); display: grid; gap: calc(14px * var(--space-scale, 1)); }
-  .pp-fact { display: grid; grid-template-columns: 24px 1fr; gap: calc(10px * var(--space-scale, 1)); align-items: start; }
+  .pp-fact { display: grid; grid-template-columns: 24px 1fr; gap: calc(10px * var(--space-scale, 1)); align-items: start; min-width: 0; }
   .pp-fact svg { width: 18px; height: 18px; color: hsl(var(--primary-text)); margin-top: 2px; }
   .pp-fact b { display: block; font-size: 14.5px; font-weight: 600; }
   .pp-fact span { font-size: 13.5px; color: hsl(var(--muted-foreground)); }
@@ -49,17 +50,29 @@
   .pp-request-sum b { display: block; font-size: 14.5px; font-weight: 600; }
   .pp-request-sum span { font-size: 13px; color: hsl(var(--muted-foreground)); }
   .pp-request-sum .pp-sum-price { margin-left: auto; font-family: var(--font-heading); font-weight: 700; font-size: 17px; letter-spacing: -0.01em; white-space: nowrap; }
+  .pp-request-sum .pp-sum-text { min-width: 0; }
 
   .pp-qty { max-width: 140px; }
 
+  .pp-more-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(16px * var(--space-scale, 1)); }
+  .pp-more-grid > * { min-width: 0; }
+  .pp-more-card { display: block; padding: calc(14px * var(--space-scale, 1)); text-decoration: none; color: inherit; }
+  .pp-more-img { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; background: hsl(var(--muted)); }
+  .pp-more-img img { width: 100%; height: 100%; object-fit: cover; }
+  .pp-more-meta { display: flex; align-items: baseline; gap: calc(10px * var(--space-scale, 1)); margin-top: calc(12px * var(--space-scale, 1)); flex-wrap: wrap; }
+  .pp-more-meta b { font-size: 15px; min-width: 0; }
+  .pp-more-price { font-family: var(--font-heading); font-weight: 700; white-space: nowrap; margin-left: auto; }
+
   @media (max-width: 900px) {
-    .pp-grid { grid-template-columns: 1fr; gap: calc(28px * var(--space-scale, 1)); }
-    .pp-request { margin-top: calc(28px * var(--space-scale, 1)); }
+    .pp-grid { grid-template-columns: minmax(0, 1fr); gap: calc(28px * var(--space-scale, 1)); }
+    .pp-request { margin-top: calc(8px * var(--space-scale, 1)); }
+    .pp-more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 520px) {
     .pp-wrap { padding-top: calc(20px * var(--space-scale, 1)); padding-bottom: calc(48px * var(--space-scale, 1)); }
     .pp-request { padding: calc(18px * var(--space-scale, 1)); }
     .pp-request-sum .pp-sum-price { margin-left: 0; width: 100%; }
+    .pp-more-grid { grid-template-columns: minmax(0, 1fr); }
   }
 </style><main data-screen="product" data-eid="e1">
   <div data-part="header" data-eid="e2"></div>
@@ -120,7 +133,7 @@
 
           <div class="pp-request-sum" data-eid="e46">
             <div class="pp-sum-thumb" data-eid="e47"><img alt="" data-sample="Product#1.photo" data-eid="e48"></div>
-            <div data-eid="e49">
+            <div class="pp-sum-text" data-eid="e49">
               <b data-sample="Product#1.name">Stoneware table lamp</b>
               <span data-eid="e50">One item per request</span>
             </div>
@@ -170,29 +183,26 @@
           <svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
-      <div class="ds-grid" data-eid="e78">
-        <a class="ds-card" data-goto="product" style="display:block;padding:calc(14px * var(--space-scale, 1));text-decoration:none;color:inherit" data-eid="e79">
-          <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:hsl(var(--muted))" data-eid="e80"><img alt="" style="width:100%;height:100%;object-fit:cover" data-sample="Product#2.photo" data-eid="e81"></div>
-          <div class="ds-row" style="margin-top:calc(12px * var(--space-scale, 1));align-items:baseline;gap:calc(10px * var(--space-scale, 1))" data-eid="e82">
-            <b style="font-size:15px" data-sample="Product#2.name">Oak side stool</b>
-            <span class="ds-spacer" data-eid="e83"></span>
-            <span style="font-family:var(--font-heading);font-weight:700;white-space:nowrap" data-sample="Product#2.price" data-eid="e84">£120.00</span>
+      <div class="pp-more-grid" data-eid="e78">
+        <a class="ds-card pp-more-card" data-goto="product" data-eid="e79">
+          <div class="pp-more-img" data-eid="e80"><img alt="" data-sample="Product#2.photo" data-eid="e81"></div>
+          <div class="pp-more-meta" data-eid="e82">
+            <b data-sample="Product#2.name">Oak side stool</b>
+            <span class="pp-more-price" data-sample="Product#2.price" data-eid="e84">£120.00</span>
           </div>
         </a>
-        <a class="ds-card" data-goto="product" style="display:block;padding:calc(14px * var(--space-scale, 1));text-decoration:none;color:inherit" data-eid="e85">
-          <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:hsl(var(--muted))" data-eid="e86"><img alt="" style="width:100%;height:100%;object-fit:cover" data-sample="Product#3.photo" data-eid="e87"></div>
-          <div class="ds-row" style="margin-top:calc(12px * var(--space-scale, 1));align-items:baseline;gap:calc(10px * var(--space-scale, 1))" data-eid="e88">
-            <b style="font-size:15px" data-sample="Product#3.name">Glazed bud vase</b>
-            <span class="ds-spacer" data-eid="e89"></span>
-            <span style="font-family:var(--font-heading);font-weight:700;white-space:nowrap" data-sample="Product#3.price" data-eid="e90">£32.50</span>
+        <a class="ds-card pp-more-card" data-goto="product" data-eid="e85">
+          <div class="pp-more-img" data-eid="e86"><img alt="" data-sample="Product#3.photo" data-eid="e87"></div>
+          <div class="pp-more-meta" data-eid="e88">
+            <b data-sample="Product#3.name">Glazed bud vase</b>
+            <span class="pp-more-price" data-sample="Product#3.price" data-eid="e90">£32.50</span>
           </div>
         </a>
-        <a class="ds-card" data-goto="product" style="display:block;padding:calc(14px * var(--space-scale, 1));text-decoration:none;color:inherit" data-eid="e91">
-          <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:hsl(var(--muted))" data-eid="e92"><img alt="" style="width:100%;height:100%;object-fit:cover" data-sample="Product#4.photo" data-eid="e93"></div>
-          <div class="ds-row" style="margin-top:calc(12px * var(--space-scale, 1));align-items:baseline;gap:calc(10px * var(--space-scale, 1))" data-eid="e94">
-            <b style="font-size:15px" data-sample="Product#4.name">Woven linen throw</b>
-            <span class="ds-spacer" data-eid="e95"></span>
-            <span style="font-family:var(--font-heading);font-weight:700;white-space:nowrap" data-sample="Product#4.price" data-eid="e96">£68.00</span>
+        <a class="ds-card pp-more-card" data-goto="product" data-eid="e91">
+          <div class="pp-more-img" data-eid="e92"><img alt="" data-sample="Product#4.photo" data-eid="e93"></div>
+          <div class="pp-more-meta" data-eid="e94">
+            <b data-sample="Product#4.name">Woven linen throw</b>
+            <span class="pp-more-price" data-sample="Product#4.price" data-eid="e96">£68.00</span>
           </div>
         </a>
       </div>

@@ -1,5 +1,5 @@
 {
-  "plan": 1,
+  "plan": 2,
   "screens": [
     {
       "key": "home",
@@ -171,9 +171,7 @@
         "SH-01",
         "ED-01"
       ],
-      "parts": [
-        "header"
-      ],
+      "parts": [],
       "links": [
         "editor"
       ],
