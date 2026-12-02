@@ -14,5 +14,5 @@ Existing T01-T04 items stay as they are.
 - [x] Rebuild Editors' area as redrawn (no skill)
 - [x] Rebuild Product form as redrawn (no skill)
 - [x] Rebuild Home page text screen as redrawn (no skill)
-- [ ] Rebuild Request list as redrawn (no skill)
-- [ ] Check and build app (no skill)
+- [x] Rebuild Request list as redrawn (no skill)
+- [x] Check and build app (no skill)
