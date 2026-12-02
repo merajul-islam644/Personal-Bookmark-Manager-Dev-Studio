@@ -7,5 +7,11 @@
   "data": {
     "schemas": "blocks/data/schemas",
     "rules": "blocks/data/rules.json"
+  },
+  "repo": {
+    "branch": "dev",
+    "fullName": "merajul-islam644/Personal-Bookmark-Manager-Dev-Studio",
+    "provider": "github",
+    "url": "https://github.com/merajul-islam644/Personal-Bookmark-Manager-Dev-Studio"
   }
 }
