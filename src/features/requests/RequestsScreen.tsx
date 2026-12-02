@@ -64,7 +64,7 @@ export function RequestsScreen({
       <main data-screen="requests" className="rq-wash">
         <div className="ds-deco rq-deco-a" aria-hidden="true" />
         <div className="ds-deco rq-deco-b" aria-hidden="true" />
-        <HeaderPart variant="editor" onNavigate={onNavigate} />
+        <HeaderPart variant="editor" onNavigate={onNavigate} currentPath="/editor/requests" />
         {situation === "empty" ? (
           <section data-state="empty">
             <div className="ds-page rq-page">

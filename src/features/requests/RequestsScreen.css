@@ -2,55 +2,56 @@
    this screen. Change nothing here; the build flattens the wrapper for every browser. */
 :where(.studio-screen-requests) {
   .rq-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
-  .rq-wash {
-    position: relative;
-    background:
-      radial-gradient(60% 90% at 12% 0%, hsl(var(--main-300) / 0.35), transparent 65%),
-      radial-gradient(50% 80% at 92% 10%, hsl(var(--accent-300) / 0.28), transparent 60%),
-      hsl(var(--background));
-    overflow-x: clip;
-  }
-  .dark & .rq-wash {
-    background:
-      radial-gradient(60% 90% at 12% 0%, hsl(var(--main-800) / 0.55), transparent 65%),
-      radial-gradient(50% 80% at 92% 10%, hsl(var(--accent-900) / 0.5), transparent 60%),
-      hsl(var(--background));
-  }
-  .rq-deco-a { top: -120px; right: -160px; width: 460px; height: 460px; border-radius: 999px; background: radial-gradient(circle at 40% 40%, hsl(var(--main-400) / 0.35), transparent 68%); }
-  .rq-deco-b { top: 340px; left: -180px; width: 420px; height: 420px; border-radius: 999px; background: radial-gradient(circle at 50% 50%, hsl(var(--accent-400) / 0.28), transparent 70%); }
+    .rq-wash {
+      position: relative;
+      background:
+        radial-gradient(60% 90% at 12% 0%, hsl(var(--main-300) / 0.35), transparent 65%),
+        radial-gradient(50% 80% at 92% 10%, hsl(var(--accent-300) / 0.28), transparent 60%),
+        hsl(var(--background));
+      overflow-x: clip;
+    }
+    .dark & .rq-wash {
+      background:
+        radial-gradient(60% 90% at 12% 0%, hsl(var(--main-800) / 0.55), transparent 65%),
+        radial-gradient(50% 80% at 92% 10%, hsl(var(--accent-900) / 0.5), transparent 60%),
+        hsl(var(--background));
+    }
+    .rq-deco-a { top: -120px; right: -160px; width: 460px; height: 460px; border-radius: 999px; background: radial-gradient(circle at 40% 40%, hsl(var(--main-400) / 0.35), transparent 68%); }
+    .rq-deco-b { top: 340px; left: -180px; width: 420px; height: 420px; border-radius: 999px; background: radial-gradient(circle at 50% 50%, hsl(var(--accent-400) / 0.28), transparent 70%); }
 
-  .rq-head { align-items: flex-end; }
-  .rq-eyebrow { display: inline-block; margin-bottom: calc(8px * var(--space-scale, 1)); }
-  .rq-headline { max-width: 22em; }
+    .rq-head { align-items: flex-end; }
+    .rq-eyebrow { display: inline-block; margin-bottom: calc(8px * var(--space-scale, 1)); }
+    .rq-headline { max-width: 22em; }
 
-  .rq-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(16px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
-  .rq-fig { padding: calc(20px * var(--space-scale, 1)); border-radius: var(--card-radius, var(--radius)); border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-shadow: var(--shadow); }
-  .rq-fig .ds-stat-value { font-variant-numeric: tabular-nums; }
-  .rq-fig-accent { background: hsl(var(--main-100)); border-color: transparent; }
-  .dark & .rq-fig-accent { background: hsl(var(--main-900)); }
-  .rq-fig-accent .ds-stat-label { color: hsl(var(--primary-text)); }
-  .rq-fig-accent .ds-stat-value { color: hsl(var(--primary-text)); }
-  .dark & .rq-fig-accent .ds-stat-label, .dark & .rq-fig-accent .ds-stat-value { color: hsl(var(--main-50)); }
+    .rq-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(16px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
+    .rq-fig { padding: calc(20px * var(--space-scale, 1)); border-radius: var(--card-radius, var(--radius)); border: 1px solid hsl(var(--border)); background: hsl(var(--card)); box-shadow: var(--shadow); }
+    .rq-fig .ds-stat-value { font-variant-numeric: tabular-nums; }
+    .rq-fig-accent { background: hsl(var(--main-100)); border-color: transparent; }
+    .dark & .rq-fig-accent { background: hsl(var(--main-900)); }
+    .rq-fig-accent .ds-stat-label { color: hsl(var(--primary-text)); }
+    .rq-fig-accent .ds-stat-value { color: hsl(var(--primary-text)); }
+    .dark & .rq-fig-accent .ds-stat-label, .dark .rq-fig-accent .ds-stat-value { color: hsl(var(--main-50)); }
 
-  .rq-filter { margin-top: calc(24px * var(--space-scale, 1)); }
-  .rq-count { font-size: 14px; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
-  .rq-who b { display: block; font-weight: 600; color: hsl(var(--foreground)); }
-  .rq-who a { display: block; font-size: 13px; color: hsl(var(--primary-text)); text-decoration: none; word-break: break-all; }
-  .rq-who span { display: block; font-size: 13px; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
-  .rq-prod { font-weight: 600; color: hsl(var(--foreground)); }
-  .rq-prod-wrap { min-width: 12em; }
-  .rq-num { text-align: right; }
-  .rq-when { color: hsl(var(--muted-foreground)); }
-  .rq-link { background: none; border: 0; padding: 0; font: inherit; color: hsl(var(--primary-text)); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-  .rq-actions { margin-top: calc(16px * var(--space-scale, 1)); }
-  .rq-only-narrow { display: none; }
+    .rq-filter { margin-top: calc(24px * var(--space-scale, 1)); }
+    .rq-count { font-size: 14px; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
+    .rq-who b { display: block; font-weight: 600; color: hsl(var(--foreground)); }
+    .rq-who a { display: block; font-size: 13px; color: hsl(var(--primary-text)); text-decoration: none; word-break: break-all; }
+    .rq-who span { display: block; font-size: 13px; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
+    .rq-prod { font-weight: 600; color: hsl(var(--foreground)); }
+    .rq-prod-wrap { min-width: 12em; }
+    .rq-num { text-align: right; }
+    .rq-when { color: hsl(var(--muted-foreground)); }
+    .rq-link { background: none; border: 0; padding: 0; font: inherit; color: hsl(var(--primary-text)); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+    .rq-actions { margin-top: calc(16px * var(--space-scale, 1)); }
+    .rq-only-narrow { display: none; }
+    .rq-body { margin-top: calc(16px * var(--space-scale, 1)); }
 
-  @media (max-width: 900px) {
-    .rq-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .rq-only-wide { display: none; }
-    .rq-only-narrow { display: inline; }
-  }
-  @media (max-width: 560px) {
-    .rq-figs { grid-template-columns: 1fr; }
-  }
+    @media (max-width: 900px) {
+      .rq-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .rq-only-wide { display: none; }
+      .rq-only-narrow { display: inline; }
+    }
+    @media (max-width: 560px) {
+      .rq-figs { grid-template-columns: 1fr; }
+    }
 }
