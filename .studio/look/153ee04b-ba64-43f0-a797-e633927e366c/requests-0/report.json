@@ -1,0 +1,5075 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:09:36.086Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2513,
+        "title": "Request list",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 90,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2513
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2513
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 174,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2391
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2513
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 157
+          },
+          "content": {
+            "left": 16,
+            "right": 351
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 766,
+            "width": 722,
+            "height": 1682
+          },
+          "content": {
+            "left": 31,
+            "right": 725
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Grace Okonkwo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Henrik Larsen",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Sofia Marchetti",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2513,
+        "title": "Request list",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 90,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2513
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2513
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 174,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2391
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2513
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 157
+          },
+          "content": {
+            "left": 16,
+            "right": 351
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 766,
+            "width": 722,
+            "height": 1682
+          },
+          "content": {
+            "left": 31,
+            "right": 725
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Grace Okonkwo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Henrik Larsen",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Sofia Marchetti",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1705,
+        "title": "Request list",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 534,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1705
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1705
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 174,
+            "width": 493,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 1583
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1705
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 786,
+            "height": 110
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 609,
+            "width": 784,
+            "height": 1031
+          },
+          "content": {
+            "left": 39,
+            "right": 795
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Grace Okonkwo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Henrik Larsen",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Sofia Marchetti",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1705,
+        "title": "Request list",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 534,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1705
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1705
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 174,
+            "width": 493,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 1583
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1705
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 786,
+            "height": 110
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 609,
+            "width": 784,
+            "height": 1031
+          },
+          "content": {
+            "left": 39,
+            "right": 795
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Grace Okonkwo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Henrik Larsen",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Sofia Marchetti",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell:\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell:\n            - group",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1606,
+        "title": "Request list",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 980,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1606
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1606
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 155,
+              "y": 447,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 147,
+              "y": 456,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 220,
+              "y": 76,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 230,
+              "y": 76,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 173,
+            "width": 493,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1485
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1606
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 1072,
+            "height": 122
+          },
+          "content": {
+            "left": 104,
+            "right": 1161
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 105,
+            "y": 510,
+            "width": 1070,
+            "height": 1031
+          },
+          "content": {
+            "left": 119,
+            "right": 1117
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as not replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as not replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied Reply by email Mark as not replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Request list",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/requests-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1606,
+        "title": "Request list",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-a",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 980,
+              "y": -120,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1606
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco rq-deco-b",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 340,
+              "width": 420,
+              "height": 420
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "rq-wash",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1606
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 167,
+              "y": 447,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 159,
+              "y": 456,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 231,
+              "y": 76,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 241,
+              "y": 76,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Order requests",
+          "text": "Order requests",
+          "classes": "ds-h1 rq-headline",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 173,
+            "width": 493,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1485
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "rq-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1606
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Order requests",
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 1072,
+            "height": 122
+          },
+          "content": {
+            "left": 104,
+            "right": 1161
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 105,
+            "y": 510,
+            "width": 1070,
+            "height": 1031
+          },
+          "content": {
+            "left": 119,
+            "right": 1117
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Back to the editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "All requests",
+            "primary": false,
+            "radius": 8,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Waiting for a reply",
+            "primary": false,
+            "radius": 8,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Ana Ferreira",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Tom Asquith",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Priya Shah",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as not replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Marco Bianchi",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Lena Kowalski",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as not replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yusuf Demir",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Reply by email",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Mark as replied",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Back to the editors' area"
+        },
+        {
+          "target": "requests",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as replied"
+        },
+        {
+          "target": "requests",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        },
+        {
+          "target": "requests",
+          "text": "sofia.marchetti@lanemail.example"
+        },
+        {
+          "target": "request-reply",
+          "text": "Reply by email"
+        },
+        {
+          "target": "request-reply",
+          "text": "Mark as not replied"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "ana.ferreira@postbox.example"
+        },
+        {
+          "href": "#",
+          "text": "t.asquith@mailreach.example"
+        },
+        {
+          "href": "#",
+          "text": "priya.shah@homebox.example"
+        },
+        {
+          "href": "#",
+          "text": "marco.b@workshed.example"
+        },
+        {
+          "href": "#",
+          "text": "lena.kowalski@coldpost.example"
+        },
+        {
+          "href": "#",
+          "text": "yusuf.demir@frontdoor.example"
+        },
+        {
+          "href": "#",
+          "text": "grace.okonkwo@northmail.example"
+        },
+        {
+          "href": "#",
+          "text": "h.larsen@seaside.example"
+        },
+        {
+          "href": "#",
+          "text": "sofia.marchetti@lanemail.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Order requests",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All requests",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Waiting for a reply",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "All requests",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 10,
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "ana.ferreira@postbox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Ana Ferreira",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "t.asquith@mailreach.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Tom Asquith",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "priya.shah@homebox.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Priya Shah",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "marco.b@workshed.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Marco Bianchi",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "lena.kowalski@coldpost.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Lena Kowalski",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "yusuf.demir@frontdoor.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yusuf Demir",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "grace.okonkwo@northmail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Grace Okonkwo",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "h.larsen@seaside.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Henrik Larsen",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "sofia.marchetti@lanemail.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Reply by email",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Mark as not replied",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Sofia Marchetti",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Editors' area",
+        "Order requests",
+        "Newest first. Reply by email, then mark it so the list tells you what still needs an answer.",
+        "Back to the editors' area",
+        "Waiting for a reply",
+        "7",
+        "Requests this week",
+        "12",
+        "Requests all time",
+        "148",
+        "All requests",
+        "Waiting for a reply",
+        "All requests",
+        "9 requests",
+        "Product",
+        "Shopper",
+        "Quantity",
+        "Sent",
+        "Reply",
+        "Actions",
+        "Brass desk lamp",
+        "Ana Ferreira",
+        "ana.ferreira@postbox.example",
+        "07700 900312",
+        "2",
+        "Today, 9:14 am",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Linen table runner, long",
+        "Tom Asquith",
+        "t.asquith@mailreach.example",
+        "07700 900488",
+        "1",
+        "Today, 7:42 am",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Stoneware mug, glazed blue",
+        "Priya Shah",
+        "priya.shah@homebox.example",
+        "01632 960 557",
+        "4",
+        "Yesterday, 6:05 pm",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Oak wall shelf",
+        "Marco Bianchi",
+        "marco.b@workshed.example",
+        "07700 900741",
+        "1",
+        "Yesterday, 11:20 am",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Wool throw, oatmeal",
+        "Lena Kowalski",
+        "lena.kowalski@coldpost.example",
+        "07700 900903",
+        "1",
+        "3 March 2025",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Ceramic planter with tray",
+        "Yusuf Demir",
+        "yusuf.demir@frontdoor.example",
+        "01632 960 188",
+        "3",
+        "2 March 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Hand-thrown jug",
+        "Grace Okonkwo",
+        "grace.okonkwo@northmail.example",
+        "07700 900256",
+        "1",
+        "27 February 2025",
+        "Waiting for a reply",
+        "Reply by email",
+        "Mark as replied",
+        "Cork coasters, set of six",
+        "Henrik Larsen",
+        "h.larsen@seaside.example",
+        "01632 960 704",
+        "2",
+        "24 February 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied",
+        "Small brass wall clock",
+        "Sofia Marchetti",
+        "sofia.marchetti@lanemail.example",
+        "07700 900617",
+        "1",
+        "21 February 2025",
+        "Replied",
+        "Reply by email",
+        "Mark as not replied"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 5,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "request-reply",
+            "name": "the Reply by email link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Editors' area\n  - heading \"Order requests\" [level=1]\n  - paragraph: Newest first. Reply by email, then mark it so the list tells you what still needs an answer.\n  - text: Back to the editors' area Waiting for a reply 7 Requests this week 12 Requests all time 148\n  - tablist:\n    - tab \"All requests\" [selected]\n    - tab \"Waiting for a reply\"\n  - tabpanel:\n    - heading \"All requests\" [level=2]\n    - text: 9 requests\n    - table:\n      - rowgroup:\n        - row \"Product Shopper Quantity Sent Reply Actions\":\n          - columnheader \"Product\"\n          - columnheader \"Shopper\"\n          - columnheader \"Quantity\"\n          - columnheader \"Sent\"\n          - columnheader \"Reply\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Brass desk lamp Ana Ferreira ana.ferreira@postbox.example 07700 900312 2 Today, 9:14 am Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Brass desk lamp\"\n          - cell \"Ana Ferreira ana.ferreira@postbox.example 07700 900312\":\n            - text: Ana Ferreira\n            - link \"ana.ferreira@postbox.example\":\n              - /url: \"#\"\n            - text: 07700 900312\n          - cell \"2\"\n          - cell \"Today, 9:14 am\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Linen table runner, long Tom Asquith t.asquith@mailreach.example 07700 900488 1 Today, 7:42 am Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Linen table runner, long\"\n          - cell \"Tom Asquith t.asquith@mailreach.example 07700 900488\":\n            - text: Tom Asquith\n            - link \"t.asquith@mailreach.example\":\n              - /url: \"#\"\n            - text: 07700 900488\n          - cell \"1\"\n          - cell \"Today, 7:42 am\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Stoneware mug, glazed blue Priya Shah priya.shah@homebox.example 01632 960 557 4 Yesterday, 6:05 pm Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Stoneware mug, glazed blue\"\n          - cell \"Priya Shah priya.shah@homebox.example 01632 960 557\":\n            - text: Priya Shah\n            - link \"priya.shah@homebox.example\":\n              - /url: \"#\"\n            - text: 01632 960 557\n          - cell \"4\"\n          - cell \"Yesterday, 6:05 pm\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Oak wall shelf Marco Bianchi marco.b@workshed.example 07700 900741 1 Yesterday, 11:20 am Replied Reply by email Mark as not replied\":\n          - cell \"Oak wall shelf\"\n          - cell \"Marco Bianchi marco.b@workshed.example 07700 900741\":\n            - text: Marco Bianchi\n            - link \"marco.b@workshed.example\":\n              - /url: \"#\"\n            - text: 07700 900741\n          - cell \"1\"\n          - cell \"Yesterday, 11:20 am\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Wool throw, oatmeal Lena Kowalski lena.kowalski@coldpost.example 07700 900903 1 3 March 2025 Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Wool throw, oatmeal\"\n          - cell \"Lena Kowalski lena.kowalski@coldpost.example 07700 900903\":\n            - text: Lena Kowalski\n            - link \"lena.kowalski@coldpost.example\":\n              - /url: \"#\"\n            - text: 07700 900903\n          - cell \"1\"\n          - cell \"3 March 2025\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Ceramic planter with tray Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188 3 2 March 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Ceramic planter with tray\"\n          - cell \"Yusuf Demir yusuf.demir@frontdoor.example 01632 960 188\":\n            - text: Yusuf Demir\n            - link \"yusuf.demir@frontdoor.example\":\n              - /url: \"#\"\n            - text: 01632 960 188\n          - cell \"3\"\n          - cell \"2 March 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Hand-thrown jug Grace Okonkwo grace.okonkwo@northmail.example 07700 900256 1 27 February 2025 Waiting for a reply Reply by email Mark as replied\":\n          - cell \"Hand-thrown jug\"\n          - cell \"Grace Okonkwo grace.okonkwo@northmail.example 07700 900256\":\n            - text: Grace Okonkwo\n            - link \"grace.okonkwo@northmail.example\":\n              - /url: \"#\"\n            - text: 07700 900256\n          - cell \"1\"\n          - cell \"27 February 2025\"\n          - cell \"Waiting for a reply\"\n          - cell \"Reply by email Mark as replied\":\n            - button \"Reply by email\"\n            - button \"Mark as replied\"\n            - group\n        - row \"Cork coasters, set of six Henrik Larsen h.larsen@seaside.example 01632 960 704 2 24 February 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Cork coasters, set of six\"\n          - cell \"Henrik Larsen h.larsen@seaside.example 01632 960 704\":\n            - text: Henrik Larsen\n            - link \"h.larsen@seaside.example\":\n              - /url: \"#\"\n            - text: 01632 960 704\n          - cell \"2\"\n          - cell \"24 February 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group\n        - row \"Small brass wall clock Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617 1 21 February 2025 Replied Reply by email Mark as not replied\":\n          - cell \"Small brass wall clock\"\n          - cell \"Sofia Marchetti sofia.marchetti@lanemail.example 07700 900617\":\n            - text: Sofia Marchetti\n            - link \"sofia.marchetti@lanemail.example\":\n              - /url: \"#\"\n            - text: 07700 900617\n          - cell \"1\"\n          - cell \"21 February 2025\"\n          - cell \"Replied\"\n          - cell \"Reply by email Mark as not replied\":\n            - button \"Reply by email\"\n            - button \"Mark as not replied\"\n            - group",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:09:56.452Z"
+}

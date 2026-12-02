@@ -1,21 +1,44 @@
-// Ported by Studio from the agreed design .studio/designs/screens/home.html, at the start of a build.
-// Its markup, classes and CSS are the design's: wire real data, translation keys, routes and SDK
-// actions into it and change nothing visual. Studio writes it again only when the design is redrawn;
-// then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import { HeaderPart } from "../../app/layout/HeaderPart";
 import { FooterPart } from "../../app/layout/FooterPart";
+import { useT } from "../../lib/i18n/LocalizationProvider";
+import type { TranslationKey } from "../../lib/i18n/dictionary";
+import { formatPrice } from "../content/format";
 import "./HomeScreen.css";
 
-/** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
 export type HomeScreenSituation = "normal" | "empty";
 
-export function HomeScreen({ situation = "normal", onNavigate }: { situation?: HomeScreenSituation; onNavigate?: (path: string) => void }) {
+export type HomeText = {
+  headline: string;
+  intro: string;
+  buttonLabel: string;
+};
+
+export type HomeFeaturedProduct = {
+  name: string;
+  price: number;
+};
+
+export function HomeScreen({
+  situation = "normal",
+  homeText,
+  featured,
+  currency,
+  onNavigate
+}: {
+  situation?: HomeScreenSituation;
+  homeText: HomeText;
+  featured?: HomeFeaturedProduct;
+  currency?: string;
+  onNavigate?: (path: string) => void;
+}) {
+  const { t } = useT();
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
     onNavigate(path);
   };
+  const tr = (key: TranslationKey) => t(key);
   return (
     <div className="studio-screen-home" style={{ display: "contents" }}>
       <main data-screen="home">
@@ -32,10 +55,9 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                         <path d="M9 7V5.5a3 3 0 0 1 6 0V7" />
                       </svg>
                     </div>
-                    <span className="ds-eyebrow">The shop</span>
-                    <h2 className="ds-h2">No products yet.</h2>
-                    <p className="ds-muted">The shop team is still filling the shelves. Check back soon.</p>
-                    <a href="/editor" className="ds-btn" data-goto="editor" onClick={goTo("/editor")}>Go to the editors' area</a>
+                    <span className="ds-eyebrow">{tr("home.emptyEyebrow")}</span>
+                    <h2 className="ds-h2">{tr("home.emptyTitle")}</h2>
+                    <p className="ds-muted">{tr("home.emptyText")}</p>
                   </div>
                 </div>
               </section>
@@ -44,25 +66,25 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
               <div className="ds-page">
                 <div className="hm-hero-grid">
                   <div className="hm-glass">
-                    <span className="ds-eyebrow">The shop</span>
-                    <h1 className="ds-display hm-title" data-sample="Home page text#1.headline">Ecommerce App</h1>
-                    <p className="hm-intro" data-sample="Home page text#1.intro">Single items, sent as order requests.</p>
+                    <span className="ds-eyebrow">{tr("home.eyebrow")}</span>
+                    <h1 className="ds-display hm-title">{homeText.headline}</h1>
+                    <p className="hm-intro">{homeText.intro}</p>
                     <div className="hm-cta">
-                      <a href="/products" className="ds-btn ds-btn-lg" data-goto="products" data-sample="Home page text#1.buttonLabel" onClick={goTo("/products")}>See the products</a>
+                      <a href="/products" className="ds-btn ds-btn-lg" data-goto="products" onClick={goTo("/products")}>{homeText.buttonLabel}</a>
                       {" "}
-                      <span className="hm-cta-note">Browse, pick one item, send a request.</span>
+                      <span className="hm-cta-note">{tr("home.ctaNote")}</span>
                     </div>
                   </div>
-                  <div className="hm-window ds-glass" aria-label="A product from the shop">
+                  <div className="hm-window ds-glass" aria-label={tr("home.windowLabel")}>
                     <div className="hm-window-frame">
-                      <div className="ds-img" data-sample="" />
+                      <div className="ds-img" />
                     </div>
                     <div className="hm-window-strip">
                       <div style={{ minWidth: "0" }}>
-                        <div className="hm-strip-label">In the shop now</div>
-                        <div className="hm-strip-name" data-sample="Product#1.name">Oak table lamp with a linen shade</div>
+                        <div className="hm-strip-label">{tr("home.inTheShopNow")}</div>
+                        <div className="hm-strip-name">{featured?.name ?? ""}</div>
                       </div>
-                      <div className="hm-strip-price" data-sample="Product#1.price">£48.00</div>
+                      <div className="hm-strip-price">{featured ? formatPrice(featured.price, currency) : ""}</div>
                     </div>
                   </div>
                 </div>
@@ -71,20 +93,20 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
           </section>
           <section className="ds-band hm-band">
             <div className="ds-page">
-              <span className="ds-eyebrow">How it works</span>
-              <h2 className="ds-h2" style={{ margin: "calc(10px * var(--space)) 0 0" }}>One item, one request, a real reply.</h2>
+              <span className="ds-eyebrow">{tr("home.howItWorks")}</span>
+              <h2 className="ds-h2" style={{ margin: "calc(10px * var(--space)) 0 0" }}>{tr("home.howTitle")}</h2>
               <div className="hm-steps">
                 <div className="hm-step">
-                  <h3 className="ds-h3">Look around</h3>
-                  <p>See the products, open the one you like and read what it is.</p>
+                  <h3 className="ds-h3">{tr("home.step1Title")}</h3>
+                  <p>{tr("home.step1Text")}</p>
                 </div>
                 <div className="hm-step">
-                  <h3 className="ds-h3">Send a request</h3>
-                  <p>Your name, email, phone and how many you want. Nothing is paid on the site.</p>
+                  <h3 className="ds-h3">{tr("home.step2Title")}</h3>
+                  <p>{tr("home.step2Text")}</p>
                 </div>
                 <div className="hm-step">
-                  <h3 className="ds-h3">Get a reply</h3>
-                  <p>The shop team writes back to your email about your request.</p>
+                  <h3 className="ds-h3">{tr("home.step3Title")}</h3>
+                  <p>{tr("home.step3Text")}</p>
                 </div>
               </div>
             </div>
@@ -93,11 +115,11 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
             <div className="ds-page">
               <div className="hm-glass hm-close-card">
                 <div>
-                  <h2 className="ds-h2">Ready when you are.</h2>
-                  <p>Every item is sent as an order request, so the shop team can answer you by email.</p>
+                  <h2 className="ds-h2">{tr("home.closeTitle")}</h2>
+                  <p>{tr("home.closeText")}</p>
                 </div>
                 <div className="hm-close-actions">
-                  <a href="/products" className="ds-btn ds-btn-secondary ds-btn-lg" data-goto="products" onClick={goTo("/products")}>See the products</a>
+                  <a href="/products" className="ds-btn ds-btn-secondary ds-btn-lg" data-goto="products" onClick={goTo("/products")}>{tr("home.seeTheProducts")}</a>
                 </div>
               </div>
             </div>

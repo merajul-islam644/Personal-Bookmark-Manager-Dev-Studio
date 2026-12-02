@@ -1,0 +1,3429 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+  "kind": "file",
+  "situation": "not-allowed",
+  "startedAt": "2026-12-02T07:09:06.968Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 417,
+        "height": 3448,
+        "title": "Product page",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 27,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 142,
+            "width": 242,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2796
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2982,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3448
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 16,
+            "y": 142,
+            "width": 358,
+            "height": 28
+          },
+          "content": {
+            "left": 16,
+            "right": 258
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 35,
+            "y": 1280,
+            "width": 320,
+            "height": 506
+          },
+          "content": {
+            "left": 35,
+            "right": 355
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 16,
+            "y": 1838,
+            "width": 358,
+            "height": 1032
+          },
+          "content": {
+            "left": 16,
+            "right": 359
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 3392,
+            "width": 390,
+            "height": 56
+          },
+          "content": {
+            "left": 28,
+            "right": 288
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2982,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 417,
+        "height": 3448,
+        "title": "Product page",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 27,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 142,
+            "width": 242,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2796
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2982,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3448
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 16,
+            "y": 142,
+            "width": 358,
+            "height": 28
+          },
+          "content": {
+            "left": 16,
+            "right": 258
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 35,
+            "y": 1280,
+            "width": 320,
+            "height": 506
+          },
+          "content": {
+            "left": 35,
+            "right": 355
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 16,
+            "y": 1838,
+            "width": 358,
+            "height": 1032
+          },
+          "content": {
+            "left": 16,
+            "right": 359
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 3392,
+            "width": 390,
+            "height": 56
+          },
+          "content": {
+            "left": 28,
+            "right": 288
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2982,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 901,
+        "height": 2777,
+        "title": "Product page",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 67,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 253,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 2256
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2442,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2777
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 29
+          },
+          "content": {
+            "left": 24,
+            "right": 277
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 49,
+            "y": 1537,
+            "width": 736,
+            "height": 406
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 24,
+            "y": 2016,
+            "width": 786,
+            "height": 297
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2721,
+            "width": 834,
+            "height": 56
+          },
+          "content": {
+            "left": 36,
+            "right": 296
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2442,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 901,
+        "height": 2777,
+        "title": "Product page",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 67,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 253,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 2256
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2442,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2777
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 29
+          },
+          "content": {
+            "left": 24,
+            "right": 277
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 49,
+            "y": 1537,
+            "width": 736,
+            "height": 406
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 24,
+            "y": 2016,
+            "width": 786,
+            "height": 297
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2721,
+            "width": 834,
+            "height": 56
+          },
+          "content": {
+            "left": 36,
+            "right": 296
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2442,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 1280,
+        "height": 1936,
+        "title": "Product page",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 155,
+              "y": 86,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 147,
+              "y": 95,
+              "width": 66,
+              "height": 20
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 356,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1440
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1624,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1936
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 41
+          },
+          "content": {
+            "left": 104,
+            "right": 460
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 762,
+            "y": 444,
+            "width": 389,
+            "height": 506
+          },
+          "content": {
+            "left": 762,
+            "right": 1151
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 104,
+            "y": 1196,
+            "width": 1072,
+            "height": 301
+          },
+          "content": {
+            "left": 104,
+            "right": 1141
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1880,
+            "width": 1280,
+            "height": 56
+          },
+          "content": {
+            "left": 116,
+            "right": 376
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1624,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Product page",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": false
+      },
+      "document": {
+        "width": 1280,
+        "height": 1936,
+        "title": "Product page",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 167,
+              "y": 86,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 159,
+              "y": 95,
+              "width": 66,
+              "height": 20
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "text": "Stoneware table lamp",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 356,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1440
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "More from the shop",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1624,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1936
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Stoneware table lamp",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 41
+          },
+          "content": {
+            "left": 104,
+            "right": 460
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 762,
+            "y": 444,
+            "width": 389,
+            "height": 506
+          },
+          "content": {
+            "left": 762,
+            "right": 1151
+          }
+        },
+        {
+          "kind": "section",
+          "name": "More items",
+          "box": {
+            "x": 104,
+            "y": 1196,
+            "width": 1072,
+            "height": 301
+          },
+          "content": {
+            "left": 104,
+            "right": 1141
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1880,
+            "width": 1280,
+            "height": 56
+          },
+          "content": {
+            "left": 116,
+            "right": 376
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1624,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Send order request",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "product",
+          "text": "Oak side stool £120.00"
+        },
+        {
+          "target": "product",
+          "text": "Glazed bud vase £32.50"
+        },
+        {
+          "target": "product",
+          "text": "Woven linen throw £68.00"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware table lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Stoneware table lamp on a wooden shelf",
+          "depth": 1
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Request this item",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Your name",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Email",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "Phone number",
+          "depth": 3
+        },
+        {
+          "role": "textbox",
+          "name": "How many",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Send order request",
+          "depth": 3
+        },
+        {
+          "role": "region",
+          "name": "More items",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "More from the shop",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Stoneware table lamp",
+        "£84.00",
+        "each",
+        "A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.",
+        "Each one is thrown by hand",
+        ", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.",
+        "One item per request",
+        "No bundles, sizes or options. What you see is what the maker sends.",
+        "The shop replies by email",
+        "Send a request and someone on the team writes back to you.",
+        "Nothing is paid here",
+        "Payment and postage are agreed in that reply.",
+        "Request this item",
+        "Tell us who you are and how many you want. We reply by email, usually the same day.",
+        "Stoneware table lamp",
+        "One item per request",
+        "£84.00",
+        "Your name",
+        "Email",
+        "We reply to this address, so check it reads right.",
+        "Phone number",
+        "How many",
+        "Send order request",
+        "Your details only go to the shop team. Nothing is paid and no basket is kept.",
+        "Next to this one",
+        "More from the shop",
+        "See the products",
+        "Oak side stool",
+        "£120.00",
+        "Glazed bud vase",
+        "£32.50",
+        "Woven linen throw",
+        "£68.00",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments",
+        "This item is not open for requests right now."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Stoneware table lamp\" [level=1]\n  - img \"Stoneware table lamp on a wooden shelf\"\n  - text: £84.00 each\n  - paragraph:\n    - text: A hand-thrown lamp in warm grey stoneware, glazed so it catches the light when the bulb is on. It stands about 38 cm tall with a linen shade, and the switch sits on the cord.\n    - strong: Each one is thrown by hand\n    - text: \", so the surface and the height vary a little from photo to photo. Wipe with a dry cloth; the shade is not washable.\"\n  - text: One item per request No bundles, sizes or options. What you see is what the maker sends. The shop replies by email Send a request and someone on the team writes back to you. Nothing is paid here Payment and postage are agreed in that reply.\n  - complementary:\n    - heading \"Request this item\" [level=2]\n    - paragraph: Tell us who you are and how many you want. We reply by email, usually the same day.\n    - text: Stoneware table lamp One item per request £84.00 Your name\n    - textbox \"Your name\":\n      - /placeholder: Ana Ferreira\n    - text: Email\n    - textbox \"Email\":\n      - /placeholder: ana@example.com\n    - paragraph: We reply to this address, so check it reads right.\n    - text: Phone number\n    - textbox \"Phone number\":\n      - /placeholder: 07700 900 123\n    - text: How many\n    - spinbutton \"How many\": \"1\"\n    - button \"Send order request\"\n    - paragraph: Your details only go to the shop team. Nothing is paid and no basket is kept.\n  - region \"More items\":\n    - text: Next to this one\n    - heading \"More from the shop\" [level=2]\n    - text: See the products Oak side stool £120.00 Glazed bud vase £32.50 Woven linen throw £68.00\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments This item is not open for requests right now.",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:09:32.665Z"
+}

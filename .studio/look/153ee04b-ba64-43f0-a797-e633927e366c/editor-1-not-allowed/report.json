@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+  "kind": "file",
+  "situation": "not-allowed",
+  "startedAt": "2026-12-02T07:09:54.966Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 558
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 32,
+            "y": 170,
+            "width": 326,
+            "height": 28
+          },
+          "content": {
+            "left": 32,
+            "right": 291
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 32,
+            "y": 222,
+            "width": 326,
+            "height": 419
+          },
+          "content": {
+            "left": 83,
+            "right": 307
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 558
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 32,
+            "y": 170,
+            "width": 326,
+            "height": 28
+          },
+          "content": {
+            "left": 32,
+            "right": 291
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 32,
+            "y": 222,
+            "width": 326,
+            "height": 419
+          },
+          "content": {
+            "left": 83,
+            "right": 307
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 532
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 48,
+            "y": 170,
+            "width": 738,
+            "height": 29
+          },
+          "content": {
+            "left": 48,
+            "right": 318
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 48,
+            "y": 223,
+            "width": 738,
+            "height": 375
+          },
+          "content": {
+            "left": 229,
+            "right": 605
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 532
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 48,
+            "y": 170,
+            "width": 738,
+            "height": 29
+          },
+          "content": {
+            "left": 48,
+            "right": 318
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 48,
+            "y": 223,
+            "width": 738,
+            "height": 375
+          },
+          "content": {
+            "left": 229,
+            "right": 605
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 543
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 128,
+            "y": 169,
+            "width": 1024,
+            "height": 41
+          },
+          "content": {
+            "left": 128,
+            "right": 509
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 128,
+            "y": 234,
+            "width": 1024,
+            "height": 375
+          },
+          "content": {
+            "left": 452,
+            "right": 828
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 543
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 128,
+            "y": 169,
+            "width": 1024,
+            "height": 41
+          },
+          "content": {
+            "left": 128,
+            "right": 509
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 128,
+            "y": 234,
+            "width": 1024,
+            "height": 375
+          },
+          "content": {
+            "left": 452,
+            "right": 828
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Go to sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "sign-in",
+          "text": "Go to sign in"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Your shop, kept current",
+        "This area is for the shop team.",
+        "Only people invited as editors can open the editors' area.",
+        "Go to sign in"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Your shop, kept current\" [level=1]\n  - img\n  - paragraph: This area is for the shop team.\n  - paragraph: Only people invited as editors can open the editors' area.\n  - text: Go to sign in",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:10:09.749Z"
+}

@@ -1,0 +1,170 @@
+{
+  "records": {
+    "Home page text": [
+      {
+        "itemId": "home-page-text-1",
+        "headline": "Ecommerce App",
+        "intro": "Single items, sent as order requests.",
+        "buttonLabel": "See the products"
+      }
+    ],
+    "Product": [
+      {
+        "itemId": "product-1",
+        "name": "Oak table lamp with a linen shade",
+        "price": "\u00A348.00",
+        "position": "1",
+        "description": "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "savedAt": "14 July 2025"
+      },
+      {
+        "itemId": "product-2",
+        "position": "2",
+        "name": "Wool throw, moss green",
+        "description": "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "price": "\u00A394.50"
+      },
+      {
+        "itemId": "product-3",
+        "name": "Stoneware jug, glazed cream",
+        "position": "3",
+        "description": "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "price": "\u00A336.00"
+      },
+      {
+        "itemId": "product-4",
+        "position": "4",
+        "name": "Set of four oak coasters",
+        "description": "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "price": "\u00A318.00"
+      },
+      {
+        "itemId": "product-5",
+        "position": "5",
+        "name": "Beeswax candles, pair",
+        "description": "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "price": "\u00A324.00"
+      },
+      {
+        "itemId": "product-6",
+        "position": "6",
+        "name": "Linen tea towel, wide stripe",
+        "description": "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "price": "\u00A312.00"
+      }
+    ],
+    "shop": [
+      {
+        "itemId": "shop-1",
+        "currency": "\u00A3"
+      }
+    ],
+    "Order request": [
+      {
+        "itemId": "order-request-1",
+        "product": "Brass desk lamp",
+        "name": "Ana Ferreira",
+        "email": "ana.ferreira@postbox.example",
+        "phone": "07700 900312",
+        "quantity": "2",
+        "sentAt": "Today, 9:14 am"
+      },
+      {
+        "itemId": "order-request-2",
+        "product": "Linen table runner, long",
+        "name": "Tom Asquith",
+        "email": "t.asquith@mailreach.example",
+        "phone": "07700 900488",
+        "quantity": "1",
+        "sentAt": "Today, 7:42 am"
+      },
+      {
+        "itemId": "order-request-3",
+        "product": "Stoneware mug, glazed blue",
+        "name": "Priya Shah",
+        "email": "priya.shah@homebox.example",
+        "phone": "01632 960 557",
+        "quantity": "4",
+        "sentAt": "Yesterday, 6:05 pm"
+      },
+      {
+        "itemId": "order-request-4",
+        "product": "Oak wall shelf",
+        "name": "Marco Bianchi",
+        "email": "marco.b@workshed.example",
+        "phone": "07700 900741",
+        "quantity": "1",
+        "sentAt": "Yesterday, 11:20 am"
+      },
+      {
+        "itemId": "order-request-5",
+        "product": "Wool throw, oatmeal",
+        "name": "Lena Kowalski",
+        "email": "lena.kowalski@coldpost.example",
+        "phone": "07700 900903",
+        "quantity": "1",
+        "sentAt": "3 March 2025"
+      },
+      {
+        "itemId": "order-request-6",
+        "product": "Ceramic planter with tray",
+        "name": "Yusuf Demir",
+        "email": "yusuf.demir@frontdoor.example",
+        "phone": "01632 960 188",
+        "quantity": "3",
+        "sentAt": "2 March 2025"
+      },
+      {
+        "itemId": "order-request-7",
+        "product": "Hand-thrown jug",
+        "name": "Grace Okonkwo",
+        "email": "grace.okonkwo@northmail.example",
+        "phone": "07700 900256",
+        "quantity": "1",
+        "sentAt": "27 February 2025"
+      },
+      {
+        "itemId": "order-request-8",
+        "product": "Cork coasters, set of six",
+        "name": "Henrik Larsen",
+        "email": "h.larsen@seaside.example",
+        "phone": "01632 960 704",
+        "quantity": "2",
+        "sentAt": "24 February 2025"
+      },
+      {
+        "itemId": "order-request-9",
+        "product": "Small brass wall clock",
+        "name": "Sofia Marchetti",
+        "email": "sofia.marchetti@lanemail.example",
+        "phone": "07700 900617",
+        "quantity": "1",
+        "sentAt": "21 February 2025"
+      }
+    ]
+  },
+  "me": {},
+  "empty": {
+    "home": {
+      "empty": [
+        "Home page text",
+        "Product"
+      ]
+    },
+    "products": {
+      "empty": [
+        "Product"
+      ]
+    },
+    "editor": {
+      "empty": [
+        "Product"
+      ]
+    },
+    "requests": {
+      "empty": [
+        "Order request"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2860 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:06:07.464Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2302,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 251,
+            "width": 308,
+            "height": 42
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 371,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 170,
+            "width": 358,
+            "height": 692
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1891,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2302
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 41,
+            "y": 251,
+            "width": 308,
+            "height": 42
+          },
+          "content": {
+            "left": 41,
+            "right": 347
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 926,
+            "width": 390,
+            "height": 586
+          },
+          "content": {
+            "left": 16,
+            "right": 364
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1512,
+            "width": 390,
+            "height": 316
+          },
+          "content": {
+            "left": 41,
+            "right": 338
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1891,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2302,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 251,
+            "width": 308,
+            "height": 42
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 371,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 170,
+            "width": 358,
+            "height": 692
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1891,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2302
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 41,
+            "y": 251,
+            "width": 308,
+            "height": 42
+          },
+          "content": {
+            "left": 41,
+            "right": 347
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 926,
+            "width": 390,
+            "height": 586
+          },
+          "content": {
+            "left": 16,
+            "right": 364
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1512,
+            "width": 390,
+            "height": 316
+          },
+          "content": {
+            "left": 41,
+            "right": 338
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1891,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2334,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 49,
+            "y": 263,
+            "width": 736,
+            "height": 54
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 49,
+            "y": 395,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 170,
+            "width": 786,
+            "height": 961
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2055,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2334
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 49,
+            "y": 263,
+            "width": 736,
+            "height": 54
+          },
+          "content": {
+            "left": 49,
+            "right": 441
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 1195,
+            "width": 834,
+            "height": 519
+          },
+          "content": {
+            "left": 24,
+            "right": 512
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1715,
+            "width": 834,
+            "height": 276
+          },
+          "content": {
+            "left": 49,
+            "right": 709
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2055,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2334,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 49,
+            "y": 263,
+            "width": 736,
+            "height": 54
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 49,
+            "y": 395,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 170,
+            "width": 786,
+            "height": 961
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2055,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2334
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 49,
+            "y": 263,
+            "width": 736,
+            "height": 54
+          },
+          "content": {
+            "left": 49,
+            "right": 441
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 1195,
+            "width": 834,
+            "height": 519
+          },
+          "content": {
+            "left": 24,
+            "right": 512
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1715,
+            "width": 834,
+            "height": 276
+          },
+          "content": {
+            "left": 49,
+            "right": 709
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2055,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1848,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 129,
+            "y": 392,
+            "width": 539,
+            "height": 150
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 129,
+            "y": 619,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 169,
+            "width": 1072,
+            "height": 705
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1593,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1848
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 129,
+            "y": 392,
+            "width": 539,
+            "height": 150
+          },
+          "content": {
+            "left": 129,
+            "right": 526
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 938,
+            "width": 1280,
+            "height": 308
+          },
+          "content": {
+            "left": 104,
+            "right": 1170
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1246,
+            "width": 1280,
+            "height": 282
+          },
+          "content": {
+            "left": 129,
+            "right": 1130
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1593,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1848,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Ecommerce App",
+          "text": "Ecommerce App",
+          "classes": "ds-display hm-title",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 129,
+            "y": 392,
+            "width": 539,
+            "height": 150
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "See the products",
+          "text": "See the products",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Ecommerce App",
+          "part": null,
+          "box": {
+            "x": 129,
+            "y": 619,
+            "width": 164,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 169,
+            "width": 1072,
+            "height": 705
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Ready when you are.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1593,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1848
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Ecommerce App",
+          "box": {
+            "x": 129,
+            "y": 392,
+            "width": 539,
+            "height": 150
+          },
+          "content": {
+            "left": 129,
+            "right": 526
+          }
+        },
+        {
+          "kind": "section",
+          "name": "One item, one request, a real reply.",
+          "box": {
+            "x": 0,
+            "y": 938,
+            "width": 1280,
+            "height": 308
+          },
+          "content": {
+            "left": 104,
+            "right": 1170
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Ready when you are.",
+          "box": {
+            "x": 0,
+            "y": 1246,
+            "width": 1280,
+            "height": 282
+          },
+          "content": {
+            "left": 129,
+            "right": 1130
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1593,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ecommerce App",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "One item, one request, a real reply.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Look around",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Send a request",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Get a reply",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Ready when you are.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "The shop",
+        "Ecommerce App",
+        "Single items, sent as order requests.",
+        "See the products",
+        "Browse, pick one item, send a request.",
+        "In the shop now",
+        "Oak table lamp with a linen shade",
+        "£48.00",
+        "How it works",
+        "One item, one request, a real reply.",
+        "Look around",
+        "See the products, open the one you like and read what it is.",
+        "Send a request",
+        "Your name, email, phone and how many you want. Nothing is paid on the site.",
+        "Get a reply",
+        "The shop team writes back to your email about your request.",
+        "Ready when you are.",
+        "Every item is sent as an order request, so the shop team can answer you by email.",
+        "See the products",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [
+        {
+          "tag": "a",
+          "role": "generic",
+          "name": "Home",
+          "text": "Home",
+          "classes": "",
+          "eid": "e8",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 167,
+            "y": 12,
+            "width": 41,
+            "height": 33
+          },
+          "colour": "#060b0f",
+          "background": "#0d171e",
+          "ratio": 1.09,
+          "required": 4.5,
+          "fontSize": 15,
+          "bold": false
+        },
+        {
+          "tag": "a",
+          "role": "generic",
+          "name": "Products",
+          "text": "Products",
+          "classes": "",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 231,
+            "y": 12,
+            "width": 63,
+            "height": 33
+          },
+          "colour": "#4d555d",
+          "background": "#0e171e",
+          "ratio": 2.39,
+          "required": 4.5,
+          "fontSize": 15,
+          "bold": false
+        }
+      ],
+      "lowContrastCount": 2,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: The shop\n  - heading \"Ecommerce App\" [level=1]\n  - paragraph: Single items, sent as order requests.\n  - text: See the products Browse, pick one item, send a request. In the shop now Oak table lamp with a linen shade £48.00 How it works\n  - heading \"One item, one request, a real reply.\" [level=2]\n  - heading \"Look around\" [level=3]\n  - paragraph: See the products, open the one you like and read what it is.\n  - heading \"Send a request\" [level=3]\n  - paragraph: Your name, email, phone and how many you want. Nothing is paid on the site.\n  - heading \"Get a reply\" [level=3]\n  - paragraph: The shop team writes back to your email about your request.\n  - heading \"Ready when you are.\" [level=2]\n  - paragraph: Every item is sent as an order request, so the shop team can answer you by email.\n  - text: See the products\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:06:29.881Z"
+}

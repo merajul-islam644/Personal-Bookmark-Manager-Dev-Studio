@@ -1,0 +1,8 @@
+{
+  "schemaName": "Shop",
+  "collectionName": "sb_Shops",
+  "schemaType": 1,
+  "fields": [
+    { "name": "currency", "type": "String", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false }
+  ]
+}

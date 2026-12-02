@@ -1,0 +1,12 @@
+{
+  "schemaName": "Product",
+  "collectionName": "sb_Products",
+  "schemaType": 1,
+  "fields": [
+    { "name": "name", "type": "String", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "description", "type": "String", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "price", "type": "Float", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "photo", "type": "String", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false },
+    { "name": "position", "type": "Int", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false }
+  ]
+}

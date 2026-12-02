@@ -19,8 +19,8 @@ export function SignInScreen({ onNavigate }: { onNavigate?: (path: string) => vo
         <div className="ds-page">
           <header className="si-top">
             <a href="/" className="ds-brand-link" data-goto="home" onClick={goTo("/")}>
-              <img className="ds-brand ds-brand-light" src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png" alt="Ecommerce App" />
-              <img className="ds-brand ds-brand-dark" src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png" alt="Ecommerce App" />
+              <img className="ds-brand ds-brand-light" src="/brand/logo.png" alt="Ecommerce App" />
+              <img className="ds-brand ds-brand-dark" src="/brand/logo-dark.png" alt="Ecommerce App" />
             </a>
             {" "}
             <span className="si-top-spacer" />

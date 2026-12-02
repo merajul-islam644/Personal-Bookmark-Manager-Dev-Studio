@@ -1,0 +1,110 @@
+{
+  "plan": 1,
+  "title": "First version",
+  "buildNow": [
+    "T01",
+    "T02",
+    "T03",
+    "T04"
+  ],
+  "steps": [
+    {
+      "key": "T01",
+      "title": "The shop\u0027s pages open with the designs\u0027 words: home, products and product pages",
+      "covers": [
+        "SH-01",
+        "SH-02"
+      ],
+      "redraws": null,
+      "doneWhen": "SH-01 AC1 and SH-02 AC3 hold: a visitor sees the default home page text, can open /products and a product page shows a name when there is no photo.",
+      "built": false
+    },
+    {
+      "key": "T02",
+      "title": "Editors sign in at /editor and keep the products and home page text current",
+      "covers": [
+        "ED-01"
+      ],
+      "redraws": null,
+      "doneWhen": "ED-01 AC1\u2013AC3 hold: an invited editor signs in and edits, an unsigned visitor only sees the sign-in page.",
+      "built": false
+    },
+    {
+      "key": "T03",
+      "title": "Shoppers send an order request from a product page",
+      "covers": [
+        "OR-01"
+      ],
+      "redraws": null,
+      "doneWhen": "OR-01 AC1\u2013AC3 hold: a sent request shows the confirmation and lands in the editors\u0027 area; empty fields are refused with the exact words.",
+      "built": false
+    },
+    {
+      "key": "T04",
+      "title": "The shop team reads each order request and replies by email",
+      "covers": [
+        "OR-02"
+      ],
+      "redraws": null,
+      "doneWhen": "OR-02 AC1\u2013AC3 hold: the Request list shows the shopper\u0027s details, Reply by email opens addressed, and a request can be marked Replied.",
+      "built": false
+    }
+  ],
+  "features": [
+    {
+      "key": "SH-01",
+      "name": "See the shop\u0027s home page",
+      "area": "The shop",
+      "change": "add",
+      "checks": [
+        "SH-01 AC1",
+        "SH-01 AC2",
+        "SH-01 AC3"
+      ]
+    },
+    {
+      "key": "SH-02",
+      "name": "Browse the products",
+      "area": "The shop",
+      "change": "add",
+      "checks": [
+        "SH-02 AC1",
+        "SH-02 AC2",
+        "SH-02 AC3"
+      ]
+    },
+    {
+      "key": "OR-01",
+      "name": "Request an order from a product page",
+      "area": "Ordering",
+      "change": "add",
+      "checks": [
+        "OR-01 AC1",
+        "OR-01 AC2",
+        "OR-01 AC3"
+      ]
+    },
+    {
+      "key": "OR-02",
+      "name": "Read and reply to order requests",
+      "area": "Ordering",
+      "change": "add",
+      "checks": [
+        "OR-02 AC1",
+        "OR-02 AC2",
+        "OR-02 AC3"
+      ]
+    },
+    {
+      "key": "ED-01",
+      "name": "Edit the site\u0027s content",
+      "area": "Editors\u0027 area",
+      "change": "add",
+      "checks": [
+        "ED-01 AC1",
+        "ED-01 AC2",
+        "ED-01 AC3"
+      ]
+    }
+  ]
+}

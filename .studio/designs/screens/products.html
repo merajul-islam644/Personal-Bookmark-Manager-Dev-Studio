@@ -1,0 +1,342 @@
+<style>
+  /* ---------- page wash ---------- */
+  [data-screen="products"] {
+    min-height: 100vh;
+    background:
+      radial-gradient(1100px 620px at 8% -8%, hsl(var(--primary) / 0.16), transparent 62%),
+      radial-gradient(900px 560px at 98% 4%, hsl(var(--accent) / 0.16), transparent 58%),
+      radial-gradient(760px 520px at 60% 102%, hsl(var(--main-300) / 0.22), transparent 70%),
+      hsl(var(--background));
+    position: relative;
+  }
+  .dark [data-screen="products"] {
+    background:
+      radial-gradient(1100px 620px at 8% -8%, hsl(var(--primary) / 0.20), transparent 62%),
+      radial-gradient(900px 560px at 98% 4%, hsl(var(--accent) / 0.14), transparent 58%),
+      hsl(var(--background));
+  }
+  .pr-head { padding-top: calc(32px * var(--space-scale, 1)); padding-bottom: calc(16px * var(--space-scale, 1)); }
+  .pr-head .ds-muted { max-width: 40em; }
+
+  /* intro panel over the wash: text always sits on a panel */
+  .pr-intro {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: calc(24px * var(--space-scale, 1));
+    align-items: center;
+    padding: calc(24px * var(--space-scale, 1)) calc(24px * var(--space-scale, 1));
+    margin-bottom: calc(32px * var(--space-scale, 1));
+    border-radius: calc(var(--radius) + 8px);
+    background: hsl(var(--card) / 0.68);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(0 0% 100% / 0.4);
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+  .dark .pr-intro { border-color: hsl(0 0% 100% / 0.12); }
+  .pr-intro p { margin: 0; font-size: 16px; line-height: 1.6; color: hsl(var(--foreground)); max-width: 46ch; }
+  .pr-intro figcaption { font-size: 13px; color: hsl(var(--muted-foreground)); margin-top: calc(6px * var(--space-scale, 1)); }
+  .pr-count { text-align: right; line-height: 1; }
+  .pr-count b { font-family: var(--font-heading); font-size: 48px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; display: block; color: hsl(var(--foreground)); }
+  .pr-count span { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); }
+  .pr-glint { right: -70px; top: -90px; width: 260px; height: 260px; border-radius: 999px;
+    background: radial-gradient(circle at 40% 40%, hsl(var(--primary) / 0.28), transparent 70%); }
+
+  /* ---------- product cards ---------- */
+  .pr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: calc(24px * var(--space-scale, 1));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .pr-item {
+    display: flex;
+    flex-direction: column;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: calc(var(--radius) + 6px);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .pr-item:hover { transform: translateY(-2px); box-shadow: 0 18px 38px -20px hsl(var(--primary) / 0.45); }
+  .pr-item > a { display: block; text-decoration: none; color: inherit; }
+  .pr-shot {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background:
+      radial-gradient(120% 110% at 15% 10%, hsl(var(--primary) / 0.18), transparent 60%),
+      hsl(var(--muted));
+  }
+  .pr-shot img, .pr-shot .ds-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pr-shot .ds-img { border: 0; border-radius: 0; }
+  .pr-shot-name {
+    position: absolute; inset: 0;
+    display: grid; place-items: center;
+    padding: calc(16px * var(--space-scale, 1));
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 20px; font-weight: 700; letter-spacing: -0.01em;
+    color: hsl(var(--primary-text));
+  }
+  .pr-pos {
+    position: static;
+    display: inline-block;
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    color: hsl(var(--muted-foreground));
+  }
+  .pr-body { padding: calc(16px * var(--space-scale, 1)); display: flex; flex-direction: column; gap: calc(8px * var(--space-scale, 1)); flex: 1; }
+  .pr-name { font-family: var(--font-heading); font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; margin: 0; }
+  .pr-blurb {
+    margin: 0; font-size: 14px; line-height: 1.55; color: hsl(var(--muted-foreground));
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .pr-foot { display: flex; align-items: center; gap: calc(8px * var(--space-scale, 1)); padding: 0 calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); }
+  .pr-price { font-family: var(--font-heading); font-size: 22px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .pr-open { margin-left: auto; }
+
+  /* editor's note strip */
+  .pr-note {
+    margin-top: calc(48px * var(--space-scale, 1));
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: calc(16px * var(--space-scale, 1));
+    align-items: center;
+    padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1));
+    border-radius: var(--radius);
+    background: hsl(var(--muted));
+    border: 1px solid hsl(var(--border));
+  }
+  .pr-note p { margin: 0; font-size: 14px; color: hsl(var(--muted-foreground)); }
+  .pr-note b { color: hsl(var(--foreground)); }
+
+  @media (max-width: 760px) {
+    .pr-intro, .pr-note { grid-template-columns: 1fr; }
+    .pr-count { text-align: left; }
+    .pr-head .ds-actions { width: 100%; }
+  }
+</style><main data-screen="products" data-eid="e1">
+  <div data-part="header" data-eid="e2"></div>
+
+  <div data-eid="content">
+    <div class="ds-page pr-head" data-eid="e3">
+      <div class="ds-page-head" data-eid="e4">
+        <div data-eid="e5">
+          <span class="ds-eyebrow" data-eid="e6">Everything we have right now</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e7">Products</h1>
+          <p class="ds-muted" style="margin-top: 8px" data-eid="e8">Pick one, read about it, then send us a request. We answer every request by email.</p>
+        </div>
+        <div class="ds-actions" data-eid="e9">
+          <button class="ds-btn ds-btn-secondary" data-goto="home" data-eid="e10">Home</button>
+          <button class="ds-btn" data-goto="product" data-eid="e11">Open a product</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ds-page" style="padding-top: 0" data-eid="e12">
+      <figure class="pr-intro" data-eid="e13">
+        <div data-eid="e14">
+          <p data-eid="e15"><b data-sample="Home page text#1.headline">Ecommerce App</b> sells single items, one at a time, sent as order requests.</p>
+          <figcaption data-sample="Home page text#1.intro" data-eid="e16">Single items, sent as order requests.</figcaption>
+        </div>
+        <div class="pr-count" data-eid="e17">
+          <b data-sample>6</b>
+          <span data-eid="e18">items in the shop</span>
+        </div>
+        <div class="ds-deco pr-glint" aria-hidden="true" data-eid="e19"></div>
+      </figure>
+
+      <div class="pr-head" style="padding-top: 0; padding-bottom: calc(16px * var(--space-scale, 1))" data-eid="e20">
+        <div class="ds-row" data-eid="e21">
+          <h2 class="ds-h2" style="margin: 0" data-eid="e22">In the order the shop set</h2>
+          <span class="ds-spacer" data-eid="e23"></span>
+          <span class="ds-badge ds-badge-info" data-eid="e24">No search yet, just scroll</span>
+        </div>
+      </div>
+
+      <ul class="pr-grid" data-eid="e25">
+        <li class="pr-item" data-sample="Product#1" data-eid="e26">
+          <a data-goto="product" data-eid="e27">
+            <div class="pr-shot" data-eid="e28">
+              <div class="ds-img" data-sample data-eid="e29"></div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e30">
+            <span class="pr-pos" data-eid="e31">Position <span data-sample="Product#1.position" data-eid="e32">1</span></span>
+            <h3 class="pr-name" data-sample="Product#1.name" data-eid="e33">Cedar bedside lamp</h3>
+            <p class="pr-blurb" data-sample="Product#1.description" data-eid="e34">A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.</p>
+          </div>
+          <div class="pr-foot" data-eid="e35">
+            <span class="pr-price" data-sample="Product#1.price" data-eid="e36">£68.00</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e37">View</button>
+          </div>
+        </li>
+
+        <li class="pr-item" data-sample="Product#2" data-eid="e38">
+          <a data-goto="product" data-eid="e39">
+            <div class="pr-shot" data-eid="e40">
+              <div class="ds-img" data-sample data-eid="e41"></div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e42">
+            <span class="pr-pos" data-eid="e43">Position <span data-sample="Product#2.position" data-eid="e44">2</span></span>
+            <h3 class="pr-name" data-sample="Product#2.name" data-eid="e45">Wool throw, moss green</h3>
+            <p class="pr-blurb" data-sample="Product#2.description" data-eid="e46">Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.</p>
+          </div>
+          <div class="pr-foot" data-eid="e47">
+            <span class="pr-price" data-sample="Product#2.price" data-eid="e48">£94.50</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e49">View</button>
+          </div>
+        </li>
+
+        <li class="pr-item" data-sample="Product#3" data-eid="e50">
+          <a data-goto="product" data-eid="e51">
+            <div class="pr-shot" data-eid="e52">
+              <div class="pr-shot-name" data-sample="Product#3.name" data-eid="e53">Stoneware jug, glazed cream</div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e54">
+            <span class="pr-pos" data-eid="e55">Position <span data-sample="Product#3.position" data-eid="e56">3</span></span>
+            <h3 class="pr-name" data-sample="Product#3.name" data-eid="e57">Stoneware jug, glazed cream</h3>
+            <p class="pr-blurb" data-sample="Product#3.description" data-eid="e58">Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.</p>
+          </div>
+          <div class="pr-foot" data-eid="e59">
+            <span class="pr-price" data-sample="Product#3.price" data-eid="e60">£36.00</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e61">View</button>
+          </div>
+        </li>
+
+        <li class="pr-item" data-sample="Product#4" data-eid="e62">
+          <a data-goto="product" data-eid="e63">
+            <div class="pr-shot" data-eid="e64">
+              <div class="ds-img" data-sample data-eid="e65"></div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e66">
+            <span class="pr-pos" data-eid="e67">Position <span data-sample="Product#4.position" data-eid="e68">4</span></span>
+            <h3 class="pr-name" data-sample="Product#4.name" data-eid="e69">Set of four oak coasters</h3>
+            <p class="pr-blurb" data-sample="Product#4.description" data-eid="e70">Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.</p>
+          </div>
+          <div class="pr-foot" data-eid="e71">
+            <span class="pr-price" data-sample="Product#4.price" data-eid="e72">£18.00</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e73">View</button>
+          </div>
+        </li>
+
+        <li class="pr-item" data-sample="Product#5" data-eid="e74">
+          <a data-goto="product" data-eid="e75">
+            <div class="pr-shot" data-eid="e76">
+              <div class="ds-img" data-sample data-eid="e77"></div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e78">
+            <span class="pr-pos" data-eid="e79">Position <span data-sample="Product#5.position" data-eid="e80">5</span></span>
+            <h3 class="pr-name" data-sample="Product#5.name" data-eid="e81">Beeswax candles, pair</h3>
+            <p class="pr-blurb" data-sample="Product#5.description" data-eid="e82">Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.</p>
+          </div>
+          <div class="pr-foot" data-eid="e83">
+            <span class="pr-price" data-sample="Product#5.price" data-eid="e84">£24.00</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e85">View</button>
+          </div>
+        </li>
+
+        <li class="pr-item" data-sample="Product#6" data-eid="e86">
+          <a data-goto="product" data-eid="e87">
+            <div class="pr-shot" data-eid="e88">
+              <div class="ds-img" data-sample data-eid="e89"></div>
+            </div>
+          </a>
+          <div class="pr-body" data-eid="e90">
+            <span class="pr-pos" data-eid="e91">Position <span data-sample="Product#6.position" data-eid="e92">6</span></span>
+            <h3 class="pr-name" data-sample="Product#6.name" data-eid="e93">Linen tea towel, wide stripe</h3>
+            <p class="pr-blurb" data-sample="Product#6.description" data-eid="e94">Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.</p>
+          </div>
+          <div class="pr-foot" data-eid="e95">
+            <span class="pr-price" data-sample="Product#6.price" data-eid="e96">£12.00</span>
+            <button class="ds-btn ds-btn-sm ds-btn-secondary pr-open" data-goto="product" data-eid="e97">View</button>
+          </div>
+        </li>
+      </ul>
+
+      <div class="pr-note" data-eid="e98">
+        <p data-eid="e99"><b>Running the shop?</b> Products and their order are changed in the editors' area.</p>
+        <button class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="editor" data-eid="e100">Editors' area</button>
+      </div>
+    </div>
+  </div>
+
+  <div data-part="footer" data-eid="e101"></div>
+
+  <section data-state="empty" hidden data-eid="e102">
+    <div class="ds-page pr-head" data-eid="e103">
+      <div class="ds-page-head" data-eid="e104">
+        <div data-eid="e105">
+          <span class="ds-eyebrow" data-eid="e106">Everything we have right now</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e107">Products</h1>
+        </div>
+      </div>
+    </div>
+    <div class="ds-page" style="padding-top: 0" data-eid="e108">
+      <div class="ds-empty" data-eid="e109">
+        <div class="ds-empty-icon" data-eid="e110">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 7h18l-1.5 12a2 2 0 0 1-2 1.8H6.5a2 2 0 0 1-2-1.8L3 7Z"/><path d="M8.5 7V5.5a3.5 3.5 0 0 1 7 0V7"/></svg>
+        </div>
+        <h2 class="ds-h2" style="margin-top: 12px" data-eid="e111">No products yet.</h2>
+        <p class="ds-muted" style="margin-top: 6px" data-eid="e112">Nothing is in the shop at the moment. Come back soon, or add the first product in the editors' area.</p>
+        <div class="ds-row" style="justify-content: center; margin-top: 20px" data-eid="e113">
+          <button class="ds-btn ds-btn-secondary" data-goto="home" data-eid="e114">Back to the home page</button>
+          <button class="ds-btn" data-goto="editor" data-eid="e115">Editors' area</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-state="loading" hidden data-eid="e116">
+    <div class="ds-page pr-head" data-eid="e117">
+      <div class="ds-page-head" data-eid="e118">
+        <div data-eid="e119">
+          <span class="ds-eyebrow" data-eid="e120">Everything we have right now</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e121">Products</h1>
+        </div>
+      </div>
+    </div>
+    <div class="ds-page" style="padding-top: 0" data-eid="e122">
+      <div class="ds-empty" data-eid="e123">
+        <div class="ds-empty-icon" data-eid="e124">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <h2 class="ds-h2" style="margin-top: 12px" data-eid="e125">Fetching the products.</h2>
+        <p class="ds-muted" style="margin-top: 6px" data-eid="e126">One moment while the shelf fills up.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-state="error" hidden data-eid="e127">
+    <div class="ds-page pr-head" data-eid="e128">
+      <div class="ds-page-head" data-eid="e129">
+        <div data-eid="e130">
+          <span class="ds-eyebrow" data-eid="e131">Everything we have right now</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e132">Products</h1>
+        </div>
+      </div>
+    </div>
+    <div class="ds-page" style="padding-top: 0" data-eid="e133">
+      <div class="ds-empty" data-eid="e134">
+        <div class="ds-empty-icon" data-eid="e135">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 8v5"/><path d="M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <h2 class="ds-h2" style="margin-top: 12px" data-eid="e136">We could not load the products.</h2>
+        <p class="ds-muted" style="margin-top: 6px" data-eid="e137">Something went wrong on our side. Try once more in a moment.</p>
+        <div class="ds-row" style="justify-content: center; margin-top: 20px" data-eid="e138">
+          <button class="ds-btn" data-eid="e139">Try again</button>
+          <button class="ds-btn ds-btn-ghost" data-goto="home" data-eid="e140">Back to the home page</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,4959 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:08:35.886Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2540,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 112,
+            "y": 253,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2418
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2540
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 143
+          },
+          "content": {
+            "left": 16,
+            "right": 339
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 16,
+            "y": 313,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 156
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 16,
+            "y": 450,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 167
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 16,
+            "y": 586,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 165
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 863,
+            "width": 366,
+            "height": 520
+          },
+          "content": {
+            "left": 31,
+            "right": 359
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 16,
+            "y": 1456,
+            "width": 358,
+            "height": 553
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 2034,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 37,
+            "right": 337
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 2222,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 37,
+            "right": 326
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "£42.00",
+        "2",
+        "Pikachu enamel pin",
+        "£6.50",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "£18.00",
+        "4",
+        "Linen tea towel, wide stripe",
+        "£14.00",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "£9.00",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp £42.00\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"£42.00\"\n        - cell:\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin £6.50\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"£6.50\"\n        - cell:\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown £18.00\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"£18.00\"\n        - cell:\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe £14.00\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"£14.00\"\n        - cell:\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g £9.00\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"£9.00\"\n        - cell:\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2540,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 112,
+            "y": 253,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 2418
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2540
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 16,
+            "y": 146,
+            "width": 358,
+            "height": 143
+          },
+          "content": {
+            "left": 16,
+            "right": 339
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 16,
+            "y": 313,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 156
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 16,
+            "y": 450,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 167
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 16,
+            "y": 586,
+            "width": 358,
+            "height": 125
+          },
+          "content": {
+            "left": 37,
+            "right": 165
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 863,
+            "width": 366,
+            "height": 520
+          },
+          "content": {
+            "left": 31,
+            "right": 359
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 16,
+            "y": 1456,
+            "width": 358,
+            "height": 553
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 2034,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 37,
+            "right": 337
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 2222,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 37,
+            "right": 326
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "£42.00",
+        "2",
+        "Pikachu enamel pin",
+        "£6.50",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "£18.00",
+        "4",
+        "Linen tea towel, wide stripe",
+        "£14.00",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "£9.00",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp £42.00\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"£42.00\"\n        - cell:\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin £6.50\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"£6.50\"\n        - cell:\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown £18.00\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"£18.00\"\n        - cell:\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe £14.00\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"£14.00\"\n        - cell:\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g £9.00\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"£9.00\"\n        - cell:\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2193,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 362,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 691,
+            "y": 184,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 2071
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2193
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 786,
+            "height": 74
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 24,
+            "y": 244,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 164
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 24,
+            "y": 380,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 175
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 24,
+            "y": 517,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 173
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 752,
+            "width": 784,
+            "height": 403
+          },
+          "content": {
+            "left": 39,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 24,
+            "y": 1229,
+            "width": 786,
+            "height": 515
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 1767,
+            "width": 786,
+            "height": 150
+          },
+          "content": {
+            "left": 45,
+            "right": 487
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 1933,
+            "width": 786,
+            "height": 150
+          },
+          "content": {
+            "left": 45,
+            "right": 515
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "£42.00",
+        "2",
+        "Pikachu enamel pin",
+        "£6.50",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "£18.00",
+        "4",
+        "Linen tea towel, wide stripe",
+        "£14.00",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "£9.00",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp £42.00\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"£42.00\"\n        - cell:\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin £6.50\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"£6.50\"\n        - cell:\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown £18.00\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"£18.00\"\n        - cell:\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe £14.00\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"£14.00\"\n        - cell:\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g £9.00\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"£9.00\"\n        - cell:\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2193,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 362,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 691,
+            "y": 184,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 2071
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2193
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 24,
+            "y": 146,
+            "width": 786,
+            "height": 74
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 24,
+            "y": 244,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 164
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 24,
+            "y": 380,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 175
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 24,
+            "y": 517,
+            "width": 786,
+            "height": 125
+          },
+          "content": {
+            "left": 45,
+            "right": 173
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 752,
+            "width": 784,
+            "height": 403
+          },
+          "content": {
+            "left": 39,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 24,
+            "y": 1229,
+            "width": 786,
+            "height": 515
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 1767,
+            "width": 786,
+            "height": 150
+          },
+          "content": {
+            "left": 45,
+            "right": 487
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 1933,
+            "width": 786,
+            "height": 150
+          },
+          "content": {
+            "left": 45,
+            "right": 515
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "£42.00",
+        "2",
+        "Pikachu enamel pin",
+        "£6.50",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "£18.00",
+        "4",
+        "Linen tea towel, wide stripe",
+        "£14.00",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "£9.00",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp £42.00\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"£42.00\"\n        - cell:\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin £6.50\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"£6.50\"\n        - cell:\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown £18.00\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"£18.00\"\n        - cell:\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe £14.00\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"£14.00\"\n        - cell:\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g £9.00\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"£9.00\"\n        - cell:\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1597,
+        "title": "Editors' area",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 155,
+              "y": 438,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 147,
+              "y": 447,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 220,
+              "y": 67,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 230,
+              "y": 70,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 381,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 1057,
+            "y": 194,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1476
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1597
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 1072,
+            "height": 86
+          },
+          "content": {
+            "left": 104,
+            "right": 1161
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 104,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 125,
+            "right": 244
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 465,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 486,
+            "right": 616
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 827,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 848,
+            "right": 975
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 105,
+            "y": 495,
+            "width": 1070,
+            "height": 403
+          },
+          "content": {
+            "left": 119,
+            "right": 1151
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 104,
+            "y": 972,
+            "width": 748,
+            "height": 515
+          },
+          "content": {
+            "left": 129,
+            "right": 827
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 876,
+            "y": 972,
+            "width": 300,
+            "height": 172
+          },
+          "content": {
+            "left": 897,
+            "right": 1123
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 876,
+            "y": 1160,
+            "width": 300,
+            "height": 172
+          },
+          "content": {
+            "left": 897,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Description",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "A small brass lamp with a warm bulb, easy on a bedside table or a reading chair.",
+        "£42.00",
+        "View",
+        "Change",
+        "2",
+        "Pikachu enamel pin",
+        "A bright yellow pin, about the size of a thumbnail, with a clasp on the back.",
+        "£6.50",
+        "View",
+        "Change",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot.",
+        "£18.00",
+        "View",
+        "Change",
+        "4",
+        "Linen tea towel, wide stripe",
+        "Washed linen that gets softer every wash. Made in a small workshop, sold as one.",
+        "£14.00",
+        "View",
+        "Change",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "From hives a few miles out of town, with a soft, grassy taste. One jar per request.",
+        "£9.00",
+        "View",
+        "Change",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Description Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Description\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp A small brass lamp with a warm bulb, easy on a bedside table or a reading chair. £42.00 View Change\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"A small brass lamp with a warm bulb, easy on a bedside table or a reading chair.\"\n        - cell \"£42.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin A bright yellow pin, about the size of a thumbnail, with a clasp on the back. £6.50 View Change\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"A bright yellow pin, about the size of a thumbnail, with a clasp on the back.\"\n        - cell \"£6.50\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot. £18.00 View Change\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot.\"\n        - cell \"£18.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe Washed linen that gets softer every wash. Made in a small workshop, sold as one. £14.00 View Change\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"Washed linen that gets softer every wash. Made in a small workshop, sold as one.\"\n        - cell \"£14.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g From hives a few miles out of town, with a soft, grassy taste. One jar per request. £9.00 View Change\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"From hives a few miles out of town, with a soft, grassy taste. One jar per request.\"\n        - cell \"£9.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Editors' area",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/editor-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1597,
+        "title": "Editors' area",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 167,
+              "y": 438,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 159,
+              "y": 447,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 231,
+              "y": 67,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 241,
+              "y": 70,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "text": "Your shop, kept current",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 381,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add a product",
+          "text": "Add a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": "Your shop, kept current",
+          "part": null,
+          "box": {
+            "x": 1057,
+            "y": 194,
+            "width": 119,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 1476
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "ed-wash",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1597
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Your shop, kept current",
+          "box": {
+            "x": 104,
+            "y": 145,
+            "width": 1072,
+            "height": 86
+          },
+          "content": {
+            "left": 104,
+            "right": 1161
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products in the shop 5 In the order you set",
+          "box": {
+            "x": 104,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 125,
+            "right": 244
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Order requests 7 Open the Request list",
+          "box": {
+            "x": 465,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 486,
+            "right": 616
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Waiting for a reply 3 Shoppers still waiting",
+          "box": {
+            "x": 827,
+            "y": 254,
+            "width": 349,
+            "height": 125
+          },
+          "content": {
+            "left": 848,
+            "right": 975
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 105,
+            "y": 495,
+            "width": 1070,
+            "height": 403
+          },
+          "content": {
+            "left": 119,
+            "right": 1151
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Home page text",
+          "box": {
+            "x": 104,
+            "y": 972,
+            "width": 748,
+            "height": 515
+          },
+          "content": {
+            "left": 129,
+            "right": 827
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 876,
+            "y": 972,
+            "width": 300,
+            "height": 172
+          },
+          "content": {
+            "left": 897,
+            "right": 1123
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 876,
+            "y": 1160,
+            "width": 300,
+            "height": 172
+          },
+          "content": {
+            "left": 897,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Products",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Add a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Yellow desk lamp",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Pikachu enamel pin",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Clay planter, hand thrown",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Linen tea towel, wide stripe",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Change",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wildflower honey, 340g",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open full editor",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See it on the home page",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Open the Request list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "How signing in works",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          },
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "product-form",
+          "text": "Add a product"
+        },
+        {
+          "target": "products",
+          "text": "Products in the shop 5 In the order you set"
+        },
+        {
+          "target": "requests",
+          "text": "Order requests 7 Open the Request list"
+        },
+        {
+          "target": "requests",
+          "text": "Waiting for a reply 3 Shoppers still waiting"
+        },
+        {
+          "target": "products",
+          "text": "See the products page"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product-form",
+          "text": "Change"
+        },
+        {
+          "target": "home-text",
+          "text": "Open full editor"
+        },
+        {
+          "target": "home",
+          "text": "See it on the home page"
+        },
+        {
+          "target": "requests",
+          "text": "Open the Request list"
+        },
+        {
+          "target": "sign-in",
+          "text": "How signing in works"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Your shop, kept current",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 6,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Yellow desk lamp",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Pikachu enamel pin",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Clay planter, hand thrown",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Linen tea towel, wide stripe",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wildflower honey, 340g",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 2,
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Your shop, kept current",
+        "Products here show on the visitor pages straight away.",
+        "Products",
+        "Add a product",
+        "Products in the shop",
+        "5",
+        "In the order you set",
+        "Order requests",
+        "7",
+        "Open the Request list",
+        "Waiting for a reply",
+        "3",
+        "Shoppers still waiting",
+        "Products",
+        "Lower numbers show first on the products page.",
+        "See the products page",
+        "Position",
+        "Product",
+        "Description",
+        "Price",
+        "1",
+        "Yellow desk lamp",
+        "A small brass lamp with a warm bulb, easy on a bedside table or a reading chair.",
+        "£42.00",
+        "View",
+        "Change",
+        "2",
+        "Pikachu enamel pin",
+        "A bright yellow pin, about the size of a thumbnail, with a clasp on the back.",
+        "£6.50",
+        "View",
+        "Change",
+        "3",
+        "Clay",
+        "planter",
+        "Clay planter, hand thrown",
+        "One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot.",
+        "£18.00",
+        "View",
+        "Change",
+        "4",
+        "Linen tea towel, wide stripe",
+        "Washed linen that gets softer every wash. Made in a small workshop, sold as one.",
+        "£14.00",
+        "View",
+        "Change",
+        "5",
+        "Honey",
+        "jar",
+        "Wildflower honey, 340g",
+        "From hives a few miles out of town, with a soft, grassy taste. One jar per request.",
+        "£9.00",
+        "View",
+        "Change",
+        "5",
+        "products",
+        "Home page text",
+        "Open full editor",
+        "Headline",
+        "Up to 80 characters. Shows at the top of the home page.",
+        "Intro text",
+        "Single items, sent as order requests.",
+        "Up to 600 characters. Say what you sell and who it is for.",
+        "Button label",
+        "Up to 40 characters.",
+        "See it on the home page",
+        "Save",
+        "Requests",
+        "3",
+        "shoppers are waiting for a reply. Answer them from the Request list.",
+        "Open the Request list",
+        "Team",
+        "Invite a team member by email. They set their own password from the link.",
+        "How signing in works",
+        "The visitor pages update the moment you save.",
+        "Home",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - heading \"Your shop, kept current\" [level=1]\n  - paragraph: Products here show on the visitor pages straight away.\n  - text: Products Add a product Products in the shop 5 In the order you set Order requests 7 Open the Request list Waiting for a reply 3 Shoppers still waiting\n  - heading \"Products\" [level=2]\n  - paragraph: Lower numbers show first on the products page.\n  - text: See the products page\n  - table:\n    - rowgroup:\n      - row \"Position Product Description Price Actions\":\n        - columnheader \"Position\"\n        - columnheader \"Product\"\n        - columnheader \"Description\"\n        - columnheader \"Price\"\n        - columnheader \"Actions\"\n    - rowgroup:\n      - row \"1 Yellow desk lamp A small brass lamp with a warm bulb, easy on a bedside table or a reading chair. £42.00 View Change\":\n        - cell \"1\"\n        - cell \"Yellow desk lamp\"\n        - cell \"A small brass lamp with a warm bulb, easy on a bedside table or a reading chair.\"\n        - cell \"£42.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"2 Pikachu enamel pin A bright yellow pin, about the size of a thumbnail, with a clasp on the back. £6.50 View Change\":\n        - cell \"2\"\n        - cell \"Pikachu enamel pin\"\n        - cell \"A bright yellow pin, about the size of a thumbnail, with a clasp on the back.\"\n        - cell \"£6.50\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"3 Clay planter Clay planter, hand thrown One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot. £18.00 View Change\":\n        - cell \"3\"\n        - cell \"Clay planter Clay planter, hand thrown\"\n        - cell \"One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot.\"\n        - cell \"£18.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"4 Linen tea towel, wide stripe Washed linen that gets softer every wash. Made in a small workshop, sold as one. £14.00 View Change\":\n        - cell \"4\"\n        - cell \"Linen tea towel, wide stripe\"\n        - cell \"Washed linen that gets softer every wash. Made in a small workshop, sold as one.\"\n        - cell \"£14.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n      - row \"5 Honey jar Wildflower honey, 340g From hives a few miles out of town, with a soft, grassy taste. One jar per request. £9.00 View Change\":\n        - cell \"5\"\n        - cell \"Honey jar Wildflower honey, 340g\"\n        - cell \"From hives a few miles out of town, with a soft, grassy taste. One jar per request.\"\n        - cell \"£9.00\"\n        - cell \"View Change\":\n          - text: View Change\n          - group:\n            - img\n  - text: 5 products\n  - heading \"Home page text\" [level=2]\n  - text: Open full editor Headline\n  - textbox \"Headline\": Ecommerce App\n  - text: Up to 80 characters. Shows at the top of the home page. Intro text\n  - textbox \"Intro text\": Single items, sent as order requests.\n  - text: Up to 600 characters. Say what you sell and who it is for. Button label\n  - textbox \"Button label\": See the products\n  - text: Up to 40 characters. See it on the home page\n  - button \"Save\"\n  - complementary:\n    - text: Requests\n    - paragraph: 3 shoppers are waiting for a reply. Answer them from the Request list.\n    - text: Open the Request list Team\n    - paragraph: Invite a team member by email. They set their own password from the link.\n    - text: How signing in works\n  - text: The visitor pages update the moment you save. Home Products",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:08:59.675Z"
+}

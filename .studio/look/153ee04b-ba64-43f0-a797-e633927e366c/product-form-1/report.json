@@ -1,0 +1,3685 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:08:19.682Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2391,
+        "title": "Product form",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2391
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 150,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2391
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 235,
+            "width": 358,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 162,
+            "y": 369,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 143,
+            "width": 358,
+            "height": 2248
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2391
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 16,
+            "y": 207,
+            "width": 358,
+            "height": 198
+          },
+          "content": {
+            "left": 16,
+            "right": 363
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 16,
+            "y": 429,
+            "width": 358,
+            "height": 1148
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 2391,
+        "title": "Product form",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2391
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 150,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 2391
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 235,
+            "width": 358,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 162,
+            "y": 369,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 143,
+            "width": 358,
+            "height": 2248
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 2391
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 16,
+            "y": 207,
+            "width": 358,
+            "height": 198
+          },
+          "content": {
+            "left": 16,
+            "right": 363
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 16,
+            "y": 429,
+            "width": 358,
+            "height": 1148
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2044,
+        "title": "Product form",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 2044
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 594,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 2044
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 235,
+            "width": 640,
+            "height": 35
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 170,
+            "y": 350,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 143,
+            "width": 786,
+            "height": 1901
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2044
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 24,
+            "y": 207,
+            "width": 786,
+            "height": 179
+          },
+          "content": {
+            "left": 24,
+            "right": 651
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 24,
+            "y": 410,
+            "width": 786,
+            "height": 899
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2044,
+        "title": "Product form",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 2044
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 594,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 2044
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 235,
+            "width": 640,
+            "height": 35
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 170,
+            "y": 350,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 143,
+            "width": 786,
+            "height": 1901
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2044
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 24,
+            "y": 207,
+            "width": 786,
+            "height": 179
+          },
+          "content": {
+            "left": 24,
+            "right": 651
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 24,
+            "y": 410,
+            "width": 786,
+            "height": 899
+          },
+          "content": {
+            "left": 49,
+            "right": 785
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1369,
+        "title": "Product form",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1369
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 1040,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1369
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 155,
+              "y": 210,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 147,
+              "y": 219,
+              "width": 66,
+              "height": 20
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 284,
+            "width": 640,
+            "height": 42
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 1115,
+            "y": 346,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 192,
+            "width": 1072,
+            "height": 1177
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1369
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 104,
+            "y": 256,
+            "width": 1072,
+            "height": 126
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 104,
+            "y": 406,
+            "width": 653,
+            "height": 899
+          },
+          "content": {
+            "left": 129,
+            "right": 732
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - navigation \"Editors' area\": Products Home page text Requests\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Product form",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/product-form-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1369,
+        "title": "Product form",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -180,
+              "y": 220,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1369
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pf-blob-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 1040,
+              "y": 40,
+              "width": 380,
+              "height": 380
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "pf-root",
+            "text": ".site-header { position: sticky; top: 0; z-index: 40; borde…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 1369
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 167,
+              "y": 210,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 159,
+              "y": 219,
+              "width": 66,
+              "height": 20
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": null,
+          "part": "header"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "text": "Hand-thrown clay lamp",
+          "classes": "pf-title",
+          "eid": "e21",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 284,
+            "width": 640,
+            "height": 42
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e25",
+          "control": true,
+          "decorative": false,
+          "heading": "Hand-thrown clay lamp",
+          "part": null,
+          "box": {
+            "x": 1115,
+            "y": 346,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 192,
+            "width": 1072,
+            "height": 1177
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "pf-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1369
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Hand-thrown clay lamp",
+          "box": {
+            "x": 104,
+            "y": 256,
+            "width": 1072,
+            "height": 126
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Product details",
+          "box": {
+            "x": 104,
+            "y": 406,
+            "width": 653,
+            "height": 899
+          },
+          "content": {
+            "left": 129,
+            "right": 732
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "View on the shop",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Upload a photo",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Remove photo",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Delete product",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "See the product page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open the products list",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "product",
+          "text": "View on the shop"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        },
+        {
+          "target": "product",
+          "text": "See the product page"
+        },
+        {
+          "target": "editor",
+          "text": "Open the products list"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Hand-thrown clay lamp",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "Product details",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Product details",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Name",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Description",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Price",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Position in the list",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Upload a photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Remove photo",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Delete product",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 2,
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Editors' area",
+        "/",
+        "Products",
+        "/",
+        "Hand-thrown clay lamp",
+        "Product",
+        "Hand-thrown clay lamp",
+        "Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.",
+        "View on the shop",
+        "Save",
+        "Product details",
+        "Name and description are required",
+        "Name",
+        "21",
+        "/ 80",
+        "Description",
+        "A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.",
+        "What it is, how it is made, and anything a shopper would ask before ordering.",
+        "268",
+        "/ 1000",
+        "Price",
+        "£",
+        "Shown in pounds, the currency the shop sets.",
+        "Position in the list",
+        "A lower number shows first.",
+        "Photo",
+        "Upload a photo",
+        "Remove photo",
+        "One image, optional. Without one, the product name shows in its place.",
+        "Save",
+        "Cancel",
+        "Delete product",
+        "As it appears in the list",
+        "Hand-thrown clay lamp",
+        "A small table lamp with a speckled stoneware base and a linen shade, thrown by hand.",
+        "£48.00",
+        "At a glance",
+        "Position",
+        "1",
+        "Shop currency",
+        "Pounds (£)",
+        "Photo",
+        "Added",
+        "Last saved",
+        "14 July 2025",
+        "Visitors open this product at its own page and send an order request from there.",
+        "See the product page",
+        "Products",
+        "Add another, change one, or check the order it shows in.",
+        "Open the products list"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - navigation \"Editors' area\": Products Home page text Requests\n  - text: Editors' area Products Hand-thrown clay lamp Product\n  - heading \"Hand-thrown clay lamp\" [level=1]\n  - paragraph: Set the name, description, price and photo, and where it sits in the list. Changes show on the shop straight away.\n  - text: View on the shop\n  - button \"Save\"\n  - region \"Product details\":\n    - heading \"Product details\" [level=2]\n    - text: Name and description are required Name\n    - textbox \"Name\": Hand-thrown clay lamp\n    - text: 21 / 80 Description\n    - textbox \"Description\": A small table lamp with a speckled stoneware base and a linen shade. Each base is thrown by hand, so the glaze runs a little differently on every one. Fits a warm bulb up to 40W.\n    - text: What it is, how it is made, and anything a shopper would ask before ordering. 268 / 1000 Price £\n    - spinbutton \"Price\": \"48.00\"\n    - text: Shown in pounds, the currency the shop sets. Position in the list\n    - spinbutton \"Position in the list\": \"1\"\n    - text: A lower number shows first. Photo\n    - button \"Upload a photo\"\n    - button \"Remove photo\"\n    - text: One image, optional. Without one, the product name shows in its place.\n    - button \"Save\"\n    - text: Cancel\n    - button \"Delete product\"\n  - complementary:\n    - text: As it appears in the list Hand-thrown clay lamp A small table lamp with a speckled stoneware base and a linen shade, thrown by hand. £48.00 At a glance\n    - term: Position\n    - definition: \"1\"\n    - term: Shop currency\n    - definition: Pounds (£)\n    - term: Photo\n    - definition: Added\n    - term: Last saved\n    - definition: 14 July 2025\n    - paragraph: Visitors open this product at its own page and send an order request from there.\n    - text: See the product page\n    - heading \"Products\" [level=2]\n    - paragraph: Add another, change one, or check the order it shows in.\n    - text: Open the products list",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:08:34.176Z"
+}

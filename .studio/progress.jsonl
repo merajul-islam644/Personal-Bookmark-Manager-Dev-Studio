@@ -1,0 +1,15 @@
+{"type":"schema","name":"HomePageText","what":"created"}
+{"type":"schema","name":"Product","what":"created"}
+{"type":"schema","name":"Shop","what":"created"}
+{"type":"project_change","text":"Editor role created for the shop team"}
+{"type":"project_change","text":"Languages: removed Bengali, German and Bhutani; English stays the only language"}
+{"type":"step_started","step":"T01"}
+{"type":"feature_started","feature":"SH-01"}
+{"type":"design_mismatch","screen":"home","text":"Removed the empty-state button that linked to the editors area, because visitor pages must never link /editor."}
+{"type":"design_mismatch","screen":"products","text":"Removed the Editors area buttons and the Running the shop note, because visitor pages must never link /editor."}
+{"type":"feature_started","feature":"SH-02"}
+{"type":"check_verified","check":"SH-01 AC1","by":"ran","how":"Rendered the real HomeScreen with the app dictionary and starting content in Node; output contained 'Ecommerce App' and the button 'See the products'."}
+{"type":"check_verified","check":"SH-02 AC3","by":"ran","how":"Rendered the real ProductScreen for the starting product with no photo; the page showed 'Stoneware jug, glazed cream' as text and had no img with that alt."}
+{"type":"check_verified","check":"SH-02 AC1","by":"ran","how":"Rendered the real ProductsScreen with six starting products positions 1-6; each name appeared in ascending order; and normalizeProducts sorted a scrambled 3,1,2 list into A,B,C."}
+{"type":"check_verified","check":"SH-01 AC1b","by":"ran","how":"Live gateway read via the app's SDK returned 0 Product records and no home text record, so the app shows the starting words; the home render showed the default headline and button."}
+{"type":"step_done","step":"T01"}

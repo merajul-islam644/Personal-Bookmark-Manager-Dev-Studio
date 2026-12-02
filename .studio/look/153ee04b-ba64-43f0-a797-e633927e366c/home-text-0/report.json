@@ -1,0 +1,2546 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:09:13.550Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 444,
+        "height": 1801,
+        "title": "Home page text",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 54,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 176,
+            "y": 233,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 143
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1801
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 143
+          },
+          "content": {
+            "left": 16,
+            "right": 358
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 16,
+            "y": 293,
+            "width": 358,
+            "height": 720
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [
+        {
+          "tag": "b",
+          "role": "generic",
+          "name": "402",
+          "text": "402",
+          "classes": "",
+          "eid": null,
+          "control": false,
+          "decorative": false,
+          "heading": "What the home page says",
+          "part": null,
+          "box": {
+            "x": 287,
+            "y": 543,
+            "width": 24,
+            "height": 20
+          },
+          "colour": "#e79d00",
+          "background": "#f2faff",
+          "ratio": 2.15,
+          "required": 4.5,
+          "fontSize": 13,
+          "bold": false
+        }
+      ],
+      "lowContrastCount": 1,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 444,
+        "height": 1801,
+        "title": "Home page text",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 54,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 176,
+            "y": 233,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 143
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1801
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 143
+          },
+          "content": {
+            "left": 16,
+            "right": 358
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 16,
+            "y": 293,
+            "width": 358,
+            "height": 720
+          },
+          "content": {
+            "left": 41,
+            "right": 349
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 966,
+        "height": 1533,
+        "title": "Home page text",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 132,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 493,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 749,
+            "y": 140,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 786,
+            "height": 96
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1533
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 786,
+            "height": 96
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 24,
+            "y": 200,
+            "width": 786,
+            "height": 667
+          },
+          "content": {
+            "left": 57,
+            "right": 777
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [
+        {
+          "tag": "b",
+          "role": "generic",
+          "name": "402",
+          "text": "402",
+          "classes": "",
+          "eid": null,
+          "control": false,
+          "decorative": false,
+          "heading": "What the home page says",
+          "part": null,
+          "box": {
+            "x": 715,
+            "y": 427,
+            "width": 24,
+            "height": 20
+          },
+          "colour": "#e79d00",
+          "background": "#f2faff",
+          "ratio": 2.15,
+          "required": 4.5,
+          "fontSize": 13,
+          "bold": false
+        }
+      ],
+      "lowContrastCount": 1,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 966,
+        "height": 1533,
+        "title": "Home page text",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 132,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 493,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 749,
+            "y": 140,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 786,
+            "height": 96
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1533
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 24,
+            "y": 80,
+            "width": 786,
+            "height": 96
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 24,
+            "y": 200,
+            "width": 786,
+            "height": 667
+          },
+          "content": {
+            "left": 57,
+            "right": 777
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008bd7",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#353a3e",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#008bd7",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#008bd7",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 999,
+        "title": "Home page text",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 493,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 1115,
+            "y": 152,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 1072,
+            "height": 108
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 999
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 1072,
+            "height": 108
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 104,
+            "y": 212,
+            "width": 632,
+            "height": 667
+          },
+          "content": {
+            "left": 137,
+            "right": 703
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [
+        {
+          "tag": "b",
+          "role": "generic",
+          "name": "402",
+          "text": "402",
+          "classes": "",
+          "eid": null,
+          "control": false,
+          "decorative": false,
+          "heading": "What the home page says",
+          "part": null,
+          "box": {
+            "x": 641,
+            "y": 439,
+            "width": 24,
+            "height": 20
+          },
+          "colour": "#e79d00",
+          "background": "#eef8ff",
+          "ratio": 2.12,
+          "required": 4.5,
+          "fontSize": 13,
+          "bold": false
+        },
+        {
+          "tag": "a",
+          "role": "generic",
+          "name": "Overview",
+          "text": "Overview",
+          "classes": "",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 24,
+            "width": 117,
+            "height": 40
+          },
+          "colour": "#4d555d",
+          "background": "#a1cde7",
+          "ratio": 4.47,
+          "required": 4.5,
+          "fontSize": 14,
+          "bold": false
+        }
+      ],
+      "lowContrastCount": 2,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home page text",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/home-text-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 999,
+        "title": "Home page text",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Home page text",
+          "text": "Home page text",
+          "classes": "ds-h1",
+          "eid": "e11",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 493,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Save",
+          "text": "Save",
+          "classes": "ds-btn",
+          "eid": "e15",
+          "control": true,
+          "decorative": false,
+          "heading": "Home page text",
+          "part": null,
+          "box": {
+            "x": 1115,
+            "y": 152,
+            "width": 61,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 0,
+          "reachable": false,
+          "how": null
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home page text The words visitors read first. Change them here and the home pag…",
+          "classes": "ds-page-head",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 1072,
+            "height": 108
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Overview Products Home page text Requests Home page text The words visitors rea…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 999
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "Home page text",
+          "box": {
+            "x": 104,
+            "y": 80,
+            "width": 1072,
+            "height": 108
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "What the home page says",
+          "box": {
+            "x": 104,
+            "y": 212,
+            "width": 632,
+            "height": 667
+          },
+          "content": {
+            "left": 137,
+            "right": 703
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the home page",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Cancel",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Save",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 14
+          }
+        ]
+      },
+      "states": [
+        {
+          "name": "done",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "editor",
+          "text": "Overview"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "See the home page"
+        },
+        {
+          "target": "editor",
+          "text": "Cancel"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Editor sections",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Home page text",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 1
+        },
+        {
+          "role": "region",
+          "name": "What the home page says",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "What the home page says",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Headline",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Intro text",
+          "depth": 2
+        },
+        {
+          "role": "textbox",
+          "name": "Button label",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Save",
+          "depth": 2
+        },
+        {
+          "role": "complementary",
+          "name": "Preview and tips",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Handmade lamps for quiet rooms",
+          "level": 3,
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        }
+      ],
+      "texts": [
+        "Overview",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Home page text",
+        "The words visitors read first. Change them here and the home page updates straight away.",
+        "See the home page",
+        "Save",
+        "What the home page says",
+        "Last saved 12 March",
+        "Headline",
+        "21",
+        "/ 80",
+        "The first line on the page. Up to 80 characters.",
+        "Intro text",
+        "402",
+        "/ 600",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.",
+        "Say what the shop sells and who it is for. Up to 600 characters.",
+        "Button label",
+        "16",
+        "/ 40",
+        "The button that takes visitors to the products. Up to 40 characters.",
+        "Cancel",
+        "Save",
+        "Live preview",
+        "Home",
+        "shop.example /",
+        "Small-batch lamps",
+        "Handmade lamps for quiet rooms",
+        "Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.",
+        "See the products",
+        "A few tips",
+        "Say what you sell in the first few words, so it reads at a glance.",
+        "Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".",
+        "Keep the button short and plain. \"See the products\" is a good one."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 0,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - navigation \"Editor sections\":\n    - img\n    - text: Overview\n    - img\n    - text: Products\n    - img\n    - text: Home page text\n    - img\n    - text: Requests\n  - heading \"Home page text\" [level=1]\n  - paragraph: The words visitors read first. Change them here and the home page updates straight away.\n  - text: See the home page\n  - button \"Save\"\n  - region \"What the home page says\":\n    - heading \"What the home page says\" [level=2]\n    - img\n    - text: Last saved 12 March Headline 21 / 80\n    - textbox \"Headline\": Handmade lamps for quiet rooms\n    - paragraph: The first line on the page. Up to 80 characters.\n    - text: Intro text 402 / 600\n    - textbox \"Intro text\": Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like. Tell us what you would like and we will reply by email with the next steps.\n    - paragraph: Say what the shop sells and who it is for. Up to 600 characters.\n    - text: Button label 16 / 40\n    - textbox \"Button label\": See the products\n    - paragraph: The button that takes visitors to the products. Up to 40 characters.\n    - text: Cancel\n    - button \"Save\"\n  - complementary \"Preview and tips\":\n    - img\n    - text: Live preview Home shop.example / Small-batch lamps\n    - heading \"Handmade lamps for quiet rooms\" [level=3]\n    - paragraph: Small-batch lamps, thrown and wired by hand in our workshop. Each one is made on its own, so you get to see how it works and ask for the one you like.\n    - text: See the products A few tips\n    - list:\n      - listitem:\n        - img\n        - text: Say what you sell in the first few words, so it reads at a glance.\n      - listitem:\n        - img\n        - text: Name the people you sell to. \"For small kitchens\" tells more than \"For everyone\".\n      - listitem:\n        - img\n        - text: Keep the button short and plain. \"See the products\" is a good one.",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:09:35.273Z"
+}

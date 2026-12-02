@@ -1,0 +1,10 @@
+{
+  "schemaName": "HomePageText",
+  "collectionName": "sb_HomePageTexts",
+  "schemaType": 1,
+  "fields": [
+    { "name": "headline", "type": "String", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "intro", "type": "String", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "buttonLabel", "type": "String", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false }
+  ]
+}

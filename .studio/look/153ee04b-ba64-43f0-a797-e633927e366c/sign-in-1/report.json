@@ -1,0 +1,2885 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:10:39.069Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 1180,
+        "title": "Sign in",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 1180
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 90,
+              "y": 900,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 1180
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 100,
+            "width": 358,
+            "height": 36
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 714,
+            "width": 308,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 20,
+            "width": 358,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 927,
+            "width": 358,
+            "height": 213
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1180
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 20,
+            "width": 358,
+            "height": 64
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 16,
+            "y": 100,
+            "width": 358,
+            "height": 36
+          },
+          "content": {
+            "left": 16,
+            "right": 368
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 16,
+            "y": 556,
+            "width": 358,
+            "height": 307
+          },
+          "content": {
+            "left": 41,
+            "right": 338
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 927,
+            "width": 358,
+            "height": 213
+          },
+          "content": {
+            "left": 16,
+            "right": 246
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 1180,
+        "title": "Sign in",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 1180
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 90,
+              "y": 900,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 1180
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 100,
+            "width": 358,
+            "height": 36
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 41,
+            "y": 714,
+            "width": 308,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 20,
+            "width": 358,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 927,
+            "width": 358,
+            "height": 213
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1180
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 20,
+            "width": 358,
+            "height": 64
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 16,
+            "y": 100,
+            "width": 358,
+            "height": 36
+          },
+          "content": {
+            "left": 16,
+            "right": 368
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 16,
+            "y": 556,
+            "width": 358,
+            "height": 307
+          },
+          "content": {
+            "left": 41,
+            "right": 338
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 927,
+            "width": 358,
+            "height": 213
+          },
+          "content": {
+            "left": 16,
+            "right": 246
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Sign in",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1112
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 534,
+              "y": 832,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1112
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 112,
+            "width": 435,
+            "height": 94
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 57,
+            "y": 724,
+            "width": 720,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 32,
+            "width": 786,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 926,
+            "width": 786,
+            "height": 97
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 32,
+            "width": 786,
+            "height": 64
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 24,
+            "y": 112,
+            "width": 435,
+            "height": 94
+          },
+          "content": {
+            "left": 24,
+            "right": 354
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 24,
+            "y": 605,
+            "width": 786,
+            "height": 257
+          },
+          "content": {
+            "left": 57,
+            "right": 688
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 926,
+            "width": 786,
+            "height": 97
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Sign in",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1112
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 534,
+              "y": 832,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 834,
+              "height": 1112
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 112,
+            "width": 435,
+            "height": 94
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 57,
+            "y": 724,
+            "width": 720,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 32,
+            "width": 786,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 926,
+            "width": 786,
+            "height": 97
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 32,
+            "width": 786,
+            "height": 64
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 24,
+            "y": 112,
+            "width": 435,
+            "height": 94
+          },
+          "content": {
+            "left": 24,
+            "right": 354
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 24,
+            "y": 605,
+            "width": 786,
+            "height": 257
+          },
+          "content": {
+            "left": 57,
+            "right": 688
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 926,
+            "width": 786,
+            "height": 97
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 843,
+        "title": "Sign in",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 843
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 980,
+              "y": 563,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 843
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 128,
+            "width": 435,
+            "height": 131
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 723,
+            "y": 379,
+            "width": 420,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 32,
+            "width": 1072,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 690,
+            "width": 1072,
+            "height": 97
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 843
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 32,
+            "width": 1072,
+            "height": 64
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 104,
+            "y": 128,
+            "width": 435,
+            "height": 131
+          },
+          "content": {
+            "left": 104,
+            "right": 426
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 690,
+            "y": 237,
+            "width": 486,
+            "height": 280
+          },
+          "content": {
+            "left": 723,
+            "right": 1137
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 690,
+            "width": 1072,
+            "height": 97
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Sign in",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/sign-in-1.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 843,
+        "title": "Sign in",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash",
+            "eid": "e2",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": -120,
+              "y": -140,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 843
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco si-wash-two",
+            "eid": "e3",
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 980,
+              "y": 563,
+              "width": 460,
+              "height": 460
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "main",
+            "classes": "si-root",
+            "text": "Sign in The shop's back room. This is where the shop team k…",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 1280,
+              "height": 843
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#000000",
+          "part": null
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "The shop's back room.",
+          "text": "The shop's back room.",
+          "classes": "si-title",
+          "eid": "e17",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 128,
+            "width": 435,
+            "height": 131
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Sign in",
+          "text": "Sign in",
+          "classes": "ds-btn ds-btn-lg",
+          "eid": "e37",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 723,
+            "y": 379,
+            "width": 420,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Sign in",
+          "classes": "si-top",
+          "eid": "e5",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 32,
+            "width": 1072,
+            "height": 64
+          },
+          "atTop": false,
+          "fullWidth": false
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Editors only. Visitors never sign in here. Go to the shop Products",
+          "classes": "si-foot",
+          "eid": "e40",
+          "control": false,
+          "decorative": false,
+          "heading": "Shop team sign-in",
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 690,
+            "width": 1072,
+            "height": 97
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Sign in The shop's back room. This is where the shop team keeps the products, t…",
+          "classes": "si-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 843
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 32,
+            "width": 1072,
+            "height": 64
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "The shop's back room.",
+          "box": {
+            "x": 104,
+            "y": 128,
+            "width": 435,
+            "height": 131
+          },
+          "content": {
+            "left": 104,
+            "right": 426
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Shop team sign-in",
+          "box": {
+            "x": 690,
+            "y": 237,
+            "width": 486,
+            "height": 280
+          },
+          "content": {
+            "left": 723,
+            "right": 1137
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 690,
+            "width": 1072,
+            "height": 97
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Sign in",
+            "primary": false,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": [
+          {
+            "radius": 22
+          }
+        ]
+      },
+      "states": [],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "editor",
+          "text": "Sign in"
+        },
+        {
+          "target": "home",
+          "text": "Go to the shop"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Sign in",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The shop's back room.",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Shop team sign-in",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Sign in",
+        "The shop's",
+        "back room",
+        ".",
+        "This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.",
+        "Products and home page text",
+        "Add a product, change a price, rewrite the headline. Changes show on the shop straight away.",
+        "Order requests",
+        "Read who asked for what, reply by email and mark it as replied.",
+        "Your team only",
+        "Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.",
+        "Shop team sign-in",
+        "Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.",
+        "Sign in",
+        "Just shopping? Everything in the shop is open without signing in.",
+        "Editors only. Visitors never sign in here.",
+        "Go to the shop",
+        "Products"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - button \"Sign in\"\n  - heading \"The shop's back room.\" [level=1]:\n    - text: The shop's\n    - emphasis: back room\n    - text: .\n  - paragraph: This is where the shop team keeps the products, the home page words and the order requests. If you work here, sign in to get in.\n  - list:\n    - listitem:\n      - img\n      - text: Products and home page text Add a product, change a price, rewrite the headline. Changes show on the shop straight away.\n    - listitem:\n      - img\n      - text: Order requests Read who asked for what, reply by email and mark it as replied.\n    - listitem:\n      - img\n      - text: Your team only Editors sign in from an invitation sent by the shop's owner. There is no sign-up here.\n  - img\n  - heading \"Shop team sign-in\" [level=2]\n  - paragraph: Invited editors sign in here. Forgot your password? Set a new one from the email that arrives.\n  - text: Sign in\n  - separator\n  - img\n  - text: Just shopping? Everything in the shop is open without signing in. Editors only. Visitors never sign in here. Go to the shop Products",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:10:53.015Z"
+}

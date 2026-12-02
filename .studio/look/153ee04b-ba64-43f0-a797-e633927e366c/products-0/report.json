@@ -1,0 +1,4219 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-02T07:06:07.464Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 4210,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 183,
+              "y": 293,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 16,
+              "y": 382,
+              "width": 358,
+              "height": 214
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 184,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 91,
+            "y": 292,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 246
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 3799,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 4210
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 16,
+            "y": 154,
+            "width": 358,
+            "height": 174
+          },
+          "content": {
+            "left": 16,
+            "right": 350
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 3799,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 4210,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 183,
+              "y": 293,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 16,
+              "y": 382,
+              "width": 358,
+              "height": 214
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 184,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 91,
+            "y": 292,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 246
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 3799,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 4210
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 16,
+            "y": 154,
+            "width": 358,
+            "height": 174
+          },
+          "content": {
+            "left": 16,
+            "right": 350
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 3799,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2474,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 619,
+              "y": 224,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 24,
+              "y": 313,
+              "width": 786,
+              "height": 127
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 184,
+            "width": 542,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 682,
+            "y": 222,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 176
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2195,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2474
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 104
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2195,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 2474,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 619,
+              "y": 224,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 24,
+              "y": 313,
+              "width": 786,
+              "height": 127
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 184,
+            "width": 542,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 682,
+            "y": 222,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 176
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2195,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 2474
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 104
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2195,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1915,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 985,
+              "y": 234,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 104,
+              "y": 323,
+              "width": 1072,
+              "height": 127
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 155,
+              "y": 748,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 147,
+              "y": 757,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 220,
+              "y": 377,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 230,
+              "y": 377,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 183,
+            "width": 542,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 1048,
+            "y": 233,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 188
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1659,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1915
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 116
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1659,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 1915,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "",
+            "classes": "ds-deco pr-glint",
+            "eid": "e19",
+            "control": false,
+            "decorative": true,
+            "heading": "Products",
+            "part": null,
+            "box": {
+              "x": 985,
+              "y": 234,
+              "width": 260,
+              "height": 260
+            }
+          },
+          "kind": "ancestor",
+          "fully": false,
+          "by": {
+            "tag": "figure",
+            "classes": "pr-intro",
+            "text": "Ecommerce App sells single items, one at a time, sent as or…",
+            "box": {
+              "x": 104,
+              "y": 323,
+              "width": 1072,
+              "height": 127
+            }
+          }
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Home",
+            "text": "Home",
+            "classes": "",
+            "eid": "e8",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 167,
+              "y": 748,
+              "width": 41,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "EDITOR",
+            "text": "Editor",
+            "classes": "site-edit-label ds-only-wide",
+            "eid": "e29",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 159,
+              "y": 757,
+              "width": 66,
+              "height": 20
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e9",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 231,
+              "y": 377,
+              "width": 63,
+              "height": 33
+            }
+          },
+          "by": {
+            "tag": "a",
+            "role": "generic",
+            "name": "Products",
+            "text": "Products",
+            "classes": "",
+            "eid": "e31",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 241,
+              "y": 377,
+              "width": 85,
+              "height": 38
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 183,
+            "width": 542,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 1048,
+            "y": 233,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 188
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Linen tea towel, wide stripe",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 1659,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1915
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 116
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 1659,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "View",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Editors' area",
+            "primary": false,
+            "radius": 12,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "loading",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": "Stoneware jug, glazed cream"
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "product",
+          "text": ""
+        },
+        {
+          "target": "product",
+          "text": "View"
+        },
+        {
+          "target": "editor",
+          "text": "Editors' area"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "In the order the shop set",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Cedar bedside lamp",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Wool throw, moss green",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Stoneware jug, glazed cream",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Set of four oak coasters",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Beeswax candles, pair",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Linen tea towel, wide stripe",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "View",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Editors' area",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Ecommerce App",
+        "sells single items, one at a time, sent as order requests.",
+        "Single items, sent as order requests.",
+        "6",
+        "items in the shop",
+        "In the order the shop set",
+        "No search yet, just scroll",
+        "Position",
+        "1",
+        "Cedar bedside lamp",
+        "A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.",
+        "£68.00",
+        "View",
+        "Position",
+        "2",
+        "Wool throw, moss green",
+        "Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.",
+        "£94.50",
+        "View",
+        "Stoneware jug, glazed cream",
+        "Position",
+        "3",
+        "Stoneware jug, glazed cream",
+        "Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.",
+        "£36.00",
+        "View",
+        "Position",
+        "4",
+        "Set of four oak coasters",
+        "Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.",
+        "£18.00",
+        "View",
+        "Position",
+        "5",
+        "Beeswax candles, pair",
+        "Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.",
+        "£24.00",
+        "View",
+        "Position",
+        "6",
+        "Linen tea towel, wide stripe",
+        "Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.",
+        "£12.00",
+        "View",
+        "Running the shop?",
+        "Products and their order are changed in the editors' area.",
+        "Editors' area",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - figure:\n    - paragraph: Ecommerce App sells single items, one at a time, sent as order requests.\n    - text: Single items, sent as order requests. 6 items in the shop\n  - heading \"In the order the shop set\" [level=2]\n  - text: No search yet, just scroll\n  - list:\n    - listitem:\n      - text: Position 1\n      - heading \"Cedar bedside lamp\" [level=3]\n      - paragraph: A warm, low light for a small table. Hand-turned cedar base with a linen shade that softens the bulb right down.\n      - text: £68.00\n      - button \"View\"\n    - listitem:\n      - text: Position 2\n      - heading \"Wool throw, moss green\" [level=3]\n      - paragraph: Woven from undyed wool on a small mill in the valleys. Big enough for two on a sofa, light enough for a summer evening outside.\n      - text: £94.50\n      - button \"View\"\n    - listitem:\n      - text: Stoneware jug, glazed cream Position 3\n      - heading \"Stoneware jug, glazed cream\" [level=3]\n      - paragraph: Holds a litre and pours without a drip. No photo yet, so the name stands in until we take one.\n      - text: £36.00\n      - button \"View\"\n    - listitem:\n      - text: Position 4\n      - heading \"Set of four oak coasters\" [level=3]\n      - paragraph: Cut from offcuts of the same oak we use for the shelves, sanded smooth and finished with oil. Small grooves stop the glass sliding.\n      - text: £18.00\n      - button \"View\"\n    - listitem:\n      - text: Position 5\n      - heading \"Beeswax candles, pair\" [level=3]\n      - paragraph: Two tall dinner candles that smell faintly of honey. They burn for about eight hours each if you keep them out of a draught.\n      - text: £24.00\n      - button \"View\"\n    - listitem:\n      - text: Position 6\n      - heading \"Linen tea towel, wide stripe\" [level=3]\n      - paragraph: Gets softer with every wash and dries glasses without streaks. Woven in a small batch, so the stripe sits a little differently on each one.\n      - text: £12.00\n      - button \"View\"\n  - paragraph: Running the shop? Products and their order are changed in the editors' area.\n  - button \"Editors' area\"\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:06:28.678Z"
+}

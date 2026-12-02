@@ -1,3 +1,162 @@
 {
-  "policies": []
+  "security": [
+    { "schemaName": "HomePageText", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
+    { "schemaName": "HomePageText", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "HomePageText", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "HomePageText", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Product", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
+    { "schemaName": "Product", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Product", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Product", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Shop", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
+    { "schemaName": "Shop", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Shop", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Shop", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] }
+  ],
+  "policies": [
+    {
+      "schemaName": "HomePageText",
+      "policyName": "Editors add home page text",
+      "policyDescription": "Only the Editor role may write home page text.",
+      "policyType": 0,
+      "operation": 1,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "HomePageText",
+      "policyName": "Editors edit home page text",
+      "policyDescription": "Only the Editor role may edit home page text.",
+      "policyType": 0,
+      "operation": 2,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "HomePageText",
+      "policyName": "Editors delete home page text",
+      "policyDescription": "Only the Editor role may delete home page text.",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Product",
+      "policyName": "Editors add products",
+      "policyDescription": "Only the Editor role may write products.",
+      "policyType": 0,
+      "operation": 1,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Product",
+      "policyName": "Editors edit products",
+      "policyDescription": "Only the Editor role may edit products.",
+      "policyType": 0,
+      "operation": 2,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Product",
+      "policyName": "Editors delete products",
+      "policyDescription": "Only the Editor role may delete products.",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Shop",
+      "policyName": "Editors add shop settings",
+      "policyDescription": "Only the Editor role may write shop settings.",
+      "policyType": 0,
+      "operation": 1,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Shop",
+      "policyName": "Editors edit shop settings",
+      "policyDescription": "Only the Editor role may edit shop settings.",
+      "policyType": 0,
+      "operation": 2,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "Shop",
+      "policyName": "Editors delete shop settings",
+      "policyDescription": "Only the Editor role may delete shop settings.",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    }
+  ]
 }

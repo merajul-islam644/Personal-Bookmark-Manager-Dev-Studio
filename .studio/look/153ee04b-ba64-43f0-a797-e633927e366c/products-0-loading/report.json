@@ -1,0 +1,2715 @@
+{
+  "version": 1,
+  "target": ".studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+  "kind": "file",
+  "situation": "loading",
+  "startedAt": "2026-12-02T07:06:46.371Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 1248,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 184,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 91,
+            "y": 292,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 246
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 837,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1248
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 43
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 16,
+            "y": 154,
+            "width": 358,
+            "height": 174
+          },
+          "content": {
+            "left": 16,
+            "right": 350
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 368,
+            "width": 390,
+            "height": 406
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 837,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 1248,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 184,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 91,
+            "y": 292,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 60
+          },
+          "page": {
+            "x": 16,
+            "y": 122,
+            "width": 358,
+            "height": 246
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 837,
+            "width": 390,
+            "height": 410
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1248
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 61
+          },
+          "content": {
+            "left": 16,
+            "right": 55
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 16,
+            "y": 154,
+            "width": 358,
+            "height": 174
+          },
+          "content": {
+            "left": 16,
+            "right": 350
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 368,
+            "width": 390,
+            "height": 406
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 837,
+            "width": 390,
+            "height": 410
+          },
+          "content": {
+            "left": 16,
+            "right": 374
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 184,
+            "width": 542,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 682,
+            "y": 222,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 176
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 786,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 51
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 104
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 298,
+            "width": 834,
+            "height": 423
+          },
+          "content": {
+            "left": 24,
+            "right": 535
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 786,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 184,
+            "width": 542,
+            "height": 29
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 682,
+            "y": 222,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 60
+          },
+          "page": {
+            "x": 24,
+            "y": 122,
+            "width": 786,
+            "height": 176
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 786,
+            "width": 834,
+            "height": 280
+          },
+          "atBottom": false
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 61
+          },
+          "content": {
+            "left": 24,
+            "right": 63
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 24,
+            "y": 154,
+            "width": 786,
+            "height": 104
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 298,
+            "width": 834,
+            "height": 423
+          },
+          "content": {
+            "left": 24,
+            "right": 535
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 786,
+            "width": 834,
+            "height": 280
+          },
+          "content": {
+            "left": 24,
+            "right": 810
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - group\n  - img \"Ecommerce App\"\n  - group\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 1070,
+        "title": "Products",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png",
+          "width": 27,
+          "height": 28,
+          "loaded": true,
+          "background": "#ffffff",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 183,
+            "width": 542,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 1048,
+            "y": 233,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 188
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 814,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1070
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 116
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 309,
+            "width": 1280,
+            "height": 441
+          },
+          "content": {
+            "left": 104,
+            "right": 766
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 814,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#0076b8",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Products",
+      "url": "file:///workspace/.studio/look/153ee04b-ba64-43f0-a797-e633927e366c/products-0.html",
+      "situation": {
+        "name": "loading",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 1070,
+        "title": "Products",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#1b242c",
+          "part": "header"
+        },
+        {
+          "src": "https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/e1be909d-c541-4ffa-a083-c8c705124e41/3ee4ac7a-fbcf-493d-9e19-6e2c271d63c3/download-removebg-preview.png",
+          "width": 39,
+          "height": 28,
+          "loaded": true,
+          "background": "#212c35",
+          "part": "footer"
+        }
+      ],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Products",
+          "text": "Products",
+          "classes": "ds-h1",
+          "eid": "e7",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 104,
+            "y": 183,
+            "width": 542,
+            "height": 41
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Open a product",
+          "text": "Open a product",
+          "classes": "ds-btn",
+          "eid": "e11",
+          "control": true,
+          "decorative": false,
+          "heading": "Products",
+          "part": null,
+          "box": {
+            "x": 1048,
+            "y": 233,
+            "width": 128,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 57
+          },
+          "page": {
+            "x": 104,
+            "y": 121,
+            "width": 1072,
+            "height": 188
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 4,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "loading"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Home Products See the products Home Products",
+          "classes": "site-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Single items, sent as order requests. Pick one, tell us how many, and we will r…",
+          "classes": "site-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Fetching the products.",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 814,
+            "width": 1280,
+            "height": 256
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".site-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1070
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 58
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Products",
+          "box": {
+            "x": 104,
+            "y": 153,
+            "width": 1072,
+            "height": 116
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Products",
+          "box": {
+            "x": 0,
+            "y": 309,
+            "width": 1280,
+            "height": 441
+          },
+          "content": {
+            "left": 104,
+            "right": 766
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 814,
+            "width": 1280,
+            "height": 256
+          },
+          "content": {
+            "left": 104,
+            "right": 1176
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Manrope Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "See the products",
+            "primary": false,
+            "radius": 12,
+            "background": "#1e262f",
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Home",
+            "primary": false,
+            "radius": 12,
+            "background": "#12181d",
+            "part": null
+          },
+          {
+            "name": "Open a product",
+            "primary": true,
+            "radius": 12,
+            "background": "#008fdc",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "loading",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        },
+        {
+          "target": "products",
+          "text": "See the products"
+        },
+        {
+          "target": "editor",
+          "text": ""
+        },
+        {
+          "target": "editor",
+          "text": "Products"
+        },
+        {
+          "target": "home-text",
+          "text": "Home page text"
+        },
+        {
+          "target": "requests",
+          "text": "Requests"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "product",
+          "text": "Open a product"
+        },
+        {
+          "target": "home",
+          "text": ""
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "products",
+          "text": "Products"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Shop pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Editor menu",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Home",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open a product",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Products",
+          "level": 1,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "heading",
+          "name": "Fetching the products.",
+          "level": 2,
+          "depth": 1,
+          "state": "loading"
+        },
+        {
+          "role": "img",
+          "name": "Ecommerce App",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Footer links",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Home",
+        "Products",
+        "See the products",
+        "Editor",
+        "Products",
+        "Home page text",
+        "Requests",
+        "Everything we have right now",
+        "Products",
+        "Pick one, read about it, then send us a request. We answer every request by email.",
+        "Home",
+        "Open a product",
+        "Everything we have right now",
+        "Products",
+        "Fetching the products.",
+        "One moment while the shelf fills up.",
+        "Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.",
+        "Shop",
+        "Home",
+        "Products",
+        "Contact",
+        "hello@shop.example",
+        "01632 960 118",
+        "© 2025 Ecommerce App",
+        "Orders are requests, not payments"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - img \"Ecommerce App\"\n  - navigation \"Shop pages\": Home Products\n  - text: See the products\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - img \"Ecommerce App\"\n  - text: Editor\n  - navigation \"Editor menu\": Products Home page text Requests\n  - group \"Colour mode\":\n    - button \"Light\"\n    - button \"Dark\"\n    - button \"Auto\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - paragraph: Pick one, read about it, then send us a request. We answer every request by email.\n  - button \"Home\"\n  - button \"Open a product\"\n  - text: Everything we have right now\n  - heading \"Products\" [level=1]\n  - heading \"Fetching the products.\" [level=2]\n  - paragraph: One moment while the shelf fills up.\n  - img \"Ecommerce App\"\n  - paragraph: Single items, sent as order requests. Pick one, tell us how many, and we will reply by email.\n  - text: Shop\n  - navigation \"Footer links\": Home Products\n  - text: Contact hello@shop.example 01632 960 118 © 2025 Ecommerce App Orders are requests, not payments",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-02T07:06:59.963Z"
+}
