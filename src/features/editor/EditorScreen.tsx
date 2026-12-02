@@ -32,6 +32,8 @@ export function EditorScreen({
   products = [],
   homeText,
   currency,
+  requestCount,
+  waitingCount,
   handlers,
   notice,
   onNavigate
@@ -40,6 +42,8 @@ export function EditorScreen({
   products?: EditorProduct[];
   homeText?: EditorHomeText;
   currency?: string;
+  requestCount?: number;
+  waitingCount?: number;
   handlers: EditorHandlers;
   notice?: string;
   onNavigate?: (path: string) => void;
@@ -262,6 +266,26 @@ export function EditorScreen({
                     <span className="ds-stat-value">{products.length}</span>
                     {" "}
                     <span className="ds-muted" style={{ fontSize: "13px" }}>{t("editor.inTheOrder")}</span>
+                    {" "}
+                  </a>
+                  {" "}
+                  <a href="/editor/requests" className="ds-card ed-stat" data-goto="requests" onClick={goTo("/editor/requests")}>
+                    {" "}
+                    <span className="ds-stat-label">{t("editor.orderRequests")}</span>
+                    {" "}
+                    <span className="ds-stat-value">{requestCount ?? 0}</span>
+                    {" "}
+                    <span className="ds-muted" style={{ fontSize: "13px" }}>{t("editor.openRequests")}</span>
+                    {" "}
+                  </a>
+                  {" "}
+                  <a href="/editor/requests" className="ds-card ed-stat" data-goto="requests" onClick={goTo("/editor/requests")}>
+                    {" "}
+                    <span className="ds-stat-label">{t("editor.waiting")}</span>
+                    {" "}
+                    <span className="ds-stat-value">{waitingCount ?? 0}</span>
+                    {" "}
+                    <span className="ds-muted" style={{ fontSize: "13px" }}>{t("editor.shoppersWaiting")}</span>
                     {" "}
                   </a>
                 </div>

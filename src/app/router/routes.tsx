@@ -10,6 +10,7 @@ import { ProductPage } from "../../features/site/ProductPage";
 import { EditorPage } from "../../features/editor/EditorPage";
 import { ProductFormPage } from "../../features/editor/ProductFormPage";
 import { HomeTextPage } from "../../features/editor/HomeTextPage";
+import { RequestsPage } from "../../features/editor/RequestsPage";
 
 export function AppRouter() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -73,6 +74,14 @@ export function AppRouter() {
     return (
       <RequireAuth currentPath={path} onNavigate={navigate}>
         <HomeTextPage onNavigate={navigate} />
+      </RequireAuth>
+    );
+  }
+
+  if (path === "/editor/requests") {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <RequestsPage onNavigate={navigate} />
       </RequireAuth>
     );
   }

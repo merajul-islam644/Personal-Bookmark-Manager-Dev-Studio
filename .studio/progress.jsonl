@@ -31,3 +31,9 @@
 {"type":"check_verified","check":"OR-01 AC2","by":"ran","how":"validateOrder with an empty name returned exactly ['product.errorName'] which the page shows as 'Add your name.' and does not send."}
 {"type":"check_verified","check":"OR-01 AC3","by":"ran","how":"validateOrder with quantity 0 returned exactly ['product.errorQuantity'] shown as 'Choose how many you want.'; a valid entry returned no errors. The anonymous write to the gateway was allowed (Public write) and read/edit/delete stay editor-only (R3 W2 E3 D3)."}
 {"type":"step_done","step":"T03"}
+{"type":"step_started","step":"T04"}
+{"type":"feature_started","feature":"OR-02"}
+{"type":"check_verified","check":"OR-02 AC1","by":"ran","how":"Rendered the real Request list with a request from Ana for 2 Oak table lamps; the row showed her name, email and phone, the quantity 2, and the sent date, newest first."}
+{"type":"check_verified","check":"OR-02 AC2","by":"ran","how":"The Reply by email dialog builds its link with buildReplyMailto: To is the shopper's email and the subject carries the product name (Your order request: Oak table lamp), with the message body carried."}
+{"type":"check_verified","check":"OR-02 AC3","by":"ran","how":"A request marked replied renders the Replied badge and a waiting one renders Waiting for a reply; the mark button calls setOrderReplied which updates the record's replied flag, and a successful update is read from the gateway answer."}
+{"type":"step_done","step":"T04"}

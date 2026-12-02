@@ -34,7 +34,7 @@ Order: branding & shell, data, then screens in the order users meet them.
 
 ## T04 The shop team reads and replies to requests (OR-02)
 
-- [ ] Request list reads every request newest first (blocks-data-gateway-crud)
-- [ ] Reply by email opens addressed to the shopper (blocks-data-gateway-crud)
-- [ ] Mark a request replied and filter waiting ones (blocks-data-gateway-crud)
-- [ ] Check and build app (no skill)
+- [x] Request list reads every request newest first (blocks-data-gateway-crud)
+- [x] Reply by email opens addressed to the shopper (blocks-data-gateway-crud)
+- [x] Mark a request replied and filter waiting ones (blocks-data-gateway-crud)
+- [x] Check and build app (no skill)

@@ -301,3 +301,9 @@ body.ds-root, :root { background: hsl(var(--background)); color: hsl(var(--foreg
 .not-found { align-items: center; display: grid; justify-content: center; min-height: 60vh; text-align: center; }
 .not-found h2 { font-family: var(--font-heading); font-size: 56px; margin: 0; }
 .not-found p { color: hsl(var(--muted-foreground)); margin: 8px 0 20px; }
+
+/* Dialog (a state nobody drew, follows the kit) */
+.modal-backdrop { align-items: center; background: rgb(15 23 42 / 0.35); backdrop-filter: blur(4px); bottom: 0; display: flex; justify-content: center; left: 0; padding: 24px; position: fixed; right: 0; top: 0; z-index: 80; }
+.modal { background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); box-shadow: var(--shadow-lg); display: grid; gap: 14px; max-width: 520px; width: 100%; padding: 22px; }
+.modal-header { align-items: center; display: flex; justify-content: space-between; gap: 12px; }
+.modal h3 { margin: 0; }

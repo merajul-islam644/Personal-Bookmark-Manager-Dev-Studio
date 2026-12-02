@@ -67,3 +67,8 @@ export async function listOrderRequests(): Promise<OrderRequestRecord[]> {
 }
 
 export { orderRequests };
+
+export async function setOrderReplied(itemId: string, replied: boolean): Promise<SaveOutcome> {
+  const response = await orderRequests.update(itemId, { replied });
+  return readSaveOutcome(response, "updateOrderRequest");
+}
