@@ -1,0 +1,15 @@
+{
+  "schemaName": "OrderRequest",
+  "collectionName": "sb_OrderRequests",
+  "schemaType": 1,
+  "fields": [
+    { "name": "product", "type": "String", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "productId", "type": "String", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false },
+    { "name": "name", "type": "String", "isArray": false, "isRequired": true, "isPIIData": true, "isUniqueData": false },
+    { "name": "email", "type": "String", "isArray": false, "isRequired": true, "isPIIData": true, "isUniqueData": false },
+    { "name": "phone", "type": "String", "isArray": false, "isRequired": true, "isPIIData": true, "isUniqueData": false },
+    { "name": "quantity", "type": "Int", "isArray": false, "isRequired": true, "isPIIData": false, "isUniqueData": false },
+    { "name": "sentAt", "type": "DateTime", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false },
+    { "name": "replied", "type": "Boolean", "isArray": false, "isRequired": false, "isPIIData": false, "isUniqueData": false }
+  ]
+}

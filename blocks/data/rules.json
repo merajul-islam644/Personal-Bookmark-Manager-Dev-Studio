@@ -1,17 +1,117 @@
 {
   "security": [
-    { "schemaName": "HomePageText", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
-    { "schemaName": "HomePageText", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "HomePageText", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "HomePageText", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Product", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
-    { "schemaName": "Product", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Product", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Product", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Shop", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
-    { "schemaName": "Shop", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Shop", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Shop", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] }
+    {
+      "schemaName": "HomePageText",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "HomePageText",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "HomePageText",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "HomePageText",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Product",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Product",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Product",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Product",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Shop",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Shop",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Shop",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Shop",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "OrderRequest",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "OrderRequest",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "OrderRequest",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "OrderRequest",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    }
   ],
   "policies": [
     {
@@ -24,7 +124,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -40,7 +147,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -56,7 +170,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -72,7 +193,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -88,7 +216,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -104,7 +239,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -120,7 +262,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -136,7 +285,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,
@@ -152,7 +308,83 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "OrderRequest",
+      "policyName": "Editors read order requests",
+      "policyDescription": "Only the Editor role may read order requests.",
+      "policyType": 0,
+      "operation": 0,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "OrderRequest",
+      "policyName": "Editors edit order requests",
+      "policyDescription": "Only the Editor role may edit order requests.",
+      "policyType": 0,
+      "operation": 2,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
+        ]
+      },
+      "priority": 0,
+      "isAllowPolicy": true
+    },
+    {
+      "schemaName": "OrderRequest",
+      "policyName": "Editors delete order requests",
+      "policyDescription": "Only the Editor role may delete order requests.",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ]
       },
       "priority": 0,

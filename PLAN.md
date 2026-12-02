@@ -27,10 +27,10 @@ Order: branding & shell, data, then screens in the order users meet them.
 
 ## T03 Shoppers send an order request (OR-01)
 
-- [ ] Add Order request schema with public write, editor-only read (blocks-data-gateway-configuration)
-- [ ] Wire order request form with required-field errors (blocks-data-gateway-crud)
-- [ ] Show confirmation after a sent request (blocks-data-gateway-crud)
-- [ ] Check and build app (no skill)
+- [x] Add Order request schema with public write, editor-only read (blocks-data-gateway-configuration)
+- [x] Wire order request form with required-field errors (blocks-data-gateway-crud)
+- [x] Show confirmation after a sent request (blocks-data-gateway-crud)
+- [x] Check and build app (no skill)
 
 ## T04 The shop team reads and replies to requests (OR-02)
 

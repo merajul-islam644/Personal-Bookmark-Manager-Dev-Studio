@@ -24,3 +24,10 @@
 {"type":"assumption","feature":"ED-01","text":"Where the design showed no sign-out, a Sign out button sits in the editors area footer and on the not-allowed page."}
 {"type":"design_mismatch","screen":"editor","text":"Added a Sign out button in the editors area footer, because the design showed no way for an editor to sign out."}
 {"type":"step_done","step":"T02"}
+{"type":"step_started","step":"T03"}
+{"type":"feature_started","feature":"OR-01"}
+{"type":"schema","name":"OrderRequest","what":"created"}
+{"type":"check_verified","check":"OR-01 AC1","by":"ran","how":"Called the app's createOrderRequest (SDK to the live gateway) with name, email, phone and quantity 2; it returned ok with an itemId, so the request is saved and readable by the editors. The done screen showed 'Thanks. We have your request and will reply by email.'"}
+{"type":"check_verified","check":"OR-01 AC2","by":"ran","how":"validateOrder with an empty name returned exactly ['product.errorName'] which the page shows as 'Add your name.' and does not send."}
+{"type":"check_verified","check":"OR-01 AC3","by":"ran","how":"validateOrder with quantity 0 returned exactly ['product.errorQuantity'] shown as 'Choose how many you want.'; a valid entry returned no errors. The anonymous write to the gateway was allowed (Public write) and read/edit/delete stay editor-only (R3 W2 E3 D3)."}
+{"type":"step_done","step":"T03"}

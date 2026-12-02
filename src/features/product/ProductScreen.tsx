@@ -1,4 +1,5 @@
 import type { MouseEvent } from "react";
+import { useState } from "react";
 import { HeaderPart } from "../../app/layout/HeaderPart";
 import { FooterPart } from "../../app/layout/FooterPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
@@ -27,15 +28,31 @@ export function ProductScreen({
   product,
   more = [],
   currency,
+  onSend,
   onNavigate
 }: {
   situation?: ProductScreenSituation;
   product: ProductView;
   more?: ProductSummary[];
   currency?: string;
+  onSend?: (values: { name: string; email: string; phone: string; quantity: number }) => Promise<{ ok: boolean; errorKeys: Array<"product.errorName" | "product.errorEmail" | "product.errorPhone" | "product.errorQuantity"> }>;
   onNavigate?: (path: string) => void;
 }) {
   const { t } = useT();
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [quantity, setQuantity] = useState("1");
+  const [errors, setErrors] = useState<string[]>([]);
+  const [sending, setSending] = useState(false);
+  async function sendOrder(event: React.FormEvent) {
+    event.preventDefault();
+    if (!onSend) return;
+    setSending(true);
+    const result = await onSend({ name: name.trim(), email: email.trim(), phone: phone.trim(), quantity: Number(quantity) });
+    setSending(false);
+    setErrors(result.ok ? [] : result.errorKeys.map((k) => t(k)));
+  }
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
@@ -146,32 +163,32 @@ export function ProductScreen({
                     </div>
                     <span className="pp-sum-price">{formatPrice(product.price, currency)}</span>
                   </div>
-                  <form className="ds-form">
+                  <form className="ds-form" onSubmit={sendOrder}>
                     <div className="ds-field">
                       <label className="ds-label" htmlFor="req-name">{t("product.nameLabel")}</label>
                       {" "}
-                      <input className="ds-input" id="req-name" name="req-name" type="text" autoComplete="name" />
+                      <input className="ds-input" id="req-name" name="req-name" type="text" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
                     </div>
                     <div className="ds-field">
                       <label className="ds-label" htmlFor="req-email">{t("product.emailLabel")}</label>
                       {" "}
-                      <input className="ds-input" id="req-email" name="req-email" type="email" autoComplete="email" />
+                      <input className="ds-input" id="req-email" name="req-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
                       <p className="ds-hint">{t("product.emailHint")}</p>
                     </div>
                     <div className="ds-form-row">
                       <div className="ds-field">
                         <label className="ds-label" htmlFor="req-phone">{t("product.phoneLabel")}</label>
                         {" "}
-                        <input className="ds-input" id="req-phone" name="req-phone" type="tel" autoComplete="tel" />
+                        <input className="ds-input" id="req-phone" name="req-phone" type="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} />
                       </div>
                       <div className="ds-field pp-qty">
                         <label className="ds-label" htmlFor="req-qty">{t("product.quantityLabel")}</label>
                         {" "}
-                        <input className="ds-input" id="req-qty" name="req-qty" type="number" min="1" max="99" step="1" defaultValue="1" />
+                        <input className="ds-input" id="req-qty" name="req-qty" type="number" min="1" max="99" step="1" value={quantity} onChange={(e) => setQuantity(e.target.value)} />
                       </div>
                     </div>
                     <div className="ds-form-actions">
-                      <button className="ds-btn ds-btn-lg" type="submit" data-situation="done">{t("product.send")}</button>
+                      <button className="ds-btn ds-btn-lg" type="submit" disabled={sending}>{sending ? t("common.loading") : t("product.send")}</button>
                     </div>
                     <p className="pp-note">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
@@ -215,17 +232,23 @@ export function ProductScreen({
           </div>
         ) : null}
         <FooterPart onNavigate={onNavigate} />
-        {situation === "error" ? (
+        {situation === "error" || errors.length > 0 ? (
           <section data-state="error">
             <div className="ds-page" style={{ paddingTop: "calc(16px * var(--space-scale, 1))", paddingBottom: "0" }}>
-              <div className="ds-notice ds-notice-danger">
-                <span>{t("product.errorName")}</span>
-                {" "}
-                <span>{t("product.errorEmail")}</span>
-                {" "}
-                <span>{t("product.errorPhone")}</span>
-                {" "}
-                <span>{t("product.errorQuantity")}</span>
+              <div className="ds-notice ds-notice-danger" role="alert">
+                {errors.length > 0 ? errors.map((message, index) => (
+                  <span key={index}>{message}{index < errors.length - 1 ? " " : ""}</span>
+                )) : (
+                  <>
+                    <span>{t("product.errorName")}</span>
+                    {" "}
+                    <span>{t("product.errorEmail")}</span>
+                    {" "}
+                    <span>{t("product.errorPhone")}</span>
+                    {" "}
+                    <span>{t("product.errorQuantity")}</span>
+                  </>
+                )}
               </div>
             </div>
           </section>
