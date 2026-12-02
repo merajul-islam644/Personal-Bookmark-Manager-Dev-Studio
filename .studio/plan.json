@@ -1,9 +1,7 @@
 {
   "plan": 2,
   "title": "Orange frosted redesign",
-  "buildNow": [
-    "T05"
-  ],
+  "buildNow": [],
   "steps": [
     {
       "key": "T05",
@@ -22,7 +20,7 @@
         "part:header"
       ],
       "doneWhen": "Editors\u0027 area, Home, Home page text, Product page, Product form, Products, Request list, Sign in, the Footer and the Top bar in the app match their new design, and everything on them works as before.",
-      "built": false
+      "built": true
     }
   ],
   "features": []

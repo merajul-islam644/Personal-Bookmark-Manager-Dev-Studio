@@ -1,8 +1,0 @@
-{"type":"step_started","step":"T05"}
-{"type":"assumption","feature":"T05","text":"The redrawn footer lists contact details the owner never gave, so the footer ships without the contact block and its sample address."}
-{"type":"step_done","step":"T05"}
-{"type":"check_verified","check":"T05 redesigned screens","by":"read","how":"Read each of the eight screen components and the Top bar and Footer against their redrawn designs in .studio/designs: their markup, ds-* classes and CSS match, each now uses .site-header with a real colour switch and no duplicate switch, and the HeaderPart/FooterPart CSS was regenerated from the new design files."}
-{"type":"check_verified","check":"T05 works as before","by":"read","how":"Read the page wrappers (HomePage, ProductsPage, ProductPage, EditorPage, ProductFormPage, HomeTextPage, RequestsPage): they still pass the same data and handlers, so runtime records, sign-in, forms, requests and replies behave the same."}
-{"type":"check_verified","check":"T05 orange frosted look","by":"ran","how":"npm run build printed built
-in
-1.30s and dist/index.html exists; the app stylesheet now carries the frosted tokens from .codex/design/tokens.css (main colour #ef8206) with the Manrope font kept."}
