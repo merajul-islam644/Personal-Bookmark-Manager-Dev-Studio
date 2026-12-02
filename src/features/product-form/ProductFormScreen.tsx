@@ -89,7 +89,7 @@ export function ProductFormScreen({
       <main data-screen="product-form" className="pf-root">
         <div className="ds-deco pf-blob" aria-hidden="true" />
         <div className="ds-deco pf-blob-two" aria-hidden="true" />
-        <HeaderPart variant="editor" onNavigate={onNavigate} />
+        <HeaderPart variant="editor" onNavigate={onNavigate} currentPath="/editor" />
         {situation === "done" ? (
           <section data-state="done">
             <div className="ds-page pf-pagepad" style={{ paddingBottom: "calc(48px * var(--space-scale, 1))" }}>
@@ -241,6 +241,12 @@ export function ProductFormScreen({
                   </dl>
                   <div className="ds-divider" style={{ margin: "calc(16px * var(--space-scale, 1)) 0" }} />
                   <p className="ds-muted" style={{ margin: "0", fontSize: "14px", lineHeight: "1.5" }}>{t("form.viewerNote")}</p>
+                  <a href={viewPath} className="ds-btn ds-btn-ghost ds-btn-sm" style={{ marginTop: "calc(12px * var(--space-scale, 1))" }} data-goto="product" onClick={goTo(viewPath)}>{t("form.seeProductPage")}</a>
+                </div>
+                <div className="pf-panel">
+                  <h2 className="ds-h3" style={{ marginTop: "0" }}>{t("form.productsPanel")}</h2>
+                  <p className="ds-muted" style={{ fontSize: "14px", margin: "calc(6px * var(--space-scale, 1)) 0 calc(12px * var(--space-scale, 1))", lineHeight: "1.5" }}>{t("form.productsPanelText")}</p>
+                  <a href="/editor" className="ds-btn ds-btn-secondary ds-btn-sm" data-goto="editor" onClick={goTo("/editor")}>{t("form.openList")}</a>
                 </div>
               </aside>
             </div>

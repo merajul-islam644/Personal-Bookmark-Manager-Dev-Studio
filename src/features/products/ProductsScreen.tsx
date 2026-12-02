@@ -42,7 +42,7 @@ export function ProductsScreen({
   return (
     <div className="studio-screen-products" style={{ display: "contents" }}>
       <main data-screen="products">
-        <HeaderPart onNavigate={onNavigate} />
+        <HeaderPart onNavigate={onNavigate} currentPath="/products" />
         <div>
           <div className="ds-page pr-head">
             <div className="ds-page-head">
@@ -80,7 +80,7 @@ export function ProductsScreen({
                   <p className="ds-muted" style={{ marginTop: "6px" }}>{t("products.emptyText")}</p>
                   <div className="ds-row" style={{ justifyContent: "center", marginTop: "20px" }}>
                     <button className="ds-btn ds-btn-secondary" data-goto="home" onClick={goTo("/")}>{t("products.emptyHome")}</button>
-                    {" "}
+                    <button className="ds-btn" data-goto="editor" onClick={goTo("/editor")}>{t("products.emptyEditor")}</button>
                   </div>
                 </div>
               </div>

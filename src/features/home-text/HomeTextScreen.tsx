@@ -1,5 +1,6 @@
 import type { MouseEvent } from "react";
 import { useEffect, useState } from "react";
+import { HeaderPart } from "../../app/layout/HeaderPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
 import "./HomeTextScreen.css";
 
@@ -42,9 +43,11 @@ export function HomeTextScreen({
   return (
     <div className="studio-screen-home-text" style={{ display: "contents" }}>
       <main data-screen="home-text">
+        <HeaderPart variant="editor" onNavigate={onNavigate} currentPath="/editor/home" />
         <div className="ht-wash">
           <div className="ds-page ht-content" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
             <div className="ht-sub">
+              <div className="ds-nav-wrap">
               <nav className="ht-nav" aria-label={t("homeText.editorSections")}>
                 <a href="/editor" data-goto="editor" onClick={goTo("/editor")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75"><path d="M3 10.5 12 3l9 7.5" /><path d="M5 9.5V21h14V9.5" /></svg>{t("homeText.navOverview")}</a>
                 {" "}
@@ -54,6 +57,7 @@ export function HomeTextScreen({
                 {" "}
                 <a href="/editor/requests" data-goto="requests" onClick={goTo("/editor/requests")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75"><path d="M4 5h16v11H8l-4 4V5Z" /></svg>{t("homeText.navRequests")}</a>
               </nav>
+              </div>
               <div className="ht-switches">
                 <div className="ds-theme-switch" role="group" aria-label={t("theme.colourMode")}>
                   <button aria-label={t("theme.light")}>

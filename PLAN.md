@@ -1,40 +1,18 @@
 # PLAN
 
-Order: branding & shell, data, then screens in the order users meet them.
+Redraws the shop's screens in the orange frosted look. What they do stays the same.
+Existing T01-T04 items stay as they are.
 
-## T01 The shop's pages open with the designs' words (SH-01, SH-02)
+## T05 Rebuild the redrawn screens
 
-- [x] Brand the shell: logo, favicon, title, tokens, kit (no skill)
-- [x] Reshape router: public site shell with designer header/footer (no skill)
-- [x] Read home page text at runtime from records (blocks-data-gateway-crud)
-- [x] Home page shows starting words when no records (blocks-data-gateway-crud)
-- [x] Read and list products by position at runtime (blocks-data-gateway-crud)
-- [x] Products page shows starting products when none saved (blocks-data-gateway-crud)
-- [x] Product page shows name in place of a missing photo (blocks-data-gateway-crud)
-- [x] Add all visitor words as translation keys in app-2590e54d module (blocks-localization-configuration)
-- [x] Push English dictionary and load it in the app (blocks-localization-implementation)
-- [x] Check and build app (no skill)
-
-## T02 Editors sign in at /editor (ED-01)
-
-- [x] Guard /editor and children with hosted sign-in and Editor role (blocks-iam-access-control)
-- [x] Editor list pages read content records (blocks-data-gateway-crud)
-- [x] Product form adds, changes, removes products with photo upload (blocks-data-storage)
-- [x] Home page text form saves headline, intro, button label (blocks-data-gateway-crud)
-- [x] Seed starting content into empty kinds with one button (blocks-data-gateway-crud)
-- [x] Invite people screen creates editor accounts (blocks-iam-users)
-- [x] Check and build app (no skill)
-
-## T03 Shoppers send an order request (OR-01)
-
-- [x] Add Order request schema with public write, editor-only read (blocks-data-gateway-configuration)
-- [x] Wire order request form with required-field errors (blocks-data-gateway-crud)
-- [x] Show confirmation after a sent request (blocks-data-gateway-crud)
-- [x] Check and build app (no skill)
-
-## T04 The shop team reads and replies to requests (OR-02)
-
-- [x] Request list reads every request newest first (blocks-data-gateway-crud)
-- [x] Reply by email opens addressed to the shopper (blocks-data-gateway-crud)
-- [x] Mark a request replied and filter waiting ones (blocks-data-gateway-crud)
-- [x] Check and build app (no skill)
+- [x] Apply orange frosted tokens and fonts (no skill)
+- [x] Rebuild Top bar and Footer as redrawn (no skill)
+- [x] Rebuild Home screen as redrawn (no skill)
+- [x] Rebuild Products screen as redrawn (no skill)
+- [x] Rebuild Product page as redrawn (no skill)
+- [x] Rebuild Sign in screen as redrawn (no skill)
+- [x] Rebuild Editors' area as redrawn (no skill)
+- [x] Rebuild Product form as redrawn (no skill)
+- [x] Rebuild Home page text screen as redrawn (no skill)
+- [ ] Rebuild Request list as redrawn (no skill)
+- [ ] Check and build app (no skill)

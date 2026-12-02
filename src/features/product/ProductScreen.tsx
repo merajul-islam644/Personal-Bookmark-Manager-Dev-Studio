@@ -62,7 +62,7 @@ export function ProductScreen({
   return (
     <div className="studio-screen-product" style={{ display: "contents" }}>
       <main data-screen="product">
-        <HeaderPart onNavigate={onNavigate} />
+        <HeaderPart onNavigate={onNavigate} currentPath="/products" />
         {situation === "done" ? (
           <section data-state="done">
             <div className="pp-wrap ds-page">
@@ -156,9 +156,8 @@ export function ProductScreen({
                     <div className="pp-sum-thumb">
                       {photo ? <img alt="" src={photo} /> : null}
                     </div>
-                    <div>
+                    <div className="pp-sum-text">
                       <b>{product.name}</b>
-                      {" "}
                       <span>{t("product.oneItemPerRequest")}</span>
                     </div>
                     <span className="pp-sum-price">{formatPrice(product.price, currency)}</span>
@@ -212,18 +211,15 @@ export function ProductScreen({
                 {" "}
                 <a href="/products" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="products" onClick={goTo("/products")}>{t("product.seeProducts")} <svg style={{ width: "16px", height: "16px" }} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg> </a>
               </div>
-              <div className="ds-grid">
+              <div className="pp-more-grid">
                 {more.map((item) => (
-                  <a key={item.itemId} href={`/products/${item.itemId}`} className="ds-card" data-goto="product" style={{ display: "block", padding: "calc(14px * var(--space-scale, 1))", textDecoration: "none", color: "inherit" }} onClick={goTo(`/products/${item.itemId}`)}>
-                    <div style={{ borderRadius: "var(--radius)", overflow: "hidden", aspectRatio: "4/3", background: "hsl(var(--muted))" }}>
-                      {item.photo?.trim() ? <img alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} src={item.photo} /> : <div style={{ display: "grid", placeItems: "center", height: "100%", padding: "12px", textAlign: "center", fontFamily: "var(--font-heading)", fontWeight: 700 }}>{item.name}</div>}
+                  <a key={item.itemId} href={`/products/${item.itemId}`} className="ds-card pp-more-card" data-goto="product" onClick={goTo(`/products/${item.itemId}`)}>
+                    <div className="pp-more-img">
+                      {item.photo?.trim() ? <img alt="" src={item.photo} /> : <div className="pr-shot-name" style={{ height: "100%", display: "grid", placeItems: "center", padding: "12px", textAlign: "center", fontFamily: "var(--font-heading)", fontWeight: 700, background: "hsl(var(--muted))" }}>{item.name}</div>}
                     </div>
-                    <div className="ds-row" style={{ marginTop: "calc(12px * var(--space-scale, 1))", alignItems: "baseline", gap: "calc(10px * var(--space-scale, 1))" }}>
-                      <b style={{ fontSize: "15px" }}>{item.name}</b>
-                      {" "}
-                      <span className="ds-spacer" />
-                      {" "}
-                      <span style={{ fontFamily: "var(--font-heading)", fontWeight: "700", whiteSpace: "nowrap" }}>{formatPrice(item.price, currency)}</span>
+                    <div className="pp-more-meta">
+                      <b>{item.name}</b>
+                      <span className="pp-more-price">{formatPrice(item.price, currency)}</span>
                     </div>
                   </a>
                 ))}

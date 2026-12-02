@@ -103,7 +103,7 @@ export function EditorScreen({
     <div className="studio-screen-editor" style={{ display: "contents" }}>
       <main data-screen="editor" className="ed-wash">
         <div className="ed-shell">
-          <HeaderPart variant="editor" onNavigate={onNavigate} />
+          <HeaderPart variant="editor" onNavigate={onNavigate} currentPath="/editor" />
           <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))", paddingBottom: "0" }}>
             {situation === "empty" ? (
               <section data-state="empty">
@@ -334,6 +334,7 @@ export function EditorScreen({
                               <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }}>{formatPrice(product.price, currency)}</td>
                               <td>
                                 <div className="ds-row-actions">
+                                  <a href={`/products/${product.itemId}`} className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo(`/products/${product.itemId}`)}>{t("editor.view")}</a>
                                   <a href={`/editor/products/${product.itemId}`} className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo(`/editor/products/${product.itemId}`)}>{t("editor.change")}</a>
                                   {" "}
                                   <button className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" onClick={() => void handlers.onRemoveProduct(product.itemId, product.name)}>{t("editor.remove")}</button>
@@ -346,7 +347,7 @@ export function EditorScreen({
                     </div>
                   )}
                   <div className="ds-table-card-foot">
-                    <span className="ds-muted" style={{ fontSize: "13px" }}>{products.length} {t("editor.products")}</span>
+                    <span className="ds-muted" style={{ fontSize: "13px" }}><span>{products.length}</span> {t("editor.productsCount")}</span>
                   </div>
                 </div>
                 <div className="ed-text-grid">
@@ -388,6 +389,13 @@ export function EditorScreen({
                     </form>
                   </section>
                   <aside className="ds-stack">
+                    <div className="ds-card">
+                      <span className="ds-label-caps">{t("editor.requestsCard")}</span>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))", fontSize: "14px" }}>
+                        <span>{waitingCount ?? 0}</span> {t("editor.requestsCardText")}
+                      </p>
+                      <a href="/editor/requests" className="ds-btn ds-btn-secondary ds-btn-sm" style={{ marginTop: "calc(12px * var(--space-scale, 1))" }} data-goto="requests" onClick={goTo("/editor/requests")}>{t("editor.openRequests")}</a>
+                    </div>
                     <div className="ds-card">
                       <span className="ds-label-caps">{t("editor.teamCard")}</span>
                       <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))", fontSize: "14px" }}>{t("editor.teamCardText")}</p>

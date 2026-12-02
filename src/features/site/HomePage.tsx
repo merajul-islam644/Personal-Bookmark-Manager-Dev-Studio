@@ -8,7 +8,7 @@ export function HomePage({ onNavigate }: { onNavigate: (path: string) => void })
   return (
     <HomeScreen
       homeText={homeText}
-      featured={featured ? { name: featured.name, price: featured.price } : undefined}
+      featured={featured ? { name: featured.name, price: featured.price, photo: featured.photo } : undefined}
       currency={products.currency}
       onNavigate={onNavigate}
     />

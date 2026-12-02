@@ -1,92 +1,92 @@
 /* Ported by Studio from the agreed design .studio/designs/parts/footer.html: its own CSS, as drawn, applied only inside
    this shared part. Change nothing here; the build flattens the wrapper for every browser. */
 :where(.studio-part-footer) {
-    .site-footer {
-      margin-top: calc(64px * var(--space-scale, 1));
-      position: relative;
-      background: linear-gradient(180deg, hsl(var(--main-50) / 0.55), hsl(var(--card) / 0.68) 45%);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-top: 1px solid hsl(0 0% 100% / 0.4);
-      overflow: hidden;
-    }
-    .dark & .site-footer {
-      background: linear-gradient(180deg, hsl(var(--main-900) / 0.35), hsl(var(--card) / 0.6) 45%);
-      border-top-color: hsl(var(--foreground) / 0.14);
-    }
-    .site-footer .foot-glow {
-      position: absolute;
-      right: -80px;
-      top: -120px;
-      width: 360px;
-      height: 360px;
-      border-radius: 50%;
-      background: radial-gradient(circle, hsl(var(--primary) / 0.18), hsl(var(--primary) / 0) 70%);
-      pointer-events: none;
-    }
-    .site-footer .foot-bar {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: calc(32px * var(--space-scale, 1));
-      padding-top: calc(48px * var(--space-scale, 1));
-      padding-bottom: calc(32px * var(--space-scale, 1));
-      align-items: start;
-      position: relative;
-    }
-    .site-footer .foot-brand .ds-brand-dark { display: none; }
-    .dark & .site-footer .foot-brand .ds-brand-dark { display: block; }
-    .dark & .site-footer .foot-brand .ds-brand-light { display: none; }
-    .site-footer .foot-line {
-      margin-top: calc(16px * var(--space-scale, 1));
-      max-width: 28em;
-      color: hsl(var(--muted-foreground));
-      font-size: 15px;
-      line-height: 1.6;
-    }
-    .site-footer .foot-head {
-      font-size: 13px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: hsl(var(--primary-text));
-      margin-bottom: calc(12px * var(--space-scale, 1));
-    }
-    .site-footer .foot-links {
-      display: flex;
-      flex-direction: column;
-      gap: calc(8px * var(--space-scale, 1));
-      font-size: 15px;
-    }
-    .site-footer .foot-links a {
-      color: hsl(var(--foreground));
-      text-decoration: none;
-      width: fit-content;
-    }
-    .site-footer .foot-links a:hover { color: hsl(var(--primary-text)); }
-    .site-footer .foot-contact {
-      display: flex;
-      flex-direction: column;
-      gap: calc(8px * var(--space-scale, 1));
-      font-size: 15px;
-      color: hsl(var(--foreground));
-    }
-    .site-footer .foot-contact span { display: inline-flex; gap: 8px; align-items: flex-start; }
-    .site-footer .foot-contact svg { flex: none; margin-top: 3px; color: hsl(var(--primary-text)); }
-    .site-footer .foot-base {
-      display: flex;
-      align-items: center;
-      gap: calc(16px * var(--space-scale, 1));
-      padding-top: calc(16px * var(--space-scale, 1));
-      padding-bottom: calc(24px * var(--space-scale, 1));
-      border-top: 1px solid hsl(0 0% 100% / 0.35);
-      color: hsl(var(--muted-foreground));
-      font-size: 13px;
-      position: relative;
-    }
-    .dark & .site-footer .foot-base { border-top-color: hsl(var(--foreground) / 0.12); }
-    @media (max-width: 720px) {
-      .site-footer .foot-bar { grid-template-columns: 1fr 1fr; }
-      .site-footer .foot-brand { grid-column: 1 / -1; }
-      .site-footer .foot-base { flex-wrap: wrap; }
-      .site-footer .foot-glow { width: 240px; height: 240px; right: -100px; top: -80px; }
-    }
+  .site-footer {
+        margin-top: calc(64px * var(--space-scale, 1));
+        position: relative;
+        background: linear-gradient(180deg, hsl(var(--main-50) / 0.55), hsl(var(--card) / 0.68) 45%);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid hsl(0 0% 100% / 0.4);
+        overflow: hidden;
+      }
+      .dark & .site-footer {
+        background: linear-gradient(180deg, hsl(var(--main-900) / 0.35), hsl(var(--card) / 0.6) 45%);
+        border-top-color: hsl(var(--foreground) / 0.14);
+      }
+      .site-footer .foot-glow {
+        position: absolute;
+        right: -80px;
+        top: -120px;
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        background: radial-gradient(circle, hsl(var(--primary) / 0.18), hsl(var(--primary) / 0) 70%);
+        pointer-events: none;
+      }
+      .site-footer .foot-bar {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: calc(32px * var(--space-scale, 1));
+        padding-top: calc(48px * var(--space-scale, 1));
+        padding-bottom: calc(32px * var(--space-scale, 1));
+        align-items: start;
+        position: relative;
+      }
+      .site-footer .foot-brand .ds-brand-dark { display: none; }
+      .dark & .site-footer .foot-brand .ds-brand-dark { display: block; }
+      .dark & .site-footer .foot-brand .ds-brand-light { display: none; }
+      .site-footer .foot-line {
+        margin-top: calc(16px * var(--space-scale, 1));
+        max-width: 28em;
+        color: hsl(var(--muted-foreground));
+        font-size: 15px;
+        line-height: 1.6;
+      }
+      .site-footer .foot-head {
+        font-size: 13px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: hsl(var(--primary-text));
+        margin-bottom: calc(12px * var(--space-scale, 1));
+      }
+      .site-footer .foot-links {
+        display: flex;
+        flex-direction: column;
+        gap: calc(8px * var(--space-scale, 1));
+        font-size: 15px;
+      }
+      .site-footer .foot-links a {
+        color: hsl(var(--foreground));
+        text-decoration: none;
+        width: fit-content;
+      }
+      .site-footer .foot-links a:hover { color: hsl(var(--primary-text)); }
+      .site-footer .foot-contact {
+        display: flex;
+        flex-direction: column;
+        gap: calc(8px * var(--space-scale, 1));
+        font-size: 15px;
+        color: hsl(var(--foreground));
+      }
+      .site-footer .foot-contact span { display: inline-flex; gap: 8px; align-items: flex-start; }
+      .site-footer .foot-contact svg { flex: none; margin-top: 3px; color: hsl(var(--primary-text)); }
+      .site-footer .foot-base {
+        display: flex;
+        align-items: center;
+        gap: calc(16px * var(--space-scale, 1));
+        padding-top: calc(16px * var(--space-scale, 1));
+        padding-bottom: calc(24px * var(--space-scale, 1));
+        border-top: 1px solid hsl(0 0% 100% / 0.35);
+        color: hsl(var(--muted-foreground));
+        font-size: 13px;
+        position: relative;
+      }
+      .dark & .site-footer .foot-base { border-top-color: hsl(var(--foreground) / 0.12); }
+      @media (max-width: 720px) {
+        .site-footer .foot-bar { grid-template-columns: 1fr 1fr; }
+        .site-footer .foot-brand { grid-column: 1 / -1; }
+        .site-footer .foot-base { flex-wrap: wrap; }
+        .site-footer .foot-glow { width: 240px; height: 240px; right: -100px; top: -80px; }
+      }
 }
