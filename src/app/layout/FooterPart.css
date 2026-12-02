@@ -1,0 +1,76 @@
+/* Ported by Studio from the agreed design .studio/designs/parts/footer.html: its own CSS, as drawn, applied only inside
+   this shared part. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-part-footer) {
+    .site-footer {
+      margin-top: calc(64px * var(--space-scale, 1));
+      background: hsl(var(--card) / 0.62);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid hsl(var(--foreground) / 0.08);
+    }
+    .dark & .site-footer {
+      background: hsl(var(--card) / 0.55);
+      border-top-color: hsl(var(--foreground) / 0.14);
+    }
+    .site-footer .foot-bar {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: calc(32px * var(--space-scale, 1));
+      padding-top: calc(48px * var(--space-scale, 1));
+      padding-bottom: calc(32px * var(--space-scale, 1));
+      align-items: start;
+    }
+    .site-footer .foot-brand .ds-brand-dark { display: none; }
+    .dark & .site-footer .foot-brand .ds-brand-dark { display: block; }
+    .dark & .site-footer .foot-brand .ds-brand-light { display: none; }
+    .site-footer .foot-line {
+      margin-top: calc(16px * var(--space-scale, 1));
+      max-width: 28em;
+      color: hsl(var(--muted-foreground));
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .site-footer .foot-head {
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: hsl(var(--muted-foreground));
+      margin-bottom: calc(12px * var(--space-scale, 1));
+    }
+    .site-footer .foot-links {
+      display: flex;
+      flex-direction: column;
+      gap: calc(8px * var(--space-scale, 1));
+      font-size: 15px;
+    }
+    .site-footer .foot-links a {
+      color: hsl(var(--foreground));
+      text-decoration: none;
+      width: fit-content;
+    }
+    .site-footer .foot-links a:hover { color: hsl(var(--primary-text)); }
+    .site-footer .foot-contact {
+      display: flex;
+      flex-direction: column;
+      gap: calc(8px * var(--space-scale, 1));
+      font-size: 15px;
+      color: hsl(var(--foreground));
+    }
+    .site-footer .foot-contact span { display: inline-flex; gap: 8px; align-items: flex-start; }
+    .site-footer .foot-contact svg { flex: none; margin-top: 3px; color: hsl(var(--muted-foreground)); }
+    .site-footer .foot-base {
+      display: flex;
+      align-items: center;
+      gap: calc(16px * var(--space-scale, 1));
+      padding-top: calc(16px * var(--space-scale, 1));
+      padding-bottom: calc(24px * var(--space-scale, 1));
+      border-top: 1px solid hsl(var(--border));
+      color: hsl(var(--muted-foreground));
+      font-size: 13px;
+    }
+    @media (max-width: 720px) {
+      .site-footer .foot-bar { grid-template-columns: 1fr 1fr; }
+      .site-footer .foot-brand { grid-column: 1 / -1; }
+      .site-footer .foot-base { flex-wrap: wrap; }
+    }
+}

@@ -1,0 +1,125 @@
+/* Ported by Studio from the agreed design .studio/designs/screens/products.html: its own CSS, as drawn, applied only inside
+   this screen. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-screen-products) {
+  /* ---------- page wash ---------- */
+  [data-screen="products"] {
+    min-height: 100vh;
+    background:
+      radial-gradient(1100px 620px at 8% -8%, hsl(var(--primary) / 0.16), transparent 62%),
+      radial-gradient(900px 560px at 98% 4%, hsl(var(--accent) / 0.16), transparent 58%),
+      radial-gradient(760px 520px at 60% 102%, hsl(var(--main-300) / 0.22), transparent 70%),
+      hsl(var(--background));
+    position: relative;
+  }
+  .dark & [data-screen="products"] {
+    background:
+      radial-gradient(1100px 620px at 8% -8%, hsl(var(--primary) / 0.20), transparent 62%),
+      radial-gradient(900px 560px at 98% 4%, hsl(var(--accent) / 0.14), transparent 58%),
+      hsl(var(--background));
+  }
+  .pr-head { padding-top: calc(32px * var(--space-scale, 1)); padding-bottom: calc(16px * var(--space-scale, 1)); }
+  .pr-head .ds-muted { max-width: 40em; }
+
+  /* intro panel over the wash: text always sits on a panel */
+  .pr-intro {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: calc(24px * var(--space-scale, 1));
+    align-items: center;
+    padding: calc(24px * var(--space-scale, 1)) calc(24px * var(--space-scale, 1));
+    margin-bottom: calc(32px * var(--space-scale, 1));
+    border-radius: calc(var(--radius) + 8px);
+    background: hsl(var(--card) / 0.68);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(0 0% 100% / 0.4);
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+  .dark & .pr-intro { border-color: hsl(0 0% 100% / 0.12); }
+  .pr-intro p { margin: 0; font-size: 16px; line-height: 1.6; color: hsl(var(--foreground)); max-width: 46ch; }
+  .pr-intro figcaption { font-size: 13px; color: hsl(var(--muted-foreground)); margin-top: calc(6px * var(--space-scale, 1)); }
+  .pr-count { text-align: right; line-height: 1; }
+  .pr-count b { font-family: var(--font-heading); font-size: 48px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; display: block; color: hsl(var(--foreground)); }
+  .pr-count span { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--muted-foreground)); }
+  .pr-glint { right: -70px; top: -90px; width: 260px; height: 260px; border-radius: 999px;
+    background: radial-gradient(circle at 40% 40%, hsl(var(--primary) / 0.28), transparent 70%); }
+
+  /* ---------- product cards ---------- */
+  .pr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: calc(24px * var(--space-scale, 1));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .pr-item {
+    display: flex;
+    flex-direction: column;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: calc(var(--radius) + 6px);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .pr-item:hover { transform: translateY(-2px); box-shadow: 0 18px 38px -20px hsl(var(--primary) / 0.45); }
+  .pr-item > a { display: block; text-decoration: none; color: inherit; }
+  .pr-shot {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background:
+      radial-gradient(120% 110% at 15% 10%, hsl(var(--primary) / 0.18), transparent 60%),
+      hsl(var(--muted));
+  }
+  .pr-shot img, .pr-shot .ds-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pr-shot .ds-img { border: 0; border-radius: 0; }
+  .pr-shot-name {
+    position: absolute; inset: 0;
+    display: grid; place-items: center;
+    padding: calc(16px * var(--space-scale, 1));
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 20px; font-weight: 700; letter-spacing: -0.01em;
+    color: hsl(var(--primary-text));
+  }
+  .pr-pos {
+    position: static;
+    display: inline-block;
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    color: hsl(var(--muted-foreground));
+  }
+  .pr-body { padding: calc(16px * var(--space-scale, 1)); display: flex; flex-direction: column; gap: calc(8px * var(--space-scale, 1)); flex: 1; }
+  .pr-name { font-family: var(--font-heading); font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; margin: 0; }
+  .pr-blurb {
+    margin: 0; font-size: 14px; line-height: 1.55; color: hsl(var(--muted-foreground));
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .pr-foot { display: flex; align-items: center; gap: calc(8px * var(--space-scale, 1)); padding: 0 calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); }
+  .pr-price { font-family: var(--font-heading); font-size: 22px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .pr-open { margin-left: auto; }
+
+  /* editor's note strip */
+  .pr-note {
+    margin-top: calc(48px * var(--space-scale, 1));
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: calc(16px * var(--space-scale, 1));
+    align-items: center;
+    padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1));
+    border-radius: var(--radius);
+    background: hsl(var(--muted));
+    border: 1px solid hsl(var(--border));
+  }
+  .pr-note p { margin: 0; font-size: 14px; color: hsl(var(--muted-foreground)); }
+  .pr-note b { color: hsl(var(--foreground)); }
+
+  @media (max-width: 760px) {
+    .pr-intro, .pr-note { grid-template-columns: 1fr; }
+    .pr-count { text-align: left; }
+    .pr-head .ds-actions { width: 100%; }
+  }
+}

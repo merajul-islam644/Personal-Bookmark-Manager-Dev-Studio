@@ -1,0 +1,198 @@
+/* Ported by Studio from the agreed design .studio/designs/screens/home.html: its own CSS, as drawn, applied only inside
+   this screen. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-screen-home) {
+  /* Home / frosted glass family, main #21a8fd */
+  main[data-screen="home"] {
+    --space: var(--space-scale, 1);
+    min-height: 100vh;
+    background:
+      radial-gradient(120% 90% at 85% -10%, hsl(var(--accent) / 0.14), transparent 60%),
+      radial-gradient(100% 80% at 0% 0%, hsl(var(--primary) / 0.12), transparent 55%),
+      radial-gradient(90% 70% at 50% 110%, hsl(var(--primary) / 0.10), transparent 60%),
+      hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-sans);
+  }
+
+  .hm-hero {
+    position: relative;
+    padding-top: calc(48px * var(--space));
+    padding-bottom: calc(64px * var(--space));
+    overflow: clip;
+  }
+  .hm-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: calc(48px * var(--space));
+    align-items: center;
+  }
+  .hm-glass {
+    background: hsl(var(--card) / 0.66);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(0 0% 100% / 0.4);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: calc(24px * var(--space));
+  }
+  @supports not (backdrop-filter: blur(16px)) {
+    .hm-glass { background: hsl(var(--card)); }
+  }
+  .dark & .hm-glass { border-color: hsl(0 0% 100% / 0.14); }
+
+  .hm-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.6rem, 6.4vw, 4.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    margin: calc(14px * var(--space)) 0 0;
+    overflow-wrap: anywhere;
+  }
+  .hm-intro {
+    margin: calc(20px * var(--space)) 0 0;
+    max-width: 30em;
+    font-size: 18px;
+    line-height: 1.6;
+    color: hsl(var(--muted-foreground));
+    overflow-wrap: anywhere;
+  }
+  .hm-cta {
+    margin-top: calc(28px * var(--space));
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(16px * var(--space));
+  }
+  .hm-cta-note {
+    font-size: 14px;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* Visual: a framed shop window, frosted */
+  .hm-window {
+    position: relative;
+    padding: calc(12px * var(--space));
+  }
+  .hm-window-frame {
+    position: relative;
+    border-radius: calc(var(--radius) * 0.6);
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    background:
+      linear-gradient(160deg, hsl(var(--main-100)), hsl(var(--accent-100) / 0.9));
+    display: grid;
+  }
+  .dark & .hm-window-frame {
+    background: linear-gradient(160deg, hsl(var(--main-900)), hsl(var(--neutral-900)));
+  }
+  .hm-window-frame .ds-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    min-height: 0;
+  }
+  .hm-window-strip {
+    position: static;
+    display: flex;
+    align-items: center;
+    gap: calc(12px * var(--space));
+    margin-top: calc(12px * var(--space));
+    padding: calc(12px * var(--space)) calc(4px * var(--space));
+  }
+  .hm-strip-label {
+    font-size: 13px;
+    color: hsl(var(--muted-foreground));
+  }
+  .hm-strip-name {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .hm-strip-price {
+    margin-left: auto;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* Steps band */
+  .hm-band {
+    padding: calc(48px * var(--space)) 0 calc(56px * var(--space));
+  }
+  .hm-band .ds-page { padding-top: 0; padding-bottom: 0; }
+  .hm-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: calc(32px * var(--space));
+    margin-top: calc(24px * var(--space));
+    counter-reset: hmstep;
+  }
+  .hm-step {
+    border-top: 2px solid hsl(var(--primary));
+    padding-top: calc(16px * var(--space));
+    counter-increment: hmstep;
+  }
+  .hm-step::before {
+    content: "0" counter(hmstep);
+    display: block;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: hsl(var(--primary-text));
+    margin-bottom: calc(8px * var(--space));
+  }
+  .hm-step h3 { margin: 0; }
+  .hm-step p {
+    margin: calc(6px * var(--space)) 0 0;
+    color: hsl(var(--muted-foreground));
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* Closing panel */
+  .hm-close {
+    padding-bottom: calc(64px * var(--space));
+  }
+  .hm-close-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(24px * var(--space));
+  }
+  .hm-close-card h2 { margin: 0; max-width: 20em; }
+  .hm-close-card p {
+    margin: calc(8px * var(--space)) 0 0;
+    color: hsl(var(--muted-foreground));
+    max-width: 34em;
+  }
+  .hm-close-actions { margin-left: auto; }
+
+  /* Situations */
+  .hm-empty-wrap {
+    display: grid;
+    place-items: center;
+    min-height: 52vh;
+    padding-top: calc(48px * var(--space));
+    padding-bottom: calc(64px * var(--space));
+  }
+  .hm-empty-card {
+    width: min(100%, 460px);
+    text-align: center;
+    display: grid;
+    justify-items: center;
+    gap: calc(8px * var(--space));
+  }
+
+  @media (max-width: 900px) {
+    .hm-hero-grid { grid-template-columns: 1fr; gap: calc(32px * var(--space)); }
+    .hm-steps { grid-template-columns: 1fr; gap: calc(24px * var(--space)); }
+    .hm-close-actions { margin-left: 0; }
+    .hm-window-frame { aspect-ratio: 16 / 10; }
+  }
+}
