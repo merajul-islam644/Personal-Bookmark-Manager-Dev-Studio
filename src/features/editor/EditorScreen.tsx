@@ -1,36 +1,116 @@
-// Ported by Studio from the agreed design .studio/designs/screens/editor.html, at the start of a build.
-// Its markup, classes and CSS are the design's: wire real data, translation keys, routes and SDK
-// actions into it and change nothing visual. Studio writes it again only when the design is redrawn;
-// then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
+import { useState } from "react";
 import { HeaderPart } from "../../app/layout/HeaderPart";
+import { useT } from "../../lib/i18n/LocalizationProvider";
+import { formatPrice } from "../content/format";
 import "./EditorScreen.css";
 
-/** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
 export type EditorScreenSituation = "normal" | "empty" | "loading" | "error" | "not-allowed" | "done";
 
-export function EditorScreen({ situation = "normal", onNavigate }: { situation?: EditorScreenSituation; onNavigate?: (path: string) => void }) {
+export type EditorProduct = {
+  itemId: string;
+  name: string;
+  description: string;
+  price: number;
+  position?: number;
+  photo?: string;
+};
+
+export type EditorHomeText = { headline: string; intro: string; buttonLabel: string };
+
+export type EditorHandlers = {
+  onSaveHomeText: (text: EditorHomeText) => Promise<{ ok: boolean; message?: string }>;
+  onSeedProducts: () => Promise<void>;
+  onSeedHomeText: () => Promise<void>;
+  onInvite: (email: string, firstName: string, lastName: string) => Promise<{ ok: boolean; message?: string }>;
+  onSignOut: () => Promise<void>;
+  onRemoveProduct: (itemId: string, name: string) => Promise<void>;
+};
+
+export function EditorScreen({
+  situation = "normal",
+  products = [],
+  homeText,
+  currency,
+  handlers,
+  notice,
+  onNavigate
+}: {
+  situation?: EditorScreenSituation;
+  products?: EditorProduct[];
+  homeText?: EditorHomeText;
+  currency?: string;
+  handlers: EditorHandlers;
+  notice?: string;
+  onNavigate?: (path: string) => void;
+}) {
+  const { t } = useT();
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
     onNavigate(path);
   };
+  const [headline, setHeadline] = useState(homeText?.headline ?? "");
+  const [intro, setIntro] = useState(homeText?.intro ?? "");
+  const [buttonLabel, setButtonLabel] = useState(homeText?.buttonLabel ?? "");
+  const [savingText, setSavingText] = useState(false);
+  const [textError, setTextError] = useState<string | undefined>();
+  const [inviteEmail, setInviteEmail] = useState("");
+  const [inviteFirst, setInviteFirst] = useState("");
+  const [inviteLast, setInviteLast] = useState("");
+  const [inviteState, setInviteState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [inviteMessage, setInviteMessage] = useState<string | undefined>();
+
+  async function saveHomeText(event: React.FormEvent) {
+    event.preventDefault();
+    setTextError(undefined);
+    setSavingText(true);
+    const result = await handlers.onSaveHomeText({ headline, intro, buttonLabel });
+    setSavingText(false);
+    if (!result.ok) setTextError(result.message || t("homeText.saveFailed"));
+    else onNavigate?.("/editor");
+  }
+
+  async function sendInvite(event: React.FormEvent) {
+    event.preventDefault();
+    setInviteMessage(undefined);
+    if (!inviteEmail.trim()) {
+      setInviteState("error");
+      setInviteMessage(t("invite.emailRequired"));
+      return;
+    }
+    setInviteState("sending");
+    const result = await handlers.onInvite(inviteEmail.trim(), inviteFirst.trim(), inviteLast.trim());
+    if (result.ok) {
+      setInviteState("sent");
+      setInviteMessage(t("invite.sent"));
+      setInviteEmail("");
+      setInviteFirst("");
+      setInviteLast("");
+    } else {
+      setInviteState("error");
+      setInviteMessage(result.message || t("invite.failed"));
+    }
+  }
+
+  const showSeedProducts = products.length === 0;
+
   return (
     <div className="studio-screen-editor" style={{ display: "contents" }}>
       <main data-screen="editor" className="ed-wash">
         <div className="ed-shell">
-          <HeaderPart onNavigate={onNavigate} />
+          <HeaderPart variant="editor" onNavigate={onNavigate} />
           <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))", paddingBottom: "0" }}>
             {situation === "empty" ? (
               <section data-state="empty">
                 <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
                   <div className="ds-page-head">
                     <div>
-                      <h1 className="ds-h1">Your shop, kept current</h1>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>Products here show on the visitor pages straight away.</p>
+                      <h1 className="ds-h1">{t("editor.title")}</h1>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>{t("editor.subtitle")}</p>
                     </div>
                     <div className="ds-actions">
-                      <a href="/editor/products/<product>" className="ds-btn" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Add a product</a>
+                      <button className="ds-btn" onClick={() => void handlers.onSeedProducts()}>{t("editor.seedProductsButton")}</button>
                     </div>
                   </div>
                   <div className="ds-card ed-empty-body" style={{ marginTop: "calc(24px * var(--space-scale, 1))" }}>
@@ -40,9 +120,9 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                           <path d="M4 7h16v13H4zM4 7l2-3h12l2 3M9 11h6" />
                         </svg>
                       </div>
-                      <p className="ds-h3">No products yet.</p>
-                      <p className="ds-muted">Add your first product and it shows on the products page straight away.</p>
-                      <a href="/editor/products/<product>" className="ds-btn" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Add a product</a>
+                      <p className="ds-h3">{t("editor.emptyTitle")}</p>
+                      <p className="ds-muted">{t("editor.emptyText")}</p>
+                      <button className="ds-btn" onClick={() => void handlers.onSeedProducts()}>{t("editor.seedProductsButton")}</button>
                     </div>
                   </div>
                 </div>
@@ -53,23 +133,17 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                 <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
                   <div className="ds-page-head">
                     <div>
-                      <h1 className="ds-h1">Your shop, kept current</h1>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>Products here show on the visitor pages straight away.</p>
+                      <h1 className="ds-h1">{t("editor.title")}</h1>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>{t("editor.subtitle")}</p>
                     </div>
                   </div>
                   <div className="ds-card" style={{ padding: "calc(24px * var(--space-scale, 1))", marginTop: "calc(24px * var(--space-scale, 1))" }}>
-                    <p className="ds-h3">Loading your products</p>
-                    <p className="ds-muted" style={{ marginBottom: "calc(16px * var(--space-scale, 1))" }}>One moment while we fetch the shop.</p>
+                    <p className="ds-h3">{t("editor.loadingTitle")}</p>
+                    <p className="ds-muted" style={{ marginBottom: "calc(16px * var(--space-scale, 1))" }}>{t("editor.loadingText")}</p>
                     <div className="ds-stack">
-                      <div className="ds-progress">
-                        <span style={{ width: "70%" }} />
-                      </div>
-                      <div className="ds-progress">
-                        <span style={{ width: "45%" }} />
-                      </div>
-                      <div className="ds-progress">
-                        <span style={{ width: "60%" }} />
-                      </div>
+                      <div className="ds-progress"><span style={{ width: "70%" }} /></div>
+                      <div className="ds-progress"><span style={{ width: "45%" }} /></div>
+                      <div className="ds-progress"><span style={{ width: "60%" }} /></div>
                     </div>
                   </div>
                 </div>
@@ -80,13 +154,13 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                 <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
                   <div className="ds-page-head">
                     <div>
-                      <h1 className="ds-h1">Your shop, kept current</h1>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>Products here show on the visitor pages straight away.</p>
+                      <h1 className="ds-h1">{t("editor.title")}</h1>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>{t("editor.subtitle")}</p>
                     </div>
                   </div>
                   <div className="ds-card" style={{ padding: "calc(24px * var(--space-scale, 1))", marginTop: "calc(24px * var(--space-scale, 1))" }}>
-                    <div className="ds-notice ds-notice-danger" style={{ marginBottom: "calc(16px * var(--space-scale, 1))" }}>We could not load your products. Check your connection and try again.</div>
-                    <a href="/editor" className="ds-btn" data-goto="editor" onClick={goTo("/editor")}>Try again</a>
+                    <div className="ds-notice ds-notice-danger" style={{ marginBottom: "calc(16px * var(--space-scale, 1))" }}>{t("editor.loadError")}</div>
+                    <a href="/editor" className="ds-btn" data-goto="editor" onClick={goTo("/editor")}>{t("editor.tryAgain")}</a>
                   </div>
                 </div>
               </section>
@@ -96,7 +170,7 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                 <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
                   <div className="ds-page-head">
                     <div>
-                      <h1 className="ds-h1">Your shop, kept current</h1>
+                      <h1 className="ds-h1">{t("editor.title")}</h1>
                     </div>
                   </div>
                   <div className="ds-card ed-empty-body" style={{ marginTop: "calc(24px * var(--space-scale, 1))" }}>
@@ -107,9 +181,9 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                           <path d="M8 11V8a4 4 0 0 1 8 0v3" />
                         </svg>
                       </div>
-                      <p className="ds-h3">This area is for the shop team.</p>
-                      <p className="ds-muted">Only people invited as editors can open the editors' area.</p>
-                      <a href="/editor/sign-in" className="ds-btn ds-btn-secondary" data-goto="sign-in" onClick={goTo("/editor/sign-in")}>Go to sign in</a>
+                      <p className="ds-h3">{t("editor.notAllowedTitle")}</p>
+                      <p className="ds-muted">{t("editor.notAllowedText")}</p>
+                      <button className="ds-btn ds-btn-secondary" onClick={() => void handlers.onSignOut()}>{t("editor.signOut")}</button>
                     </div>
                   </div>
                 </div>
@@ -120,487 +194,215 @@ export function EditorScreen({ situation = "normal", onNavigate }: { situation?:
                 <div className="ds-page" style={{ paddingTop: "calc(24px * var(--space-scale, 1))" }}>
                   <div className="ds-page-head">
                     <div>
-                      <h1 className="ds-h1">Your shop, kept current</h1>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>Products here show on the visitor pages straight away.</p>
+                      <h1 className="ds-h1">{t("editor.title")}</h1>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>{t("editor.subtitle")}</p>
                     </div>
                     <div className="ds-actions">
-                      <a href="/products" className="ds-btn ds-btn-secondary" data-goto="products" onClick={goTo("/products")}>Products</a>
+                      <a href="/products" className="ds-btn ds-btn-secondary" data-goto="products" onClick={goTo("/products")}>{t("editor.products")}</a>
                       {" "}
-                      <a href="/editor/products/<product>" className="ds-btn" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Add a product</a>
+                      <button className="ds-btn" onClick={() => onNavigate?.("/editor/products/new")}>{t("editor.addProduct")}</button>
                     </div>
                   </div>
-                  <div className="ds-notice ds-notice-success" style={{ marginTop: "calc(24px * var(--space-scale, 1))", marginBottom: "calc(24px * var(--space-scale, 1))" }}>Saved.</div>
-                  <h2 className="ds-h2">Products</h2>
+                  <div className="ds-notice ds-notice-success" style={{ marginTop: "calc(24px * var(--space-scale, 1))", marginBottom: "calc(24px * var(--space-scale, 1))" }}>{notice || t("editor.saved")}</div>
+                  <h2 className="ds-h2">{t("editor.products")}</h2>
                   <div className="ds-table-card" style={{ marginTop: "calc(16px * var(--space-scale, 1))" }}>
                     <div className="ds-table-wrap">
                       <table className="ds-table">
                         <thead>
                           <tr>
-                            <th style={{ whiteSpace: "nowrap" }}>Position</th>
-                            <th>Product</th>
-                            <th style={{ textAlign: "right", whiteSpace: "nowrap" }}>Price</th>
-                            <th aria-label="Actions" />
+                            <th style={{ whiteSpace: "nowrap" }}>{t("editor.position")}</th>
+                            <th>{t("editor.product")}</th>
+                            <th style={{ textAlign: "right", whiteSpace: "nowrap" }}>{t("editor.price")}</th>
+                            <th aria-label={t("editor.actions")} />
                           </tr>
                         </thead>
                         <tbody>
-                          <tr>
-                            <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#1.position">1</td>
-                            <td>
-                              <span className="ed-prod-name" data-sample="Product#1.name">Yellow desk lamp</span>
-                            </td>
-                            <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#1.price">£42.00</td>
-                            <td>
-                              <div className="ds-row-actions">
-                                <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                <details className="ds-menu">
-                                  <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Yellow desk lamp">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                      <circle cx="12" cy="5" r="1.4" />
-                                      <circle cx="12" cy="12" r="1.4" />
-                                      <circle cx="12" cy="19" r="1.4" />
-                                    </svg>
-                                  </summary>
-                                  <div className="ds-menu-list">
-                                    <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                    <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                    <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                  </div>
-                                </details>
-                              </div>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#2.position">2</td>
-                            <td>
-                              <span className="ed-prod-name" data-sample="Product#2.name">Pikachu enamel pin</span>
-                            </td>
-                            <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#2.price">£6.50</td>
-                            <td>
-                              <div className="ds-row-actions">
-                                <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                <details className="ds-menu">
-                                  <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Pikachu enamel pin">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                      <circle cx="12" cy="5" r="1.4" />
-                                      <circle cx="12" cy="12" r="1.4" />
-                                      <circle cx="12" cy="19" r="1.4" />
-                                    </svg>
-                                  </summary>
-                                  <div className="ds-menu-list">
-                                    <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                    <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                    <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                  </div>
-                                </details>
-                              </div>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#3.position">3</td>
-                            <td>
-                              <span className="ed-prod-name" data-sample="Product#3.name">Clay planter, hand thrown</span>
-                            </td>
-                            <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#3.price">£18.00</td>
-                            <td>
-                              <div className="ds-row-actions">
-                                <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                <details className="ds-menu">
-                                  <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Clay planter, hand thrown">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                      <circle cx="12" cy="5" r="1.4" />
-                                      <circle cx="12" cy="12" r="1.4" />
-                                      <circle cx="12" cy="19" r="1.4" />
-                                    </svg>
-                                  </summary>
-                                  <div className="ds-menu-list">
-                                    <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                    <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                    <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                  </div>
-                                </details>
-                              </div>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#4.position">4</td>
-                            <td>
-                              <span className="ed-prod-name" data-sample="Product#4.name">Linen tea towel, wide stripe</span>
-                            </td>
-                            <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#4.price">£14.00</td>
-                            <td>
-                              <div className="ds-row-actions">
-                                <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                <details className="ds-menu">
-                                  <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Linen tea towel, wide stripe">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                      <circle cx="12" cy="5" r="1.4" />
-                                      <circle cx="12" cy="12" r="1.4" />
-                                      <circle cx="12" cy="19" r="1.4" />
-                                    </svg>
-                                  </summary>
-                                  <div className="ds-menu-list">
-                                    <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                    <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                    <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                  </div>
-                                </details>
-                              </div>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#5.position">5</td>
-                            <td>
-                              <span className="ed-prod-name" data-sample="Product#5.name">Wildflower honey, 340g</span>
-                            </td>
-                            <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#5.price">£9.00</td>
-                            <td>
-                              <div className="ds-row-actions">
-                                <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                <details className="ds-menu">
-                                  <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Wildflower honey, 340g">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                      <circle cx="12" cy="5" r="1.4" />
-                                      <circle cx="12" cy="12" r="1.4" />
-                                      <circle cx="12" cy="19" r="1.4" />
-                                    </svg>
-                                  </summary>
-                                  <div className="ds-menu-list">
-                                    <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                    <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                    <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                  </div>
-                                </details>
-                              </div>
-                            </td>
-                          </tr>
+                          {products.map((product) => (
+                            <tr key={product.itemId}>
+                              <td className="ds-num" style={{ whiteSpace: "nowrap" }}>{product.position ?? ""}</td>
+                              <td><span className="ed-prod-name">{product.name}</span></td>
+                              <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }}>{formatPrice(product.price, currency)}</td>
+                              <td>
+                                <div className="ds-row-actions">
+                                  <button className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" onClick={() => onNavigate?.(`/editor/products/${product.itemId}`)}>{t("editor.change")}</button>
+                                </div>
+                              </td>
+                            </tr>
+                          ))}
                         </tbody>
                       </table>
                     </div>
                   </div>
                   <div className="ed-foot">
-                    <span>Product saved.</span>
+                    <span>{t("editor.savedProduct")}</span>
                     {" "}
-                    <a href="/products" className="ds-btn ds-btn-secondary ds-btn-sm" data-goto="products" onClick={goTo("/products")}>See the products page</a>
+                    <a href="/products" className="ds-btn ds-btn-secondary ds-btn-sm" data-goto="products" onClick={goTo("/products")}>{t("editor.seeProductsPage")}</a>
                   </div>
                 </div>
               </section>
             ) : null}
-            {situation !== "empty" && situation !== "loading" && situation !== "error" && situation !== "not-allowed" && situation !== "done" ? (
+            {situation === "normal" ? (
               <div>
                 <div className="ds-page-head">
                   <div>
-                    <h1 className="ds-h1">Your shop, kept current</h1>
-                    <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>Products here show on the visitor pages straight away.</p>
+                    <h1 className="ds-h1">{t("editor.title")}</h1>
+                    <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))" }}>{t("editor.subtitle")}</p>
                   </div>
                   <div className="ds-actions">
-                    <a href="/products" className="ds-btn ds-btn-secondary" data-goto="products" onClick={goTo("/products")}>Products</a>
+                    <a href="/products" className="ds-btn ds-btn-secondary" data-goto="products" onClick={goTo("/products")}>{t("editor.products")}</a>
                     {" "}
-                    <a href="/editor/products/<product>" className="ds-btn" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Add a product</a>
+                    <button className="ds-btn" onClick={() => onNavigate?.("/editor/products/new")}>{t("editor.addProduct")}</button>
                   </div>
                 </div>
                 <div className="ed-stats">
                   <a href="/products" className="ds-card ed-stat" data-goto="products" onClick={goTo("/products")}>
                     {" "}
-                    <span className="ds-stat-label">Products in the shop</span>
+                    <span className="ds-stat-label">{t("editor.productsInShop")}</span>
                     {" "}
-                    <span className="ds-stat-value" data-sample="">5</span>
+                    <span className="ds-stat-value">{products.length}</span>
                     {" "}
-                    <span className="ds-muted" style={{ fontSize: "13px" }}>In the order you set</span>
-                    {" "}
-                  </a>
-                  {" "}
-                  <a href="/editor/requests" className="ds-card ed-stat" data-goto="requests" onClick={goTo("/editor/requests")}>
-                    {" "}
-                    <span className="ds-stat-label">Order requests</span>
-                    {" "}
-                    <span className="ds-stat-value" data-sample="">7</span>
-                    {" "}
-                    <span className="ds-muted" style={{ fontSize: "13px" }}>Open the Request list</span>
-                    {" "}
-                  </a>
-                  {" "}
-                  <a href="/editor/requests" className="ds-card ed-stat" data-goto="requests" onClick={goTo("/editor/requests")}>
-                    {" "}
-                    <span className="ds-stat-label">Waiting for a reply</span>
-                    {" "}
-                    <span className="ds-stat-value" data-sample="">3</span>
-                    {" "}
-                    <span className="ds-muted" style={{ fontSize: "13px" }}>Shoppers still waiting</span>
+                    <span className="ds-muted" style={{ fontSize: "13px" }}>{t("editor.inTheOrder")}</span>
                     {" "}
                   </a>
                 </div>
                 <div className="ed-prod-head">
                   <div>
-                    <h2 className="ds-h2">Products</h2>
-                    <p className="ds-muted" style={{ marginTop: "calc(4px * var(--space-scale, 1))", fontSize: "14px" }}>Lower numbers show first on the products page.</p>
+                    <h2 className="ds-h2">{t("editor.products")}</h2>
+                    <p className="ds-muted" style={{ marginTop: "calc(4px * var(--space-scale, 1))", fontSize: "14px" }}>{t("editor.positionHint")}</p>
                   </div>
-                  <a href="/products" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="products" onClick={goTo("/products")}>See the products page</a>
+                  <a href="/products" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="products" onClick={goTo("/products")}>{t("editor.seeProductsPage")}</a>
                 </div>
                 <div className="ds-table-card" style={{ marginTop: "calc(16px * var(--space-scale, 1))" }}>
-                  <div className="ds-table-wrap">
-                    <table className="ds-table">
-                      <thead>
-                        <tr>
-                          <th style={{ whiteSpace: "nowrap" }}>Position</th>
-                          <th>Product</th>
-                          <th className="ds-only-wide">Description</th>
-                          <th style={{ textAlign: "right", whiteSpace: "nowrap" }}>Price</th>
-                          <th aria-label="Actions" />
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#1.position">1</td>
-                          <td>
-                            <div className="ed-prod-cell">
-                              <span className="ed-img-thumb" data-sample="">
-                                <img src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png" alt="" data-sample="" />
-                              </span>
-                              {" "}
-                              <span className="ed-prod-name" data-sample="Product#1.name">Yellow desk lamp</span>
-                            </div>
-                          </td>
-                          <td className="ds-only-wide" data-sample="Product#1.description">
-                            <div className="ed-prod-desc">A small brass lamp with a warm bulb, easy on a bedside table or a reading chair.</div>
-                          </td>
-                          <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#1.price">£42.00</td>
-                          <td>
-                            <div className="ds-row-actions">
-                              <a href="/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                              {" "}
-                              <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                              <details className="ds-menu">
-                                <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Yellow desk lamp">
-                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                    <circle cx="12" cy="5" r="1.4" />
-                                    <circle cx="12" cy="12" r="1.4" />
-                                    <circle cx="12" cy="19" r="1.4" />
-                                  </svg>
-                                </summary>
-                                <div className="ds-menu-list">
-                                  <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
+                  {showSeedProducts ? (
+                    <div className="ds-empty" style={{ padding: "calc(24px * var(--space-scale, 1))" }}>
+                      <p className="ds-h3">{t("editor.seedTitle")}</p>
+                      <p className="ds-muted">{t("editor.seedProductsText")}</p>
+                      <button className="ds-btn" onClick={() => void handlers.onSeedProducts()}>{t("editor.seedProductsButton")}</button>
+                    </div>
+                  ) : (
+                    <div className="ds-table-wrap">
+                      <table className="ds-table">
+                        <thead>
+                          <tr>
+                            <th style={{ whiteSpace: "nowrap" }}>{t("editor.position")}</th>
+                            <th>{t("editor.product")}</th>
+                            <th className="ds-only-wide">{t("editor.description")}</th>
+                            <th style={{ textAlign: "right", whiteSpace: "nowrap" }}>{t("editor.price")}</th>
+                            <th aria-label={t("editor.actions")} />
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {products.map((product) => (
+                            <tr key={product.itemId}>
+                              <td className="ds-num" style={{ whiteSpace: "nowrap" }}>{product.position ?? ""}</td>
+                              <td>
+                                <div className="ed-prod-cell">
+                                  {product.photo ? (
+                                    <span className="ed-img-thumb"><img src={product.photo} alt="" /></span>
+                                  ) : null}
                                   {" "}
-                                  <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                  {" "}
-                                  <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
+                                  <span className="ed-prod-name">{product.name}</span>
                                 </div>
-                              </details>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#2.position">2</td>
-                          <td>
-                            <div className="ed-prod-cell">
-                              <span className="ed-img-thumb" data-sample="">
-                                <img src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/3c0202fb-16b0-44a7-b400-d3cfc811f61b/78201135-ff22-4b3a-81b0-50c6fe16fc43/pikachu.png" alt="" data-sample="" />
-                              </span>
-                              {" "}
-                              <span className="ed-prod-name" data-sample="Product#2.name">Pikachu enamel pin</span>
-                            </div>
-                          </td>
-                          <td className="ds-only-wide" data-sample="Product#2.description">
-                            <div className="ed-prod-desc">A bright yellow pin, about the size of a thumbnail, with a clasp on the back.</div>
-                          </td>
-                          <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#2.price">£6.50</td>
-                          <td>
-                            <div className="ds-row-actions">
-                              <a href="/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                              {" "}
-                              <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                              <details className="ds-menu">
-                                <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Pikachu enamel pin">
-                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                    <circle cx="12" cy="5" r="1.4" />
-                                    <circle cx="12" cy="12" r="1.4" />
-                                    <circle cx="12" cy="19" r="1.4" />
-                                  </svg>
-                                </summary>
-                                <div className="ds-menu-list">
-                                  <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
+                              </td>
+                              <td className="ds-only-wide">
+                                <div className="ed-prod-desc">{product.description}</div>
+                              </td>
+                              <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }}>{formatPrice(product.price, currency)}</td>
+                              <td>
+                                <div className="ds-row-actions">
+                                  <a href={`/editor/products/${product.itemId}`} className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo(`/editor/products/${product.itemId}`)}>{t("editor.change")}</a>
                                   {" "}
-                                  <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                  {" "}
-                                  <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
+                                  <button className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" onClick={() => void handlers.onRemoveProduct(product.itemId, product.name)}>{t("editor.remove")}</button>
                                 </div>
-                              </details>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#3.position">3</td>
-                          <td>
-                            <div className="ed-prod-cell">
-                              <span className="ed-img-thumb" data-sample="">Clay<br />planter</span>
-                              {" "}
-                              <span className="ed-prod-name" data-sample="Product#3.name">Clay planter, hand thrown</span>
-                            </div>
-                          </td>
-                          <td className="ds-only-wide" data-sample="Product#3.description">
-                            <div className="ed-prod-desc">One of a kind, glazed in soft grey, with a small dish under it. Fits a 12cm pot.</div>
-                          </td>
-                          <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#3.price">£18.00</td>
-                          <td>
-                            <div className="ds-row-actions">
-                              <a href="/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                              {" "}
-                              <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                              <details className="ds-menu">
-                                <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Clay planter, hand thrown">
-                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                    <circle cx="12" cy="5" r="1.4" />
-                                    <circle cx="12" cy="12" r="1.4" />
-                                    <circle cx="12" cy="19" r="1.4" />
-                                  </svg>
-                                </summary>
-                                <div className="ds-menu-list">
-                                  <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                  {" "}
-                                  <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                  {" "}
-                                  <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                </div>
-                              </details>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#4.position">4</td>
-                          <td>
-                            <div className="ed-prod-cell">
-                              <span className="ed-img-thumb" data-sample="">
-                                <img src="https://blocksdev.blob.core.windows.net/db99ed30d33e04cddb6ee0e15e5b31873/Public/90d6cca1-622e-4046-85bd-bf6be5cbf4a1/66cbb496-9570-4a2e-a776-15038b67fb7a/pikachu.png" alt="" data-sample="" />
-                              </span>
-                              {" "}
-                              <span className="ed-prod-name" data-sample="Product#4.name">Linen tea towel, wide stripe</span>
-                            </div>
-                          </td>
-                          <td className="ds-only-wide" data-sample="Product#4.description">
-                            <div className="ed-prod-desc">Washed linen that gets softer every wash. Made in a small workshop, sold as one.</div>
-                          </td>
-                          <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#4.price">£14.00</td>
-                          <td>
-                            <div className="ds-row-actions">
-                              <a href="/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                              {" "}
-                              <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                              <details className="ds-menu">
-                                <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Linen tea towel, wide stripe">
-                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                    <circle cx="12" cy="5" r="1.4" />
-                                    <circle cx="12" cy="12" r="1.4" />
-                                    <circle cx="12" cy="19" r="1.4" />
-                                  </svg>
-                                </summary>
-                                <div className="ds-menu-list">
-                                  <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                  {" "}
-                                  <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                  {" "}
-                                  <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                </div>
-                              </details>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td className="ds-num" style={{ whiteSpace: "nowrap" }} data-sample="Product#5.position">5</td>
-                          <td>
-                            <div className="ed-prod-cell">
-                              <span className="ed-img-thumb" data-sample="">Honey<br />jar</span>
-                              {" "}
-                              <span className="ed-prod-name" data-sample="Product#5.name">Wildflower honey, 340g</span>
-                            </div>
-                          </td>
-                          <td className="ds-only-wide" data-sample="Product#5.description">
-                            <div className="ed-prod-desc">From hives a few miles out of town, with a soft, grassy taste. One jar per request.</div>
-                          </td>
-                          <td className="ds-num" style={{ textAlign: "right", whiteSpace: "nowrap" }} data-sample="Product#5.price">£9.00</td>
-                          <td>
-                            <div className="ds-row-actions">
-                              <a href="/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                              {" "}
-                              <a href="/editor/products/<product>" className="ds-btn ds-btn-ghost ds-btn-sm ds-only-wide" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                              <details className="ds-menu">
-                                <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="More actions for Wildflower honey, 340g">
-                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                                    <circle cx="12" cy="5" r="1.4" />
-                                    <circle cx="12" cy="12" r="1.4" />
-                                    <circle cx="12" cy="19" r="1.4" />
-                                  </svg>
-                                </summary>
-                                <div className="ds-menu-list">
-                                  <a href="/products/<product>" data-goto="product" onClick={goTo("/products/<product>")}>View</a>
-                                  {" "}
-                                  <a href="/editor/products/<product>" data-goto="product-form" onClick={goTo("/editor/products/<product>")}>Change</a>
-                                  {" "}
-                                  <a href="/products" data-goto="products" onClick={goTo("/products")}>Remove</a>
-                                </div>
-                              </details>
-                            </div>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                   <div className="ds-table-card-foot">
-                    <span className="ds-muted" style={{ fontSize: "13px" }}><span data-sample="">5</span> products</span>
+                    <span className="ds-muted" style={{ fontSize: "13px" }}>{products.length} {t("editor.products")}</span>
                   </div>
                 </div>
                 <div className="ed-text-grid">
                   <section className="ds-card" style={{ padding: "calc(24px * var(--space-scale, 1))" }}>
-                    <form className="ds-form">
+                    <form className="ds-form" onSubmit={saveHomeText}>
                       <div className="ds-row" style={{ justifyContent: "space-between", alignItems: "center" }}>
-                        <h2 className="ds-h3">Home page text</h2>
-                        <a href="/editor/home" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="home-text" onClick={goTo("/editor/home")}>Open full editor</a>
+                        <h2 className="ds-h3">{t("editor.homeTextSection")}</h2>
+                        <a href="/editor/home" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="home-text" onClick={goTo("/editor/home")}>{t("editor.openFullEditor")}</a>
+                      </div>
+                      {textError ? (
+                        <div className="ds-notice ds-notice-danger" role="alert">{textError}</div>
+                      ) : null}
+                      <div className="ds-field">
+                        <label className="ds-label" htmlFor="ht-headline">{t("editor.headlineLabel")}</label>
+                        {" "}
+                        <input className="ds-input" id="ht-headline" type="text" maxLength={80} value={headline} onChange={(e) => setHeadline(e.target.value)} />
+                        {" "}
+                        <span className="ds-hint">{t("editor.headlineHint")}</span>
                       </div>
                       <div className="ds-field">
-                        <label className="ds-label" htmlFor="ht-headline">Headline</label>
+                        <label className="ds-label" htmlFor="ht-intro">{t("editor.introLabel")}</label>
                         {" "}
-                        <input className="ds-input" id="ht-headline" type="text" maxLength={80} defaultValue="Ecommerce App" data-sample="Home page text.headline" />
+                        <textarea className="ds-textarea" id="ht-intro" rows={3} maxLength={600} value={intro} onChange={(e) => setIntro(e.target.value)} />
                         {" "}
-                        <span className="ds-hint">Up to 80 characters. Shows at the top of the home page.</span>
+                        <span className="ds-hint">{t("editor.introHint")}</span>
                       </div>
                       <div className="ds-field">
-                        <label className="ds-label" htmlFor="ht-intro">Intro text</label>
+                        <label className="ds-label" htmlFor="ht-button">{t("editor.buttonLabel")}</label>
                         {" "}
-                        <textarea className="ds-textarea" id="ht-intro" rows={3} maxLength={600} data-sample="Home page text.intro" defaultValue="Single items, sent as order requests." />
+                        <input className="ds-input" id="ht-button" type="text" maxLength={40} value={buttonLabel} onChange={(e) => setButtonLabel(e.target.value)} />
                         {" "}
-                        <span className="ds-hint">Up to 600 characters. Say what you sell and who it is for.</span>
-                      </div>
-                      <div className="ds-field">
-                        <label className="ds-label" htmlFor="ht-button">Button label</label>
-                        {" "}
-                        <input className="ds-input" id="ht-button" type="text" maxLength={40} defaultValue="See the products" data-sample="Home page text.buttonLabel" />
-                        {" "}
-                        <span className="ds-hint">Up to 40 characters.</span>
+                        <span className="ds-hint">{t("editor.buttonHint")}</span>
                       </div>
                       <div className="ds-form-actions">
-                        <a href="/" className="ds-btn ds-btn-secondary" data-goto="home" onClick={goTo("/")}>See it on the home page</a>
+                        <a href="/" className="ds-btn ds-btn-secondary" data-goto="home" onClick={goTo("/")}>{t("editor.seeHomePage")}</a>
                         {" "}
-                        <button className="ds-btn" type="submit" data-situation="done">Save</button>
+                        <button className="ds-btn" type="submit" disabled={savingText}>{savingText ? t("homeText.saving") : t("editor.save")}</button>
                       </div>
                     </form>
                   </section>
                   <aside className="ds-stack">
                     <div className="ds-card">
-                      <span className="ds-label-caps">Requests</span>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))", fontSize: "14px" }}><span data-sample="">3</span> shoppers are waiting for a reply. Answer them from the Request list.</p>
-                      <a href="/editor/requests" className="ds-btn ds-btn-secondary ds-btn-sm" style={{ marginTop: "calc(12px * var(--space-scale, 1))" }} data-goto="requests" onClick={goTo("/editor/requests")}>Open the Request list</a>
-                    </div>
-                    <div className="ds-card">
-                      <span className="ds-label-caps">Team</span>
-                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))", fontSize: "14px" }}>Invite a team member by email. They set their own password from the link.</p>
-                      <a href="/editor/sign-in" className="ds-btn ds-btn-ghost ds-btn-sm" style={{ marginTop: "calc(12px * var(--space-scale, 1))" }} data-goto="sign-in" onClick={goTo("/editor/sign-in")}>How signing in works</a>
+                      <span className="ds-label-caps">{t("editor.teamCard")}</span>
+                      <p className="ds-muted" style={{ marginTop: "calc(8px * var(--space-scale, 1))", fontSize: "14px" }}>{t("editor.teamCardText")}</p>
+                      <form className="ds-form" onSubmit={sendInvite} style={{ marginTop: "calc(12px * var(--space-scale, 1))" }}>
+                        <div className="ds-field">
+                          <label className="ds-label" htmlFor="inv-email">{t("invite.email")}</label>
+                          {" "}
+                          <input className="ds-input" id="inv-email" type="email" value={inviteEmail} onChange={(e) => setInviteEmail(e.target.value)} />
+                        </div>
+                        <div className="ds-form-row">
+                          <div className="ds-field">
+                            <label className="ds-label" htmlFor="inv-first">{t("invite.firstName")}</label>
+                            {" "}
+                            <input className="ds-input" id="inv-first" type="text" value={inviteFirst} onChange={(e) => setInviteFirst(e.target.value)} />
+                          </div>
+                          <div className="ds-field">
+                            <label className="ds-label" htmlFor="inv-last">{t("invite.lastName")}</label>
+                            {" "}
+                            <input className="ds-input" id="inv-last" type="text" value={inviteLast} onChange={(e) => setInviteLast(e.target.value)} />
+                          </div>
+                        </div>
+                        {inviteMessage ? (
+                          <div className={inviteState === "error" ? "ds-notice ds-notice-danger" : "ds-notice ds-notice-success"} role="status">{inviteMessage}</div>
+                        ) : null}
+                        <div className="ds-form-actions">
+                          <button className="ds-btn ds-btn-secondary ds-btn-sm" type="submit" disabled={inviteState === "sending"}>{inviteState === "sending" ? t("invite.sending") : t("editor.invitePeople")}</button>
+                        </div>
+                      </form>
                     </div>
                   </aside>
                 </div>
                 <div className="ed-foot">
-                  <span>The visitor pages update the moment you save.</span>
+                  <span>{t("editor.footLine")}</span>
                   <div className="ds-row">
-                    <a href="/" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="home" onClick={goTo("/")}>Home</a>
+                    <a href="/" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="home" onClick={goTo("/")}>{t("footer.home")}</a>
                     {" "}
-                    <a href="/products" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="products" onClick={goTo("/products")}>Products</a>
+                    <a href="/products" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="products" onClick={goTo("/products")}>{t("editor.products")}</a>
+                    {" "}
+                    <button className="ds-btn ds-btn-ghost ds-btn-sm" onClick={() => void handlers.onSignOut()}>{t("editor.signOut")}</button>
                   </div>
                 </div>
               </div>

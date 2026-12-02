@@ -1,4 +1,6 @@
+import { useQueries } from "@tanstack/react-query";
 import { useHomeText, useProducts, useCurrency } from "./data";
+import { photoUrl } from "./upload";
 import { homeTextStartingContent } from "../../content/homeText";
 import { productStartingContent, startingCurrency } from "../../content/products";
 import { useT } from "../../lib/i18n/LocalizationProvider";
@@ -18,6 +20,23 @@ export function useResolvedHomeText(): ResolvedHomeText {
   };
 }
 
+// Resolve stored photo file ids to displayable download addresses.
+function usePhotoUrls(fileIds: string[]): Record<string, string | undefined> {
+  const queries = useQueries({
+    queries: fileIds.map((fileId) => ({
+      enabled: Boolean(fileId),
+      queryFn: () => photoUrl(fileId),
+      queryKey: ["content", "photo", fileId],
+      staleTime: 5 * 60_000
+    }))
+  });
+  const urls: Record<string, string | undefined> = {};
+  fileIds.forEach((fileId, index) => {
+    urls[fileId] = queries[index]?.data ?? undefined;
+  });
+  return urls;
+}
+
 export type ResolvedProducts = {
   items: ProductListItem[];
   currency: string;
@@ -34,6 +53,9 @@ export function useResolvedProducts(): ResolvedProducts {
   const currency = currencyQuery.data || startingCurrency;
 
   const records = productsQuery.data ?? [];
+  const photoIds = records.map((record) => record.photo ?? "").filter(Boolean);
+  const urls = usePhotoUrls(photoIds);
+
   if (records.length > 0) {
     return {
       items: records.map((record) => ({
@@ -41,7 +63,7 @@ export function useResolvedProducts(): ResolvedProducts {
         name: record.name ?? "",
         description: record.description ?? "",
         price: typeof record.price === "number" ? record.price : 0,
-        photo: record.photo,
+        photo: record.photo ? urls[record.photo] : undefined,
         position: record.position
       })),
       currency,
@@ -71,5 +93,41 @@ export function useResolvedProducts(): ResolvedProducts {
       void productsQuery.refetch();
     },
     usingStarting: productsQuery.isSuccess
+  };
+}
+
+export type EditorProductRecord = {
+  itemId: string;
+  name: string;
+  description: string;
+  price: number;
+  position?: number;
+  photo?: string;
+};
+
+// The records themselves (not the starting words) plus resolved photo URLs,
+// for the editors' area.
+export function useEditorProducts(): { items: EditorProductRecord[]; loading: boolean; error: boolean; refetch: () => void; currency: string } {
+  const productsQuery = useProducts();
+  const currencyQuery = useCurrency();
+  const records = productsQuery.data ?? [];
+  const photoIds = records.map((record) => record.photo ?? "").filter(Boolean);
+  const urls = usePhotoUrls(photoIds);
+  const items = records.map((record) => ({
+    itemId: record.itemId,
+    name: record.name ?? "",
+    description: record.description ?? "",
+    price: typeof record.price === "number" ? record.price : 0,
+    position: record.position,
+    photo: record.photo ? urls[record.photo] : undefined
+  }));
+  return {
+    items,
+    loading: productsQuery.isLoading,
+    error: productsQuery.isError,
+    refetch: () => {
+      void productsQuery.refetch();
+    },
+    currency: currencyQuery.data || startingCurrency
   };
 }

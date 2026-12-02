@@ -17,13 +17,13 @@ Order: branding & shell, data, then screens in the order users meet them.
 
 ## T02 Editors sign in at /editor (ED-01)
 
-- [ ] Guard /editor and children with hosted sign-in and Editor role (blocks-iam-access-control)
-- [ ] Editor list pages read content records (blocks-data-gateway-crud)
-- [ ] Product form adds, changes, removes products with photo upload (blocks-data-storage)
-- [ ] Home page text form saves headline, intro, button label (blocks-data-gateway-crud)
-- [ ] Seed starting content into empty kinds with one button (blocks-data-gateway-crud)
-- [ ] Invite people screen creates editor accounts (blocks-iam-users)
-- [ ] Check and build app (no skill)
+- [x] Guard /editor and children with hosted sign-in and Editor role (blocks-iam-access-control)
+- [x] Editor list pages read content records (blocks-data-gateway-crud)
+- [x] Product form adds, changes, removes products with photo upload (blocks-data-storage)
+- [x] Home page text form saves headline, intro, button label (blocks-data-gateway-crud)
+- [x] Seed starting content into empty kinds with one button (blocks-data-gateway-crud)
+- [x] Invite people screen creates editor accounts (blocks-iam-users)
+- [x] Check and build app (no skill)
 
 ## T03 Shoppers send an order request (OR-01)
 

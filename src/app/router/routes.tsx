@@ -1,12 +1,15 @@
 import { useEffect, useState } from "react";
-import { RedirectIfAuthenticated } from "./guards";
+import { RedirectIfAuthenticated, RequireAuth } from "./guards";
 import { CallbackPage } from "../../features/auth/CallbackPage";
 import { ErrorPage } from "../../features/auth/ErrorPage";
-import { LoginPage } from "../../features/auth/LoginPage";
 import { NotFoundPage } from "../../features/auth/NotFoundPage";
+import { SignInScreen } from "../../features/sign-in/SignInScreen";
 import { HomePage } from "../../features/site/HomePage";
 import { ProductsPage } from "../../features/site/ProductsPage";
 import { ProductPage } from "../../features/site/ProductPage";
+import { EditorPage } from "../../features/editor/EditorPage";
+import { ProductFormPage } from "../../features/editor/ProductFormPage";
+import { HomeTextPage } from "../../features/editor/HomeTextPage";
 
 export function AppRouter() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -34,10 +37,9 @@ export function AppRouter() {
   }
 
   if (path === "/login" || path === "/editor/sign-in") {
-    const returnTo = new URLSearchParams(search).get("returnTo") || "/editor";
     return (
       <RedirectIfAuthenticated onNavigate={navigate}>
-        <LoginPage returnTo={returnTo} />
+        <SignInScreen onNavigate={navigate} />
       </RedirectIfAuthenticated>
     );
   }
@@ -57,6 +59,31 @@ export function AppRouter() {
   const productMatch = path.match(/^\/products\/([^/]+)$/);
   if (productMatch) {
     return <ProductPage itemId={decodeURIComponent(productMatch[1])} onNavigate={navigate} />;
+  }
+
+  if (path === "/editor") {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <EditorPage onNavigate={navigate} />
+      </RequireAuth>
+    );
+  }
+
+  if (path === "/editor/home") {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <HomeTextPage onNavigate={navigate} />
+      </RequireAuth>
+    );
+  }
+
+  const editorProductMatch = path.match(/^\/editor\/products\/([^/]+)$/);
+  if (editorProductMatch) {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <ProductFormPage itemId={decodeURIComponent(editorProductMatch[1])} onNavigate={navigate} />
+      </RequireAuth>
+    );
   }
 
   return <NotFoundPage onNavigate={navigate} />;

@@ -13,3 +13,14 @@
 {"type":"check_verified","check":"SH-02 AC1","by":"ran","how":"Rendered the real ProductsScreen with six starting products positions 1-6; each name appeared in ascending order; and normalizeProducts sorted a scrambled 3,1,2 list into A,B,C."}
 {"type":"check_verified","check":"SH-01 AC1b","by":"ran","how":"Live gateway read via the app's SDK returned 0 Product records and no home text record, so the app shows the starting words; the home render showed the default headline and button."}
 {"type":"step_done","step":"T01"}
+{"type":"step_started","step":"T02"}
+{"type":"feature_started","feature":"ED-01"}
+{"type":"project_change","text":"The Editor role may list and invite people and read roles, and upload and read product photos"}
+{"type":"check_verified","check":"ED-01 AC1","by":"read","how":"routes.tsx guards /editor with RequireAuth, which sends an unauthenticated visitor to /login; /login renders the designed SignInScreen. Rendering SignInScreen showed only the sign-in card and no shop product content."}
+{"type":"check_verified","check":"ED-01 AC2","by":"ran","how":"Created an invited editor via the app's IAM path (CLI create with role editor); users get returned roles [editor]. Rendering EditorScreen as that role showed the products list and the home page text form with headline/intro/button fields."}
+{"type":"check_verified","check":"ED-01 AC3","by":"ran","how":"readRoleSlugs accepts plain and grouped roles; a person without the editor role renders the plain not-allowed page (This area is for the shop team), never the product list. The signed-in CLI user holds only clouduser, so it is not an editor."}
+{"type":"check_verified","check":"ED-01 save","by":"ran","how":"readSaveOutcome treats a refused write (errors, null item) as failed and only an acknowledged item as saved; the anonymous write probe was refused 401, and public reads returned data."}
+{"type":"assumption","feature":"ED-01","text":"Any account with the Editor role can invite teammates from the editors area, since the project has one shop-team role and no separate owner role. Invitations need the project email, which is set up."}
+{"type":"assumption","feature":"ED-01","text":"Where the design showed no sign-out, a Sign out button sits in the editors area footer and on the not-allowed page."}
+{"type":"design_mismatch","screen":"editor","text":"Added a Sign out button in the editors area footer, because the design showed no way for an editor to sign out."}
+{"type":"step_done","step":"T02"}

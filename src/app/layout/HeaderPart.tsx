@@ -6,7 +6,7 @@ import type { MouseEvent } from "react";
 import { useT } from "../../lib/i18n/LocalizationProvider";
 import "./HeaderPart.css";
 
-export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
+export function HeaderPart({ onNavigate, variant = "visitor" }: { onNavigate?: (path: string) => void; variant?: "visitor" | "editor" }) {
   const { t } = useT();
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
@@ -15,7 +15,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
   };
   return (
     <div className="studio-part-header" data-part-root="header" style={{ display: "contents" }}>
-      <header className="site-header" data-part="header-visitor">
+      {variant === "visitor" ? (<header className="site-header" data-part="header-visitor">
         <div className="ds-bar site-bar">
           <div className="site-brand-slot">
             <a href="/" className="ds-brand-link" data-goto="home" onClick={goTo("/")}>
@@ -88,8 +88,8 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             </div>
           </details>
         </div>
-      </header>
-      <header className="site-header editor-header" data-part="header-editor">
+      </header>) : null}
+      {variant === "editor" ? (<header className="site-header editor-header" data-part="header-editor">
         <div className="ds-bar site-bar">
           <div className="site-brand-slot">
             <a href="/editor" className="ds-brand-link" data-goto="editor" onClick={goTo("/editor")}>
@@ -165,7 +165,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             </div>
           </details>
         </div>
-      </header>
+      </header>) : null}
     </div>
   );
 }
